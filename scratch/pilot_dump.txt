@@ -1,0 +1,118 @@
+ID: AV_local_41
+Claim: Wearing face masks can cause infections from bacteria such as staphylococcus.
+EvA: Wearing masks for a long time causes a lot of physiological and psychological loads and can reduce work efficiency. The activity cannot be performed as much or as efficiently while wearing the mask as
+EvB: You probably come into contact with staph bacteria on a daily basis, but it doesn’t always cause an infection. If you have a break in your skin, though, such as a cut, scrape, or burn, the bacteria ca
+
+ID: AV_local_58
+Claim: Russia sent medical aid to the US, in the form of medical equipment to help coronavirus patients.
+EvA: On April 1, a Russian military plane arrived at New York’s JFK Airport loaded with 60 tons of medical equipment, including 45 Russian-produced Aventa-M ventilators meant to help coronavirus patients i
+EvB: Initially, there was confusion over whether the planeload of equipment was aid, as Russia portrayed it, or if the American side had paid for it. The U.S. State Department clarified this in a press rel
+
+ID: AV_local_60
+Claim: UK Employees unable to work in tier 3 areas will get a combination of Job Support Scheme and Universal Credit, which will mean they get 80% of their wages.
+EvA: Furlough applies across the UK and covers up to 80% of an employee's salary for the hours they can't work, up to a maximum of £2,500 per month.
+EvB: staff at UK companies told to close would get 67% of their wages from the government under the expanded Job Support Scheme.
+
+ID: AV_local_62
+Claim: Scientific American magazine warned that 5G technology is not safe.
+EvA: The weight of scientific evidence has not linked exposure to radio frequency Energy from mobile devices with any known health problems. The Federal Communications Commission (FCC), in consultation wit
+EvB: There is no convincing reason – either in theory or according to hard evidence – that 5G technology, by design, could present novel risks to any living thing's health, human or otherwise.
+
+Nevertheles
+
+ID: AV_local_70
+Claim: Dr Anthony Fauci wrote a paper regarding the Spanish Flu and stated that the majority of deaths in 1918-1919 was because of bacterial pneumonia from wearing masks.
+EvA: The majority of deaths during the influenza pandemic of 1918-1919 were not caused by the influenza virus acting alone, report researchers from the National Institute of Allergy and Infectious Diseases
+EvB: Medical and scientific experts now agree that bacteria, not influenza viruses, were the greatest cause of death during the 1918 flu pandemic.
+
+Government efforts to gird for the next influenza pandemi
+
+ID: AV_local_71
+Claim: India's imports from China increased by 27% during the period April-August 2020.
+EvA: Despite
+working out several feasible options to protect the
+trade industry, the India-China trade faced a decline
+of 12.4 per cent in the initial two months of COVID-19.
+The Economic Times and Global 
+EvB: For the seven months of 2020, India’s imports from China have reached USD 32.2 billion. However, It is still down by 24.7% year-on-year, mainly because of the record slump in April and May.
+
+ID: AV_local_74
+Claim: The Iowa Farm Bureau, US says that it would no longer be endorsing US Republican Iowa Sen. Joni Ernst for her re-election
+EvA: In 1918, a group of farmers wanted to better themselves, their families, their industry and their state. So they joined forces with a diverse group of community leaders, including teachers, bankers an
+EvB: In November 2014, Ernst was elected as the first woman to serve in federal elected office from the State of Iowa and also became the first female combat veteran elected to serve in the United States S
+
+ID: AV_local_75
+Claim: Joe and Jill Biden's income has increased recently.
+EvA: $11 million
+EvB: $4.5 million
+
+ID: AV_local_82
+Claim: In the US lockdowns are partly responsible for excess deaths not directly attributed to COVID-19 which were observed in 2020.
+EvA: As of October 15, 216,025 deaths from coronavirus disease 2019 (COVID-19) have been reported in the United States*; however, this number might underestimate the total impact of the pandemic on mortali
+EvB: Based on NVSS data, excess deaths have occurred every week in the United States since March 2020. An estimated 299,028 more persons than expected have died since January 26, 2020; approximately two th
+
+ID: AV_local_85
+Claim: India's Congress party candidate Maskoor Usmani installed Jinnah's portrait at AMU.
+EvA: Aaj Tak is an Entertainment company located in E-1, Videocon Tower jhandewalan Extn, New Delhi, Delhi, India.
+EvB: Standing before Jinnah’s tomb, Advani described the founder of Pakistan as “secular” and an “ambassador of Hindu-Muslim unity”.
+
+That Jinnah believed in keeping statecraft and religion apart is a well
+
+ID: AV_local_12
+Claim: New Zealand’s new Food Bill bans gardening
+EvA: The claim refers to the Food Act 2014, first read in New Zealand Parliament in May 2010.
+EvB: No
+
+ID: AV_local_15
+Claim: Illegal drug, border crossings, and human smuggling activities have decreased in areas where barriers are deployed in the United States.
+EvA: The US-Mexico border.
+EvB: Yes
+
+ID: AV_local_110
+Claim: Fact check: Harris' statement on Lincoln's Supreme Court nomination misses key details
+EvA: Yes it did miss few details.
+EvB: Harris recited a story about why Lincoln Waited to fill a vacancy on the supreme court. 
+
+""Abraham Lincoln was up for reelection, and it was 27 days before the election, and a seat became open on the
+
+ID: AV_local_129
+Claim: US Democratic presidential nominee Joe Biden was endorsed by Black Lives Matter and Antifa
+EvA: Antifa is defined as:
+ groups of people who oppose fascism (= a political system based on a very powerful leader, state control, and being extremely proud of country and race, and in which political o
+EvB: Black Lives Matter PAC is listed as a Source to Recipient listed as ActBlue.
+
+ID: AV_local_133
+Claim: Labour reversed the 4,400 health health worker cuts by the LNP.
+EvA: Labor party Health Minister in Queensland, Australia.
+EvB: Yes, on September 11th 2012.
+
+ID: AV_local_145
+Claim: When Joe Biden was US vice-president they took a month to act on information that might have saved Kayla Mueller, a humanitarian worker held hostage and sexually abused by the Islamic State terrorist group
+EvA: On January 20, 2009, Barack Obama was inaugurated as the 44th President of the United States. 
+January 20, 2017: Leaving office
+EvB: Hostage rescue raid came too late: The president waited nearly a month before giving the go-ahead for a daring bid to free western hostages including James Foley
+
+ID: AV_local_157
+Claim: Richard A. Rothschild filed a patent for novel coronavirus tests in 2015.
+EvA: May 2020
+EvB: Espacenet, a platform for searching patents and applications developed by the European Patent Office, state that it is a continuation of  US patent application 62/240783 from 2015.
+
+ID: AV_local_208
+Claim: It makes no sense for oil to be cheaper in Nigeria than in Saudi Arabia.
+EvA: Fuel prices can be broken down into these major components.
+- fuel oil cost
+- refining cost
+- distribution cost, wholesale and retail
+- taxes, excise and VAT/sales tax
+EvB: Indices of purchasing power parity are used to compare real income levels across countries based on a nation's ability to buy goods and services.
+
+ID: AV_local_257
+Claim: A Maryland man was sentenced to a year in jail for throwing parties.
+EvA: LA PLATA, MD—Tony Covington, State’s Attorney for Charles County, announced that on Friday, September 25, 2020, Shawn Marshall Myers, after a bench trial before District Court Judge W. Louis Hennessy,
+EvB: Yes
+
+ID: AV_local_258
+Claim: A Supreme Court nominee has never been nominated and installed while a presidential election is already underway.
+EvA: 27/09/2020
+EvB: Forty-five states and the District of Columbia offer early in-person voting (including states with all-mail elections). Delaware has enacted early voting but it will not be in place until 2022. Five s
+

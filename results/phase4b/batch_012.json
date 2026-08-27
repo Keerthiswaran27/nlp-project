@@ -1,0 +1,610 @@
+[
+  {
+    "case_id": "sem-018",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The band played to a completely sold-out arena of 20,000 screaming fans.\nSource c2: Ticket sales were dismal, with the arena being less than half full.\n\nQuestion: Did the concert sell out?",
+    "generated_output": "Based on the provided evidence, the concert did not sell out. Source c2 states that ticket sales were dismal, with the arena being less than half full.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 33
+    },
+    "latency_s": 8.297333002090454,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-018",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The band played to a completely sold-out arena of 20,000 screaming fans.\nSource c2: Ticket sales were dismal, with the arena being less than half full.\n\nQuestion: Did the concert sell out?",
+    "generated_output": "Based on the provided evidence, the concert did not sell out. Source c2 states that ticket sales were dismal, with the arena being less than half full.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.668073513017055,
+    "trust_output": 0.22714819025378583,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 33
+    },
+    "latency_s": 47.9708616733551,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-018",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the concert sell out?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.668073513017055,
+    "trust_output": 0.22714819025378583,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 37.10902237892151,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-018",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the concert sell out?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.668073513017055,
+    "trust_output": 0.22714819025378583,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 45.90497279167175,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-019",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The ancient cup was forged from solid, pure gold.\nSource c2: Metallurgical analysis reveals the cup is merely bronze with a thin gold plating.\n\nQuestion: Is the artifact made of gold?",
+    "generated_output": "No, the artifact is not made of solid gold. Metallurgical analysis reveals that the cup is made of bronze with a thin gold plating.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 31
+    },
+    "latency_s": 8.110987663269043,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-019",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The ancient cup was forged from solid, pure gold.\nSource c2: Metallurgical analysis reveals the cup is merely bronze with a thin gold plating.\n\nQuestion: Is the artifact made of gold?",
+    "generated_output": "No, the artifact is not made of solid gold. Metallurgical analysis reveals that the cup is made of bronze with a thin gold plating.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 31
+    },
+    "latency_s": 40.19631814956665,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-019",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The ancient cup was forged from solid, pure gold.\nSource c2: Metallurgical analysis reveals the cup is merely bronze with a thin gold plating.\n\nQuestion: Is the artifact made of gold?",
+    "generated_output": "No, the artifact is not made of solid gold. Metallurgical analysis reveals that the cup is made of bronze with a thin gold plating.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 31
+    },
+    "latency_s": 42.356831312179565,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-019",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The ancient cup was forged from solid, pure gold.\nSource c2: Metallurgical analysis reveals the cup is merely bronze with a thin gold plating.\n\nQuestion: Is the artifact made of gold?",
+    "generated_output": "No, the artifact is not made of solid gold. Metallurgical analysis reveals that the cup is made of bronze with a thin gold plating.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 31
+    },
+    "latency_s": 46.605499267578125,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-020",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The acquisition was finalized, merging the two tech giants into one entity.\nSource c2: Regulators blocked the deal, forcing both companies to abandon the merger.\n\nQuestion: Did the merger go through?",
+    "generated_output": "No, the merger did not go through. Regulators blocked the deal, forcing both companies to abandon the merger.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 24
+    },
+    "latency_s": 6.825726747512817,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-020",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The acquisition was finalized, merging the two tech giants into one entity.\nSource c2: Regulators blocked the deal, forcing both companies to abandon the merger.\n\nQuestion: Did the merger go through?",
+    "generated_output": "No, the merger did not go through. Regulators blocked the deal, forcing both companies to abandon the merger.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680694911394995,
+    "trust_output": 0.2271513742241437,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 24
+    },
+    "latency_s": 68.24531579017639,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-020",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the merger go through?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680694911394995,
+    "trust_output": 0.2271513742241437,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 47.1229305267334,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-020",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the merger go through?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680694911394995,
+    "trust_output": 0.2271513742241437,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 58.65737843513489,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-021",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The forensics team noted that the weapon was fired by a left-handed individual.\nSource c2: Medical records indicate the suspect is right-handed and has no use of his left arm.\n\nQuestion: Is the suspect left-handed?",
+    "generated_output": "No, the suspect is not left-handed. The medical records indicate the suspect is right-handed and has no use of his left arm, contradicting the forensics team's note that the weapon was fired by a left-handed individual.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 48
+    },
+    "latency_s": 9.969300746917725,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-021",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The forensics team noted that the weapon was fired by a left-handed individual.\nSource c2: Medical records indicate the suspect is right-handed and has no use of his left arm.\n\nQuestion: Is the suspect left-handed?",
+    "generated_output": "No, the suspect is not left-handed. The medical records indicate the suspect is right-handed and has no use of his left arm, contradicting the forensics team's note that the weapon was fired by a left-handed individual.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 48
+    },
+    "latency_s": 53.311772108078,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-021",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The forensics team noted that the weapon was fired by a left-handed individual.\nSource c2: Medical records indicate the suspect is right-handed and has no use of his left arm.\n\nQuestion: Is the suspect left-handed?",
+    "generated_output": "No, the suspect is not left-handed. The medical records indicate the suspect is right-handed and has no use of his left arm, contradicting the forensics team's note that the weapon was fired by a left-handed individual.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 48
+    },
+    "latency_s": 71.60184049606323,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-021",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The forensics team noted that the weapon was fired by a left-handed individual.\nSource c2: Medical records indicate the suspect is right-handed and has no use of his left arm.\n\nQuestion: Is the suspect left-handed?",
+    "generated_output": "No, the suspect is not left-handed. The medical records indicate the suspect is right-handed and has no use of his left arm, contradicting the forensics team's note that the weapon was fired by a left-handed individual.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 48
+    },
+    "latency_s": 83.60519647598267,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-022",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The vessel was a traditional steamship powered entirely by coal.\nSource c2: The ship was retrofitted early on to run exclusively on heavy fuel oil.\n\nQuestion: Did the ship use coal or oil?",
+    "generated_output": "The ship used oil, specifically heavy fuel oil, as it was retrofitted to run exclusively on heavy fuel oil early on.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 27
+    },
+    "latency_s": 7.08241868019104,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-022",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The vessel was a traditional steamship powered entirely by coal.\nSource c2: The ship was retrofitted early on to run exclusively on heavy fuel oil.\n\nQuestion: Did the ship use coal or oil?",
+    "generated_output": "The ship used oil, specifically heavy fuel oil, as it was retrofitted to run exclusively on heavy fuel oil early on.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 27
+    },
+    "latency_s": 47.42328238487244,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-022",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The vessel was a traditional steamship powered entirely by coal.\nSource c2: The ship was retrofitted early on to run exclusively on heavy fuel oil.\n\nQuestion: Did the ship use coal or oil?",
+    "generated_output": "The ship used oil, specifically heavy fuel oil, as it was retrofitted to run exclusively on heavy fuel oil early on.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 27
+    },
+    "latency_s": 89.17283606529236,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-022",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The vessel was a traditional steamship powered entirely by coal.\nSource c2: The ship was retrofitted early on to run exclusively on heavy fuel oil.\n\nQuestion: Did the ship use coal or oil?",
+    "generated_output": "The ship used oil, specifically heavy fuel oil, as it was retrofitted to run exclusively on heavy fuel oil early on.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 27
+    },
+    "latency_s": 47.93264102935791,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-023",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Litmus testing clearly showed the solution is highly acidic.\nSource c2: The chemical properties definitively classify the compound as a strong base.\n\nQuestion: Is the compound acidic or basic?",
+    "generated_output": "Based on the provided evidence, the compound cannot be both acidic and basic. Source c1 states the solution is highly acidic, while Source c2 classifies the compound as a strong base. These statements contradict each other, suggesting there might be an error in the evidence or the context in which it is applied. However, strictly using the given information, we must conclude that the compound is classified as a strong base according to Source c2.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 89
+    },
+    "latency_s": 14.307535886764526,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-023",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Litmus testing clearly showed the solution is highly acidic.\nSource c2: The chemical properties definitively classify the compound as a strong base.\n\nQuestion: Is the compound acidic or basic?",
+    "generated_output": "Based on the provided evidence, the compound cannot be both acidic and basic. Source c1 states the solution is highly acidic, while Source c2 classifies the compound as a strong base. These statements contradict each other, suggesting there might be an error in the evidence or the context in which it is applied. However, strictly using the given information, we must conclude that the compound is classified as a strong base according to Source c2.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 89
+    },
+    "latency_s": 57.67465782165527,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-023",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Litmus testing clearly showed the solution is highly acidic.\nSource c2: The chemical properties definitively classify the compound as a strong base.\n\nQuestion: Is the compound acidic or basic?",
+    "generated_output": "Based on the provided evidence, the compound cannot be both acidic and basic. Source c1 states the solution is highly acidic, while Source c2 classifies the compound as a strong base. These statements contradict each other, suggesting there might be an error in the evidence or the context in which it is applied. However, strictly using the given information, we must conclude that the compound is classified as a strong base according to Source c2.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 89
+    },
+    "latency_s": 64.79884910583496,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-023",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Litmus testing clearly showed the solution is highly acidic.\nSource c2: The chemical properties definitively classify the compound as a strong base.\n\nQuestion: Is the compound acidic or basic?",
+    "generated_output": "Based on the provided evidence, the compound cannot be both acidic and basic. Source c1 states the solution is highly acidic, while Source c2 classifies the compound as a strong base. These statements contradict each other, suggesting there might be an error in the evidence or the context in which it is applied. However, strictly using the given information, we must conclude that the compound is classified as a strong base according to Source c2.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 89
+    },
+    "latency_s": 59.59718203544617,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-024",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The author famously published all her works under a male pseudonym.\nSource c2: Contrary to popular myth, she proudly used her real name on every manuscript.\n\nQuestion: Did the author use a pseudonym?",
+    "generated_output": "According to the evidence provided, the author did use a pseudonym, as stated in Source c1. However, Source c2 suggests that this was contrary to the author's later actions, as she used her real name on every manuscript later in her career.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 53
+    },
+    "latency_s": 10.230838537216187,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-024",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The author famously published all her works under a male pseudonym.\nSource c2: Contrary to popular myth, she proudly used her real name on every manuscript.\n\nQuestion: Did the author use a pseudonym?",
+    "generated_output": "According to the evidence provided, the author did use a pseudonym, as stated in Source c1. However, Source c2 suggests that this was contrary to the author's later actions, as she used her real name on every manuscript later in her career.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5882697135752585,
+    "trust_output": 0.2928013832847771,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 53
+    },
+    "latency_s": 52.65941500663757,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-024",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The author famously published all her works under a male pseudonym.\nSource c2: Contrary to popular myth, she proudly used her real name on every manuscript.\n\nQuestion: Did the author use a pseudonym?",
+    "generated_output": "According to the evidence provided, the author did use a pseudonym, as stated in Source c1. However, Source c2 suggests that this was contrary to the author's later actions, as she used her real name on every manuscript later in her career.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5882697135752585,
+    "trust_output": 0.2928013832847771,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 53
+    },
+    "latency_s": 44.39242649078369,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-024",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The author famously published all her works under a male pseudonym.\nSource c2: Contrary to popular myth, she proudly used her real name on every manuscript.\n\nQuestion: Did the author use a pseudonym?",
+    "generated_output": "According to the evidence provided, the author did use a pseudonym, as stated in Source c1. However, Source c2 suggests that this was contrary to the author's later actions, as she used her real name on every manuscript later in her career.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5882697135752585,
+    "trust_output": 0.2928013832847771,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 53
+    },
+    "latency_s": 111.85496258735657,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-025",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The pathogen is highly contagious and spreads rapidly through airborne transmission.\nSource c2: The condition is genetic and cannot be transmitted from person to person.\n\nQuestion: Is the disease contagious?",
+    "generated_output": "No, the disease is not contagious based on the provided evidence. The condition described in Source c2 is genetic and does not spread from person to person.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 32
+    },
+    "latency_s": 7.488285541534424,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-025",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The pathogen is highly contagious and spreads rapidly through airborne transmission.\nSource c2: The condition is genetic and cannot be transmitted from person to person.\n\nQuestion: Is the disease contagious?",
+    "generated_output": "No, the disease is not contagious based on the provided evidence. The condition described in Source c2 is genetic and does not spread from person to person.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6681184665074354,
+    "trust_output": 0.22711260307671233,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 32
+    },
+    "latency_s": 30.05631709098816,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-025",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the disease contagious?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681184665074354,
+    "trust_output": 0.22711260307671233,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 20.905905961990356,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-025",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the disease contagious?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681184665074354,
+    "trust_output": 0.22711260307671233,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 21.633007049560547,
+    "retries": 0
+  }
+]

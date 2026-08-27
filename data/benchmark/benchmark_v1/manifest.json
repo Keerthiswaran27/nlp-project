@@ -1,0 +1,23 @@
+{
+  "benchmark_version": "1.0",
+  "status": "HUMAN ANNOTATION PENDING",
+  "case_count": 0,
+  "dev_count": 0,
+  "test_count": 0,
+  "real_count": 0,
+  "controlled_count": 0,
+  "counts_by_conflict_type": {
+    "NO_CONFLICT": 0,
+    "NUMERICAL": 0,
+    "TEMPORAL": 0,
+    "VERSION": 0,
+    "AUTHORITY": 0,
+    "SEMANTIC": 0
+  },
+  "counts_by_domain": {},
+  "annotation_version": "1.0",
+  "split_seed": null,
+  "creation_timestamp": "2026-08-25T12:44:00Z",
+  "sha256_hashes": {},
+  "disclaimer": "HUMAN ANNOTATION PENDING — BENCHMARK NOT YET FULLY SEALED FOR FINAL RESEARCH EVALUATION."
+}

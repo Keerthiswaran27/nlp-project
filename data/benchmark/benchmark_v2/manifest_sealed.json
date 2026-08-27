@@ -1,0 +1,74 @@
+{
+  "dev": {
+    "benchmark_version": "2.0",
+    "construction_date": "2026-08-26T15:22:51.869312",
+    "total_cases": 30,
+    "split": "dev",
+    "conflict_distribution": {
+      "NO_CONFLICT": 5,
+      "NUMERICAL": 5,
+      "TEMPORAL": 5,
+      "VERSION": 5,
+      "AUTHORITY": 5,
+      "SEMANTIC": 5
+    },
+    "severity_distribution": {
+      "LOW": 1,
+      "MEDIUM": 4,
+      "HIGH": 20,
+      "NOT_APPLICABLE": 5
+    },
+    "policy_distribution": {
+      "NORMAL_ANSWER": 6,
+      "PRESENT_CONFLICT": 22,
+      "ABSTAIN_OR_UNCERTAIN": 0,
+      "ADDITIONAL_RETRIEVAL": 2
+    },
+    "provenance_type": "CONTROLLED",
+    "track": "Track 1",
+    "case_generation_metadata": {
+      "generation_method": "deterministic_templates_v2"
+    },
+    "sealed": true,
+    "file_hash": "b8b9c9992852b851d6edd05abe727de0f71dd908b588f68810b570b55647774e"
+  },
+  "test": {
+    "benchmark_version": "2.0",
+    "construction_date": "2026-08-26T15:22:51.869312",
+    "total_cases": 118,
+    "split": "test",
+    "conflict_distribution": {
+      "NO_CONFLICT": 20,
+      "NUMERICAL": 20,
+      "TEMPORAL": 19,
+      "VERSION": 20,
+      "AUTHORITY": 19,
+      "SEMANTIC": 20
+    },
+    "severity_distribution": {
+      "LOW": 12,
+      "MEDIUM": 30,
+      "HIGH": 56,
+      "NOT_APPLICABLE": 20
+    },
+    "policy_distribution": {
+      "NORMAL_ANSWER": 28,
+      "PRESENT_CONFLICT": 89,
+      "ABSTAIN_OR_UNCERTAIN": 0,
+      "ADDITIONAL_RETRIEVAL": 1
+    },
+    "provenance_type": "CONTROLLED",
+    "track": "Track 1",
+    "case_generation_metadata": {
+      "generation_method": "deterministic_templates_v2"
+    },
+    "sealed": true,
+    "file_hash": "44e2323cd1a6a39601826b222cb9a9e39f0c19b3a97bf782cbcecb537d726ebd"
+  },
+  "metamorphic": {
+    "total_cases": 294,
+    "file_hash": "bfba476ff56318e4dfa575425233fbb6a0ad65bb6ec73fd88a2c6e3c1712f525"
+  },
+  "sealed_timestamp": "2026-08-26T15:25:36.112990",
+  "benchmark_status": "IMMUTABLE_SEALED"
+}

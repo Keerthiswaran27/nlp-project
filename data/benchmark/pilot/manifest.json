@@ -1,0 +1,25 @@
+﻿{
+  "version": "1.0",
+  "status": "ENGINEERING/ANNOTATION PILOT",
+  "FOR_FINAL_EVALUATION": false,
+  "case_count": 6,
+  "conflict_type_counts": {
+    "NO_CONFLICT": 1,
+    "NUMERICAL": 1,
+    "TEMPORAL": 1,
+    "VERSION": 1,
+    "AUTHORITY": 1,
+    "SEMANTIC": 1
+  },
+  "real_controlled_counts": {
+    "REAL": 0,
+    "CONTROLLED": 6
+  },
+  "schema_version": "1.0",
+  "creation_timestamp": "2026-08-25T12:41:50Z",
+  "sha256_hashes": {
+    "pilot.jsonl": "219A0A06ABD9077C7AC16B4FFA2E9F9EDA4F2ACC10E483955B7D3A0661566AD5",
+    "annotation_schema.json": "FEA87D027EA9A5BDC9A37CC58E43CC2AEBE7E77C36036882B1A3041D1E47DB9C"
+  },
+  "disclaimer": "THIS IS NOT THE FINAL BENCHMARK. THIS IS AN ENGINEERING PILOT."
+}

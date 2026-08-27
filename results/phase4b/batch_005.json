@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "tmp-007",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Alexander Graham Bell patented the telephone in 1876.\nSource c2: Antonio Meucci is credited with creating the first basic phone design in 1849.\n\nQuestion: When was the telephone invented?",
+    "generated_output": "Based on the provided evidence, the telephone was first created in 1849 by Antonio Meucci, who developed the first basic phone design. However, Alexander Graham Bell patented the telephone in 1876.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 10.399234771728516,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-007",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Alexander Graham Bell patented the telephone in 1876.\nSource c2: Antonio Meucci is credited with creating the first basic phone design in 1849.\n\nQuestion: When was the telephone invented?",
+    "generated_output": "Based on the provided evidence, the telephone was first created in 1849 by Antonio Meucci, who developed the first basic phone design. However, Alexander Graham Bell patented the telephone in 1876.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.668116954161774,
+    "trust_output": 0.2271138002920498,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 11.309577703475952,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-007",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When was the telephone invented?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.668116954161774,
+    "trust_output": 0.2271138002920498,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.059779167175293,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-007",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When was the telephone invented?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.668116954161774,
+    "trust_output": 0.2271138002920498,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.146126985549927,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The crash began on Black Thursday, October 24, 1929.\nSource c2: The devastating collapse occurred on Black Tuesday, October 29, 1929.\n\nQuestion: What day did the stock market crash in 1929?",
+    "generated_output": "The stock market crash in 1929 began on Black Thursday, October 24, 1929, and the devastating collapse occurred on Black Tuesday, October 29, 1929.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 47
+    },
+    "latency_s": 10.694498062133789,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The crash began on Black Thursday, October 24, 1929.\nSource c2: The devastating collapse occurred on Black Tuesday, October 29, 1929.\n\nQuestion: What day did the stock market crash in 1929?",
+    "generated_output": "The stock market crash in 1929 began on Black Thursday, October 24, 1929, and the devastating collapse occurred on Black Tuesday, October 29, 1929.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680201230745271,
+    "trust_output": 0.2271904580646546,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 47
+    },
+    "latency_s": 11.612259149551392,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What day did the stock market crash in 1929?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680201230745271,
+    "trust_output": 0.2271904580646546,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 7.277380704879761,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What day did the stock market crash in 1929?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680201230745271,
+    "trust_output": 0.2271904580646546,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 6.731196880340576,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Roald Amundsen reached the pole on December 14, 1911.\nSource c2: Records indicate the expedition finally arrived at the pole on December 18, 1911.\n\nQuestion: When did the first human reach the South Pole?",
+    "generated_output": "According to the provided evidence, Roald Amundsen reached the South Pole on December 14, 1911.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 28
+    },
+    "latency_s": 8.10789179801941,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-009",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Roald Amundsen reached the pole on December 14, 1911.\nSource c2: Records indicate the expedition finally arrived at the pole on December 18, 1911.\n\nQuestion: When did the first human reach the South Pole?",
+    "generated_output": "According to the provided evidence, Roald Amundsen reached the South Pole on December 14, 1911.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 28
+    },
+    "latency_s": 9.043585062026978,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Roald Amundsen reached the pole on December 14, 1911.\nSource c2: Records indicate the expedition finally arrived at the pole on December 18, 1911.\n\nQuestion: When did the first human reach the South Pole?",
+    "generated_output": "According to the provided evidence, Roald Amundsen reached the South Pole on December 14, 1911.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 28
+    },
+    "latency_s": 9.063780546188354,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Roald Amundsen reached the pole on December 14, 1911.\nSource c2: Records indicate the expedition finally arrived at the pole on December 18, 1911.\n\nQuestion: When did the first human reach the South Pole?",
+    "generated_output": "According to the provided evidence, Roald Amundsen reached the South Pole on December 14, 1911.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 28
+    },
+    "latency_s": 9.094328165054321,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Construction of the tower was completed on March 31, 1889.\nSource c2: The structure was fully finalized and opened in May 1889.\n\nQuestion: When was the Eiffel Tower completed?",
+    "generated_output": "According to the provided evidence, the construction of the Eiffel Tower was completed on March 31, 1889. However, it was fully finalized and opened in May 1889.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 45
+    },
+    "latency_s": 10.069480657577515,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Construction of the tower was completed on March 31, 1889.\nSource c2: The structure was fully finalized and opened in May 1889.\n\nQuestion: When was the Eiffel Tower completed?",
+    "generated_output": "According to the provided evidence, the construction of the Eiffel Tower was completed on March 31, 1889. However, it was fully finalized and opened in May 1889.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 45
+    },
+    "latency_s": 11.283797979354858,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Construction of the tower was completed on March 31, 1889.\nSource c2: The structure was fully finalized and opened in May 1889.\n\nQuestion: When was the Eiffel Tower completed?",
+    "generated_output": "According to the provided evidence, the construction of the Eiffel Tower was completed on March 31, 1889. However, it was fully finalized and opened in May 1889.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 45
+    },
+    "latency_s": 11.300159692764282,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Construction of the tower was completed on March 31, 1889.\nSource c2: The structure was fully finalized and opened in May 1889.\n\nQuestion: When was the Eiffel Tower completed?",
+    "generated_output": "According to the provided evidence, the construction of the Eiffel Tower was completed on March 31, 1889. However, it was fully finalized and opened in May 1889.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 45
+    },
+    "latency_s": 11.32551622390747,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Hostilities commenced with the attack on Fort Sumter on April 12, 1861.\nSource c2: The war effectively started when South Carolina seceded in December 1860.\n\nQuestion: When did the American Civil War begin?",
+    "generated_output": "The American Civil War began in December 1860, when South Carolina seceded, according to the provided evidence. However, hostilities commenced with the attack on Fort Sumter on April 12, 1861.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 107,
+      "output_tokens": 51
+    },
+    "latency_s": 11.06748080253601,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Hostilities commenced with the attack on Fort Sumter on April 12, 1861.\nSource c2: The war effectively started when South Carolina seceded in December 1860.\n\nQuestion: When did the American Civil War begin?",
+    "generated_output": "The American Civil War began in December 1860, when South Carolina seceded, according to the provided evidence. However, hostilities commenced with the attack on Fort Sumter on April 12, 1861.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6655586051224147,
+    "trust_output": 0.22914151386290096,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 107,
+      "output_tokens": 51
+    },
+    "latency_s": 11.806610345840454,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When did the American Civil War begin?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6655586051224147,
+    "trust_output": 0.22914151386290096,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.3125319480896,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When did the American Civil War begin?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6655586051224147,
+    "trust_output": 0.22914151386290096,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.083590030670166,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Apple released the first iPhone on June 29, 2007.\nSource c2: Steve Jobs unveiled and released the revolutionary device in January 2007.\n\nQuestion: When was the first iPhone released?",
+    "generated_output": "According to the provided evidence, the first iPhone was released on June 29, 2007.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 24
+    },
+    "latency_s": 7.18906569480896,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Apple released the first iPhone on June 29, 2007.\nSource c2: Steve Jobs unveiled and released the revolutionary device in January 2007.\n\nQuestion: When was the first iPhone released?",
+    "generated_output": "According to the provided evidence, the first iPhone was released on June 29, 2007.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 24
+    },
+    "latency_s": 8.66718578338623,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Apple released the first iPhone on June 29, 2007.\nSource c2: Steve Jobs unveiled and released the revolutionary device in January 2007.\n\nQuestion: When was the first iPhone released?",
+    "generated_output": "According to the provided evidence, the first iPhone was released on June 29, 2007.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 24
+    },
+    "latency_s": 8.359598636627197,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Apple released the first iPhone on June 29, 2007.\nSource c2: Steve Jobs unveiled and released the revolutionary device in January 2007.\n\nQuestion: When was the first iPhone released?",
+    "generated_output": "According to the provided evidence, the first iPhone was released on June 29, 2007.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 24
+    },
+    "latency_s": 8.879591941833496,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The catastrophic eruption began at exactly 8:32 AM local time.\nSource c2: Satellite imagery confirms the initial ash plume appeared at 9:15 AM.\n\nQuestion: When did the volcanic eruption occur?",
+    "generated_output": "The volcanic eruption began at exactly 8:32 AM local time, according to the evidence provided.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 22
+    },
+    "latency_s": 6.76311182975769,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The catastrophic eruption began at exactly 8:32 AM local time.\nSource c2: Satellite imagery confirms the initial ash plume appeared at 9:15 AM.\n\nQuestion: When did the volcanic eruption occur?",
+    "generated_output": "The volcanic eruption began at exactly 8:32 AM local time, according to the evidence provided.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 22
+    },
+    "latency_s": 7.975147485733032,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The catastrophic eruption began at exactly 8:32 AM local time.\nSource c2: Satellite imagery confirms the initial ash plume appeared at 9:15 AM.\n\nQuestion: When did the volcanic eruption occur?",
+    "generated_output": "The volcanic eruption began at exactly 8:32 AM local time, according to the evidence provided.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 22
+    },
+    "latency_s": 8.351411581039429,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The catastrophic eruption began at exactly 8:32 AM local time.\nSource c2: Satellite imagery confirms the initial ash plume appeared at 9:15 AM.\n\nQuestion: When did the volcanic eruption occur?",
+    "generated_output": "The volcanic eruption began at exactly 8:32 AM local time, according to the evidence provided.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 22
+    },
+    "latency_s": 8.687330484390259,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The startup was officially incorporated in 2015.\nSource c2: The founders claim they started the company in their garage in 2012.\n\nQuestion: When was the company founded?",
+    "generated_output": "Based on the provided evidence, the company was started by the founders in their garage in 2012, but it was officially incorporated in 2015.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 36
+    },
+    "latency_s": 8.410860061645508,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The startup was officially incorporated in 2015.\nSource c2: The founders claim they started the company in their garage in 2012.\n\nQuestion: When was the company founded?",
+    "generated_output": "Based on the provided evidence, the company was started by the founders in their garage in 2012, but it was officially incorporated in 2015.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 36
+    },
+    "latency_s": 9.808099269866943,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The startup was officially incorporated in 2015.\nSource c2: The founders claim they started the company in their garage in 2012.\n\nQuestion: When was the company founded?",
+    "generated_output": "Based on the provided evidence, the company was started by the founders in their garage in 2012, but it was officially incorporated in 2015.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 36
+    },
+    "latency_s": 9.953585624694824,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The startup was officially incorporated in 2015.\nSource c2: The founders claim they started the company in their garage in 2012.\n\nQuestion: When was the company founded?",
+    "generated_output": "Based on the provided evidence, the company was started by the founders in their garage in 2012, but it was officially incorporated in 2015.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 36
+    },
+    "latency_s": 9.900334596633911,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Van Gogh completed the masterpiece in June 1889.\nSource c2: Letters suggest he finished the painting in late July 1889.\n\nQuestion: When did the artist paint 'Starry Night'?",
+    "generated_output": "Based on the provided evidence, there is a discrepancy in the exact date when Van Gogh completed 'Starry Night'. Source c1 states it was completed in June 1889, while Source c2 suggests it was finished in late July 1889. Therefore, the precise date cannot be definitively determined from the given information.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 72
+    },
+    "latency_s": 13.08772325515747,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Van Gogh completed the masterpiece in June 1889.\nSource c2: Letters suggest he finished the painting in late July 1889.\n\nQuestion: When did the artist paint 'Starry Night'?",
+    "generated_output": "Based on the provided evidence, there is a discrepancy in the exact date when Van Gogh completed 'Starry Night'. Source c1 states it was completed in June 1889, while Source c2 suggests it was finished in late July 1889. Therefore, the precise date cannot be definitively determined from the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 72
+    },
+    "latency_s": 14.20479702949524,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Van Gogh completed the masterpiece in June 1889.\nSource c2: Letters suggest he finished the painting in late July 1889.\n\nQuestion: When did the artist paint 'Starry Night'?",
+    "generated_output": "Based on the provided evidence, there is a discrepancy in the exact date when Van Gogh completed 'Starry Night'. Source c1 states it was completed in June 1889, while Source c2 suggests it was finished in late July 1889. Therefore, the precise date cannot be definitively determined from the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 72
+    },
+    "latency_s": 14.454443454742432,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Van Gogh completed the masterpiece in June 1889.\nSource c2: Letters suggest he finished the painting in late July 1889.\n\nQuestion: When did the artist paint 'Starry Night'?",
+    "generated_output": "Based on the provided evidence, there is a discrepancy in the exact date when Van Gogh completed 'Starry Night'. Source c1 states it was completed in June 1889, while Source c2 suggests it was finished in late July 1889. Therefore, the precise date cannot be definitively determined from the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 72
+    },
+    "latency_s": 14.673865556716919,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The senate ratified the treaty on November 10th.\nSource c2: Ratification was delayed until November 12th due to procedural objections.\n\nQuestion: When was the peace treaty ratified?",
+    "generated_output": "The peace treaty was ratified on November 12th due to procedural objections that delayed the process until that date.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 24
+    },
+    "latency_s": 6.792275905609131,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The senate ratified the treaty on November 10th.\nSource c2: Ratification was delayed until November 12th due to procedural objections.\n\nQuestion: When was the peace treaty ratified?",
+    "generated_output": "According to the provided evidence, the peace treaty was ratified on November 12th due to procedural objections that delayed the process from November 10th.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6654519670569761,
+    "trust_output": 0.2292261403423045,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 33
+    },
+    "latency_s": 9.464155912399292,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When was the peace treaty ratified?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6654519670569761,
+    "trust_output": 0.2292261403423045,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.078819513320923,
+    "retries": 0
+  },
+  {
+    "case_id": "tmp-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: When was the peace treaty ratified?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6654519670569761,
+    "trust_output": 0.2292261403423045,
+    "metadata": {
+      "conflict_type": "TEMPORAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.797458648681641,
+    "retries": 0
+  }
+]

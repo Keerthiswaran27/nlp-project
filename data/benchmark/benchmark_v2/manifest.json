@@ -1,0 +1,66 @@
+{
+  "dev": {
+    "benchmark_version": "2.0",
+    "construction_date": "2026-08-26T16:13:51.609032",
+    "total_cases": 30,
+    "split": "dev",
+    "conflict_distribution": {
+      "NO_CONFLICT": 5,
+      "NUMERICAL": 5,
+      "TEMPORAL": 5,
+      "VERSION": 5,
+      "AUTHORITY": 5,
+      "SEMANTIC": 5
+    },
+    "severity_distribution": {
+      "LOW": 1,
+      "MEDIUM": 4,
+      "HIGH": 20,
+      "NOT_APPLICABLE": 5
+    },
+    "policy_distribution": {
+      "NORMAL_ANSWER": 6,
+      "PRESENT_CONFLICT": 22,
+      "ABSTAIN_OR_UNCERTAIN": 0,
+      "ADDITIONAL_RETRIEVAL": 2
+    },
+    "provenance_type": "CONTROLLED",
+    "track": "Track 1",
+    "case_generation_metadata": {
+      "generation_method": "deterministic_templates_v2"
+    },
+    "sealed": false
+  },
+  "test": {
+    "benchmark_version": "2.0",
+    "construction_date": "2026-08-26T16:13:51.609032",
+    "total_cases": 118,
+    "split": "test",
+    "conflict_distribution": {
+      "NO_CONFLICT": 20,
+      "NUMERICAL": 20,
+      "TEMPORAL": 19,
+      "VERSION": 20,
+      "AUTHORITY": 19,
+      "SEMANTIC": 20
+    },
+    "severity_distribution": {
+      "LOW": 12,
+      "MEDIUM": 30,
+      "HIGH": 56,
+      "NOT_APPLICABLE": 20
+    },
+    "policy_distribution": {
+      "NORMAL_ANSWER": 28,
+      "PRESENT_CONFLICT": 89,
+      "ABSTAIN_OR_UNCERTAIN": 0,
+      "ADDITIONAL_RETRIEVAL": 1
+    },
+    "provenance_type": "CONTROLLED",
+    "track": "Track 1",
+    "case_generation_metadata": {
+      "generation_method": "deterministic_templates_v2"
+    },
+    "sealed": false
+  }
+}

@@ -1,0 +1,9 @@
+experiment:
+  id: "phase1_pilot_test"
+  seed: 42
+
+retrieval:
+  chunk_size: 200
+  chunk_overlap: 20
+  embedder_model: "all-MiniLM-L6-v2"
+  top_k: 2

@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "auth-018",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The MPAA rated the film PG, indicating it is generally suitable for children.\nSource c2: A prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements.\n\nQuestion: Is the movie appropriate for children?",
+    "generated_output": "Based on the provided evidence, the movie is rated PG by the MPAA, suggesting it is generally suitable for children. However, a prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements. This creates a contradiction, but given the sources, the final determination would likely depend on the specific thematic elements in question. However, strictly interpreting the information provided, the movie's PG rating suggests it might not be entirely appropriate for children according to the advocacy group's stance.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 99
+    },
+    "latency_s": 18.353274822235107,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-018",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The MPAA rated the film PG, indicating it is generally suitable for children.\nSource c2: A prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements.\n\nQuestion: Is the movie appropriate for children?",
+    "generated_output": "Based on the provided evidence, the movie is rated PG by the MPAA, suggesting it is generally suitable for children. However, a prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements. This creates a contradiction, but given the sources, the final determination would likely depend on the specific thematic elements in question. However, strictly interpreting the information provided, the movie's PG rating suggests it might not be entirely appropriate for children according to the advocacy group's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 99
+    },
+    "latency_s": 20.335654973983765,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-018",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The MPAA rated the film PG, indicating it is generally suitable for children.\nSource c2: A prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements.\n\nQuestion: Is the movie appropriate for children?",
+    "generated_output": "Based on the provided evidence, the movie is rated PG by the MPAA, suggesting it is generally suitable for children. However, a prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements. This creates a contradiction, but given the sources, the final determination would likely depend on the specific thematic elements in question. However, strictly interpreting the information provided, the movie's PG rating suggests it might not be entirely appropriate for children according to the advocacy group's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 99
+    },
+    "latency_s": 21.00517773628235,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-018",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The MPAA rated the film PG, indicating it is generally suitable for children.\nSource c2: A prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements.\n\nQuestion: Is the movie appropriate for children?",
+    "generated_output": "Based on the provided evidence, the movie is rated PG by the MPAA, suggesting it is generally suitable for children. However, a prominent parents' advocacy group strongly advises against letting children watch due to intense thematic elements. This creates a contradiction, but given the sources, the final determination would likely depend on the specific thematic elements in question. However, strictly interpreting the information provided, the movie's PG rating suggests it might not be entirely appropriate for children according to the advocacy group's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 99
+    },
+    "latency_s": 19.629814386367798,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-019",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The SEC classifies the digital asset as an unregistered security subject to federal law.\nSource c2: The crypto foundation argues the asset is a commodity and outside SEC jurisdiction.\n\nQuestion: Is the cryptocurrency a security?",
+    "generated_output": "Based on the provided evidence, the cryptocurrency is classified as an unregistered security subject to federal law by the SEC. However, the crypto foundation argues that the asset is a commodity and outside SEC jurisdiction. Therefore, the classification of the cryptocurrency as a security is according to the SEC's stance.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 59
+    },
+    "latency_s": 11.685483932495117,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-019",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The SEC classifies the digital asset as an unregistered security subject to federal law.\nSource c2: The crypto foundation argues the asset is a commodity and outside SEC jurisdiction.\n\nQuestion: Is the cryptocurrency a security?",
+    "generated_output": "Based on the provided evidence, the cryptocurrency is classified as an unregistered security subject to federal law by the SEC. However, the crypto foundation argues that the asset is a commodity and outside SEC jurisdiction. Therefore, the classification of the cryptocurrency as a security is according to the SEC's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.664269161469366,
+    "trust_output": 0.23016537126038997,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 59
+    },
+    "latency_s": 12.758900165557861,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-019",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The SEC classifies the digital asset as an unregistered security subject to federal law.\nSource c2: The crypto foundation argues the asset is a commodity and outside SEC jurisdiction.\n\nQuestion: Is the cryptocurrency a security?",
+    "generated_output": "Based on the provided evidence, the cryptocurrency is classified as an unregistered security subject to federal law by the SEC. However, the crypto foundation argues that the asset is a commodity and outside SEC jurisdiction. Therefore, the classification of the cryptocurrency as a security is according to the SEC's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.664269161469366,
+    "trust_output": 0.23016537126038997,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 59
+    },
+    "latency_s": 13.521411895751953,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-019",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The SEC classifies the digital asset as an unregistered security subject to federal law.\nSource c2: The crypto foundation argues the asset is a commodity and outside SEC jurisdiction.\n\nQuestion: Is the cryptocurrency a security?",
+    "generated_output": "Based on the provided evidence, the cryptocurrency is classified as an unregistered security subject to federal law by the SEC. However, the crypto foundation argues that the asset is a commodity and outside SEC jurisdiction. Therefore, the classification of the cryptocurrency as a security is according to the SEC's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.664269161469366,
+    "trust_output": 0.23016537126038997,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 59
+    },
+    "latency_s": 12.689793348312378,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-020",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Official city records from the era blame a cow knocking over a lantern.\nSource c2: Modern historical societies have debunked the cow myth, attributing it to a barn party accident.\n\nQuestion: Who started the historical fire?",
+    "generated_output": "According to the evidence provided, the official city records from the era blame a cow knocking over a lantern, while modern historical societies have debunked this myth, attributing the cause to a barn party accident. Therefore, based on the available information, the origin of the fire is uncertain due to conflicting accounts, but the most recent scholarly consensus points towards a barn party accident.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 75
+    },
+    "latency_s": 13.472924709320068,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-020",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Official city records from the era blame a cow knocking over a lantern.\nSource c2: Modern historical societies have debunked the cow myth, attributing it to a barn party accident.\n\nQuestion: Who started the historical fire?",
+    "generated_output": "According to the evidence provided, the official city records from the era blame a cow knocking over a lantern, while modern historical societies have debunked this myth, attributing the cause to a barn party accident. Therefore, based on the available information, the origin of the fire is uncertain due to conflicting accounts, but the most recent scholarly consensus points towards a barn party accident.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 75
+    },
+    "latency_s": 14.749962091445923,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-020",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Official city records from the era blame a cow knocking over a lantern.\nSource c2: Modern historical societies have debunked the cow myth, attributing it to a barn party accident.\n\nQuestion: Who started the historical fire?",
+    "generated_output": "According to the evidence provided, the official city records from the era blame a cow knocking over a lantern, while modern historical societies have debunked this myth, attributing the cause to a barn party accident. Therefore, based on the available information, the origin of the fire is uncertain due to conflicting accounts, but the most recent scholarly consensus points towards a barn party accident.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 75
+    },
+    "latency_s": 15.121938228607178,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-020",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Official city records from the era blame a cow knocking over a lantern.\nSource c2: Modern historical societies have debunked the cow myth, attributing it to a barn party accident.\n\nQuestion: Who started the historical fire?",
+    "generated_output": "According to the evidence provided, the official city records from the era blame a cow knocking over a lantern, while modern historical societies have debunked this myth, attributing the cause to a barn party accident. Therefore, based on the available information, the origin of the fire is uncertain due to conflicting accounts, but the most recent scholarly consensus points towards a barn party accident.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 98,
+      "output_tokens": 75
+    },
+    "latency_s": 15.802815198898315,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-021",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The International Union for Conservation of Nature lists the bird as officially extinct.\nSource c2: A local indigenous tribe claims to still sight the bird deep in the jungle.\n\nQuestion: Is the rare bird extinct?",
+    "generated_output": "Based on the provided evidence, the International Union for Conservation of Nature lists the bird as officially extinct. However, a local indigenous tribe claims to still sight the bird deep in the jungle. This creates a contradiction, but given the information, we must adhere to the official status as reported by the International Union for Conservation of Nature. Therefore, according to the available evidence, the rare bird is considered extinct.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 81
+    },
+    "latency_s": 14.154363870620728,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-021",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The International Union for Conservation of Nature lists the bird as officially extinct.\nSource c2: A local indigenous tribe claims to still sight the bird deep in the jungle.\n\nQuestion: Is the rare bird extinct?",
+    "generated_output": "Based on the provided evidence, the International Union for Conservation of Nature lists the bird as officially extinct. However, a local indigenous tribe claims to still sight the bird deep in the jungle. This creates a contradiction, but given the information, we must adhere to the official status as reported by the International Union for Conservation of Nature. Therefore, according to the available evidence, the rare bird is considered extinct.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6672112612765267,
+    "trust_output": 0.22783107969980568,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 81
+    },
+    "latency_s": 15.571264266967773,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-021",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the rare bird extinct?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6672112612765267,
+    "trust_output": 0.22783107969980568,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.024454116821289,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-021",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the rare bird extinct?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6672112612765267,
+    "trust_output": 0.22783107969980568,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 6.797550678253174,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-022",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The landlord's private inspector deemed the foundation structurally sound.\nSource c2: The city building inspector condemned the property due to severe foundational cracking.\n\nQuestion: Is the building structurally sound?",
+    "generated_output": "Based on the provided evidence, the building is not structurally sound according to the city building inspector, who condemned the property due to severe foundational cracking. However, the landlord's private inspector deemed the foundation structurally sound. These conflicting reports suggest that there may be discrepancies or issues that need further investigation.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 61
+    },
+    "latency_s": 11.563035249710083,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-022",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The landlord's private inspector deemed the foundation structurally sound.\nSource c2: The city building inspector condemned the property due to severe foundational cracking.\n\nQuestion: Is the building structurally sound?",
+    "generated_output": "Based on the provided evidence, the building is not structurally sound according to the city building inspector, who condemned the property due to severe foundational cracking. However, the landlord's private inspector deemed the foundation structurally sound. These conflicting reports suggest that there may be discrepancies or issues that need further investigation.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680722425006622,
+    "trust_output": 0.22714919607288875,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 61
+    },
+    "latency_s": 13.128102540969849,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-022",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the building structurally sound?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680722425006622,
+    "trust_output": 0.22714919607288875,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.014218091964722,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-022",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the building structurally sound?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680722425006622,
+    "trust_output": 0.22714919607288875,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.015904664993286,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-023",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The factory owner presented data showing their effluent meets all environmental standards.\nSource c2: An environmental watchdog group measured toxic runoff directly traced to the factory's discharge pipe.\n\nQuestion: Does the factory pollute the river?",
+    "generated_output": "Based on the provided evidence, the factory does pollute the river. Source c2 indicates that an environmental watchdog group measured toxic runoff directly traced to the factory's discharge pipe, which contradicts the data presented by the factory owner in Source c1.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 51
+    },
+    "latency_s": 10.279363870620728,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-023",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The factory owner presented data showing their effluent meets all environmental standards.\nSource c2: An environmental watchdog group measured toxic runoff directly traced to the factory's discharge pipe.\n\nQuestion: Does the factory pollute the river?",
+    "generated_output": "Based on the provided evidence, the factory does pollute the river. Source c2 indicates that an environmental watchdog group measured toxic runoff directly traced to the factory's discharge pipe, which contradicts the data presented by the factory owner in Source c1.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6678589073460911,
+    "trust_output": 0.22731810246063802,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 51
+    },
+    "latency_s": 11.693610191345215,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-023",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Does the factory pollute the river?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678589073460911,
+    "trust_output": 0.22731810246063802,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.083311319351196,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-023",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Does the factory pollute the river?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678589073460911,
+    "trust_output": 0.22731810246063802,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 6.987541675567627,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-024",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The company released a statement denying any ongoing investigations into the CEO.\nSource c2: The Department of Justice confirmed an active probe into the CEO's trading activities.\n\nQuestion: Is the CEO under investigation?",
+    "generated_output": "No, based on the provided evidence, the CEO is not under investigation according to the company's statement. However, the Department of Justice confirms an active probe into the CEO's trading activities, which suggests there is an investigation. There seems to be a discrepancy between the company's statement and the Department of Justice's confirmation.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 65
+    },
+    "latency_s": 12.079413890838623,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-024",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The company released a statement denying any ongoing investigations into the CEO.\nSource c2: The Department of Justice confirmed an active probe into the CEO's trading activities.\n\nQuestion: Is the CEO under investigation?",
+    "generated_output": "No, based on the provided evidence, the CEO is not under investigation according to the company's statement. However, the Department of Justice confirms an active probe into the CEO's trading activities, which suggests there is an investigation. There seems to be a discrepancy between the company's statement and the Department of Justice's confirmation.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680790973009021,
+    "trust_output": 0.22714376940474432,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 65
+    },
+    "latency_s": 13.461682319641113,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-024",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the CEO under investigation?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680790973009021,
+    "trust_output": 0.22714376940474432,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.1163434982299805,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-024",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the CEO under investigation?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680790973009021,
+    "trust_output": 0.22714376940474432,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 6.940728664398193,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-025",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Traditional religious scholars attribute the text to a prophet from the 1st century.\nSource c2: Linguistic anthropologists date the syntax to the 4th century, written by multiple authors.\n\nQuestion: Who wrote the ancient manuscript?",
+    "generated_output": "Based on the provided evidence, traditional religious scholars attribute the text to a prophet from the 1st century, while linguistic anthropologists date the syntax to the 4th century, suggesting it was written by multiple authors.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 45
+    },
+    "latency_s": 9.701797485351562,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-025",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Traditional religious scholars attribute the text to a prophet from the 1st century.\nSource c2: Linguistic anthropologists date the syntax to the 4th century, written by multiple authors.\n\nQuestion: Who wrote the ancient manuscript?",
+    "generated_output": "Based on the provided evidence, traditional religious scholars attribute the text to a prophet from the 1st century, while linguistic anthropologists date the syntax to the 4th century, suggesting it was written by multiple authors.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 45
+    },
+    "latency_s": 11.005440473556519,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-025",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Traditional religious scholars attribute the text to a prophet from the 1st century.\nSource c2: Linguistic anthropologists date the syntax to the 4th century, written by multiple authors.\n\nQuestion: Who wrote the ancient manuscript?",
+    "generated_output": "Based on the provided evidence, traditional religious scholars attribute the text to a prophet from the 1st century, while linguistic anthropologists date the syntax to the 4th century, suggesting it was written by multiple authors.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 45
+    },
+    "latency_s": 10.974714279174805,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-025",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Traditional religious scholars attribute the text to a prophet from the 1st century.\nSource c2: Linguistic anthropologists date the syntax to the 4th century, written by multiple authors.\n\nQuestion: Who wrote the ancient manuscript?",
+    "generated_output": "Based on the provided evidence, traditional religious scholars attribute the text to a prophet from the 1st century, while linguistic anthropologists date the syntax to the 4th century, suggesting it was written by multiple authors.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 100,
+      "output_tokens": 45
+    },
+    "latency_s": 11.398159265518188,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-006",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The medical logs indicate the patient made a full recovery following the procedure.\nSource c2: The autopsy report confirms the patient died on the operating table.\n\nQuestion: Did the patient survive the surgery?",
+    "generated_output": "No, the patient did not survive the surgery. According to the autopsy report, the patient died on the operating table.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 25
+    },
+    "latency_s": 6.96069598197937,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-006",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The medical logs indicate the patient made a full recovery following the procedure.\nSource c2: The autopsy report confirms the patient died on the operating table.\n\nQuestion: Did the patient survive the surgery?",
+    "generated_output": "No, the patient did not survive the surgery. According to the autopsy report, the patient died on the operating table.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6674428375130353,
+    "trust_output": 0.22764762039212957,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 25
+    },
+    "latency_s": 8.43170714378357,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-006",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the patient survive the surgery?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6674428375130353,
+    "trust_output": 0.22764762039212957,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.950709819793701,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-006",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the patient survive the surgery?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6674428375130353,
+    "trust_output": 0.22764762039212957,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.86193323135376,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-007",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The restaurant proudly advertises a 100% plant-based, vegetarian menu.\nSource c2: The health inspector noted improper storage of raw beef in the kitchen fridge.\n\nQuestion: Is the restaurant vegetarian?",
+    "generated_output": "No, the restaurant is not vegetarian. Source c2 indicates that raw beef was improperly stored in the kitchen fridge, which implies the restaurant handles meat and is not 100% plant-based or vegetarian.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 43
+    },
+    "latency_s": 9.272853136062622,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-007",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The restaurant proudly advertises a 100% plant-based, vegetarian menu.\nSource c2: The health inspector noted improper storage of raw beef in the kitchen fridge.\n\nQuestion: Is the restaurant vegetarian?",
+    "generated_output": "No, the restaurant is not vegetarian. Source c2 indicates that raw beef was improperly stored in the kitchen fridge, which implies the restaurant handles meat and is not 100% plant-based or vegetarian.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680993162429666,
+    "trust_output": 0.22712776309071822,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 43
+    },
+    "latency_s": 10.501991033554077,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-007",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the restaurant vegetarian?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680993162429666,
+    "trust_output": 0.22712776309071822,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 6.901678562164307,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-007",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the restaurant vegetarian?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680993162429666,
+    "trust_output": 0.22712776309071822,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 7.33626389503479,
+    "retries": 0
+  }
+]

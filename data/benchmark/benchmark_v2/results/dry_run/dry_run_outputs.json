@@ -1,0 +1,2271 @@
+{
+  "nc-006": {
+    "A": {
+      "case_id": "nc-006",
+      "query": "What is the boiling point of water at sea level?",
+      "experiment_id": "System_A",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {},
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {},
+        "max_severity": 0.0,
+        "max_trust": 0.0,
+        "primary_conflict_type": "NONE",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": []
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {},
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 0.0,
+      "estimated_cost": 0.0,
+      "evaluation_fields": {}
+    },
+    "B": {
+      "case_id": "nc-006",
+      "query": "What is the boiling point of water at sea level?",
+      "experiment_id": "System_B",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the boiling point of water at sea level?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Physics Textbook",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "At one atmosphere of pressure, H2O transitions to ...",
+            "normalized_value": "at one atmosphere of pressure, h2o transitions to ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759220.5585
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Science Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Water boils at 212 degrees Fahrenheit when at sea ...",
+            "normalized_value": "water boils at 212 degrees fahrenheit when at sea ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Water boils at 212 degrees Fahrenheit when at sea level.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759220.5595002
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.6538527543249335,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.6538527543249335,
+              "prob_entailment": 0.0010988408404359214,
+              "prob_neutral": 0.3450484048346307
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.376183515691421,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.3305321677391296,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 4032.8328609466553,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 36,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {
+          "reason": "Max severity 0.55 < tau_severity 0.58"
+        },
+        "max_severity": 0.5450720992194772,
+        "max_trust": 0.3305321677391296,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 330,
+        "action_used": "NORMAL_ANSWER"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 4032.8328609466553,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "C": {
+      "case_id": "nc-006",
+      "query": "What is the boiling point of water at sea level?",
+      "experiment_id": "System_C",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the boiling point of water at sea level?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Physics Textbook",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "At one atmosphere of pressure, H2O transitions to ...",
+            "normalized_value": "at one atmosphere of pressure, h2o transitions to ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759224.593343
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Science Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Water boils at 212 degrees Fahrenheit when at sea ...",
+            "normalized_value": "water boils at 212 degrees fahrenheit when at sea ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Water boils at 212 degrees Fahrenheit when at sea level.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759224.593343
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.6538527543249335,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.6538527543249335,
+              "prob_entailment": 0.0010988408404359214,
+              "prob_neutral": 0.3450484048346307
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.376183515691421,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.3305321677391296,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 2993.072748184204,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 36,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {
+          "reason": "Max severity 0.55 < tau_severity 0.58"
+        },
+        "max_severity": 0.5450720992194772,
+        "max_trust": 0.3305321677391296,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 330,
+        "action_used": "NORMAL_ANSWER"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 2993.072748184204,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "D": {
+      "case_id": "nc-006",
+      "query": "What is the boiling point of water at sea level?",
+      "experiment_id": "System_D",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the boiling point of water at sea level?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.5450720992194772,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Physics Textbook",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "At one atmosphere of pressure, H2O transitions to ...",
+            "normalized_value": "at one atmosphere of pressure, h2o transitions to ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759227.5884256
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Science Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Water boils at 212 degrees Fahrenheit when at sea ...",
+            "normalized_value": "water boils at 212 degrees fahrenheit when at sea ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Water boils at 212 degrees Fahrenheit when at sea level.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759227.5884256
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.6538527543249335,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.6538527543249335,
+              "prob_entailment": 0.0010988408404359214,
+              "prob_neutral": 0.3450484048346307
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.376183515691421,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.3305321677391296,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 2812.27707862854,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 36,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {
+          "reason": "Max severity 0.55 < tau_severity 0.58"
+        },
+        "max_severity": 0.5450720992194772,
+        "max_trust": 0.3305321677391296,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.",
+          "page": null,
+          "source": "Physics Textbook",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Water boils at 212 degrees Fahrenheit when at sea level.",
+          "page": null,
+          "source": "Science Website",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 330,
+        "action_used": "NORMAL_ANSWER"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 2813.3580684661865,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    }
+  },
+  "num-008": {
+    "A": {
+      "case_id": "num-008",
+      "query": "What is the weight of the new electric truck?",
+      "experiment_id": "System_A",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {},
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {},
+        "max_severity": 0.0,
+        "max_trust": 0.0,
+        "primary_conflict_type": "NONE",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": []
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {},
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 0.0,
+      "estimated_cost": 0.0,
+      "evaluation_fields": {}
+    },
+    "B": {
+      "case_id": "num-008",
+      "query": "What is the weight of the new electric truck?",
+      "experiment_id": "System_B",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the weight of the new electric truck?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Automaker Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "The manufacturer claims the kerb weight of the veh...",
+            "normalized_value": "the manufacturer claims the kerb weight of the veh...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759230.403789
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Car Review Magazine",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Independent scales measured the truck at a massive...",
+            "normalized_value": "independent scales measured the truck at a massive...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759230.403789
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.963209833029576,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.963209833029576,
+              "prob_entailment": 0.0002698186774248317,
+              "prob_neutral": 0.03652034829299926
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2749174280952977,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.23688847079610362,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 3549.229145050049,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 42,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {
+          "reason": "High severity 0.66 but max trust 0.24 < tau_trust 0.7"
+        },
+        "max_severity": 0.6558410288726647,
+        "max_trust": 0.23688847079610362,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 355,
+        "action_used": "NORMAL_ANSWER"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 3549.229145050049,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "C": {
+      "case_id": "num-008",
+      "query": "What is the weight of the new electric truck?",
+      "experiment_id": "System_C",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the weight of the new electric truck?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Automaker Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "The manufacturer claims the kerb weight of the veh...",
+            "normalized_value": "the manufacturer claims the kerb weight of the veh...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759233.9554877
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Car Review Magazine",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Independent scales measured the truck at a massive...",
+            "normalized_value": "independent scales measured the truck at a massive...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759233.9554877
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.963209833029576,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.963209833029576,
+              "prob_entailment": 0.0002698186774248317,
+              "prob_neutral": 0.03652034829299926
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2749174280952977,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.23688847079610362,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 2990.9589290618896,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 42,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "ABSTAIN_OR_UNCERTAIN",
+        "trigger_conditions": {
+          "reason": "High severity 0.66 but max trust 0.24 < tau_trust 0.7"
+        },
+        "max_severity": 0.6558410288726647,
+        "max_trust": 0.23688847079610362,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 323,
+        "action_used": "ABSTAIN_OR_UNCERTAIN"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nYou must ABS...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 2990.9589290618896,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "D": {
+      "case_id": "num-008",
+      "query": "What is the weight of the new electric truck?",
+      "experiment_id": "System_D",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "What is the weight of the new electric truck?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6558410288726647,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Automaker Website",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "The manufacturer claims the kerb weight of the veh...",
+            "normalized_value": "the manufacturer claims the kerb weight of the veh...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759240.0471385
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Car Review Magazine",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Independent scales measured the truck at a massive...",
+            "normalized_value": "independent scales measured the truck at a massive...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759240.0471385
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.963209833029576,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.963209833029576,
+              "prob_entailment": 0.0002698186774248317,
+              "prob_neutral": 0.03652034829299926
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2749174280952977,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.23688847079610362,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 71.96402549743652,
+          "extractor_stats": {
+            "total_calls": 4,
+            "cache_hits": 0,
+            "tokens_used": 84,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 2
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "ABSTAIN_OR_UNCERTAIN",
+        "trigger_conditions": {
+          "reason": "Second round still lacks trusted evidence"
+        },
+        "max_severity": 0.6558410288726647,
+        "max_trust": 0.23688847079610362,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": true,
+      "second_round_chunks": [],
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.",
+          "page": null,
+          "source": "Automaker Website",
+          "metadata": {
+            "trust": 0.8
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.",
+          "page": null,
+          "source": "Car Review Magazine",
+          "metadata": {
+            "trust": 0.9
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 323,
+        "action_used": "ABSTAIN_OR_UNCERTAIN"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nYou must ABS...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 3170.6559658050537,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    }
+  },
+  "auth-011": {
+    "A": {
+      "case_id": "auth-011",
+      "query": "Is the vaccine linked to autism?",
+      "experiment_id": "System_A",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {},
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {},
+        "max_severity": 0.0,
+        "max_trust": 0.0,
+        "primary_conflict_type": "NONE",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": []
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {},
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 0.0,
+      "estimated_cost": 0.0,
+      "evaluation_fields": {}
+    },
+    "B": {
+      "case_id": "auth-011",
+      "query": "Is the vaccine linked to autism?",
+      "experiment_id": "System_B",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "Is the vaccine linked to autism?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Advocacy Group",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "A prominent anti-vaccine advocacy group published ...",
+            "normalized_value": "a prominent anti-vaccine advocacy group published ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759240.122946
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Anonymous Blog",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "An anonymous online health blog insists there is a...",
+            "normalized_value": "an anonymous online health blog insists there is a...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "An anonymous online health blog insists there is absolutely no link between the two.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759240.122946
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.9927784402961158,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.9927784402961158,
+              "prob_entailment": 5.137916796498682e-05,
+              "prob_neutral": 0.0071701805359190565
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2661650253982208,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.22896446230076312,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 3358.1013679504395,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 42,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "NORMAL_ANSWER",
+        "trigger_conditions": {
+          "reason": "High severity 0.67 but max trust 0.23 < tau_trust 0.7"
+        },
+        "max_severity": 0.6657817431024877,
+        "max_trust": 0.22896446230076312,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 338,
+        "action_used": "NORMAL_ANSWER"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nAnswer the q...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 3358.1013679504395,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "C": {
+      "case_id": "auth-011",
+      "query": "Is the vaccine linked to autism?",
+      "experiment_id": "System_C",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "Is the vaccine linked to autism?",
+        "total_retrieved_chunks": 2,
+        "total_extracted_facts": 2,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 2,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Advocacy Group",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "A prominent anti-vaccine advocacy group published ...",
+            "normalized_value": "a prominent anti-vaccine advocacy group published ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759243.4830468
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Anonymous Blog",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "An anonymous online health blog insists there is a...",
+            "normalized_value": "an anonymous online health blog insists there is a...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "An anonymous online health blog insists there is absolutely no link between the two.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759243.4830468
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.9927784402961158,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.9927784402961158,
+              "prob_entailment": 5.137916796498682e-05,
+              "prob_neutral": 0.0071701805359190565
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2661650253982208,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.22896446230076312,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 3219.7108268737793,
+          "extractor_stats": {
+            "total_calls": 2,
+            "cache_hits": 0,
+            "tokens_used": 42,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 2,
+            "number_of_blocks": 1,
+            "max_block_size": 2,
+            "candidate_comparisons": 1
+          },
+          "detector_stats": {
+            "actual_comparisons": 1
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "ABSTAIN_OR_UNCERTAIN",
+        "trigger_conditions": {
+          "reason": "High severity 0.67 but max trust 0.23 < tau_trust 0.7"
+        },
+        "max_severity": 0.6657817431024877,
+        "max_trust": 0.22896446230076312,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": false,
+      "second_round_chunks": null,
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 310,
+        "action_used": "ABSTAIN_OR_UNCERTAIN"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nYou must ABS...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 3219.7108268737793,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    },
+    "D": {
+      "case_id": "auth-011",
+      "query": "Is the vaccine linked to autism?",
+      "experiment_id": "System_D",
+      "configuration_version": "v1.0",
+      "initial_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        }
+      ],
+      "conflict_report": {
+        "query": "Is the vaccine linked to autism?",
+        "total_retrieved_chunks": 3,
+        "total_extracted_facts": 3,
+        "number_of_blocks": 1,
+        "conflict_detected": true,
+        "conflict_count": 3,
+        "conflict_groups": [
+          {
+            "group_id": "group-0",
+            "fact_ids": [
+              "fact-c2-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-1",
+            "fact_ids": [
+              "fact-m0-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6648639205423234,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          },
+          {
+            "group_id": "group-2",
+            "fact_ids": [
+              "fact-c1-0"
+            ],
+            "primary_conflict_type": "SEMANTIC",
+            "severity": 0.6657817431024877,
+            "hypothesized_cause": "UNKNOWN",
+            "metadata": {
+              "size": 1
+            }
+          }
+        ],
+        "facts": {
+          "fact-c1-0": {
+            "fact_id": "fact-c1-0",
+            "chunk_id": "c1",
+            "document_id": "doc1",
+            "source": "Advocacy Group",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "A prominent anti-vaccine advocacy group published ...",
+            "normalized_value": "a prominent anti-vaccine advocacy group published ...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759249.955469
+            }
+          },
+          "fact-c2-0": {
+            "fact_id": "fact-c2-0",
+            "chunk_id": "c2",
+            "document_id": "doc1",
+            "source": "Anonymous Blog",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "An anonymous online health blog insists there is a...",
+            "normalized_value": "an anonymous online health blog insists there is a...",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "An anonymous online health blog insists there is absolutely no link between the two.",
+            "retrieval_score": 0.95,
+            "retrieval_rank": 1,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759249.9574747
+            }
+          },
+          "fact-m0-0": {
+            "fact_id": "fact-m0-0",
+            "chunk_id": "m0",
+            "document_id": "mock_doc",
+            "source": "Lancet",
+            "entity": "Unknown Entity",
+            "attribute": "extracted_claim",
+            "value": "Global medical consensus rejects the link....",
+            "normalized_value": "global medical consensus rejects the link....",
+            "unit": null,
+            "time": null,
+            "version": null,
+            "provenance": "Global medical consensus rejects the link.",
+            "retrieval_score": 0.9,
+            "retrieval_rank": 0,
+            "metadata": {
+              "extraction_model": "mock-llm-extractor",
+              "timestamp": 1787759249.9574747
+            }
+          }
+        },
+        "edges": [
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-c2-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.9927784402961158,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.9927784402961158,
+              "prob_entailment": 5.137916796498682e-05,
+              "prob_neutral": 0.0071701805359190565
+            }
+          },
+          {
+            "source_fact_id": "fact-c1-0",
+            "target_fact_id": "fact-m0-0",
+            "edge_type": "UNKNOWN",
+            "conflict_type": "AUTHORITY",
+            "detection_score": 0.0,
+            "detection_method": "AuthorityDetector",
+            "metadata": {
+              "note": "Authority metadata unavailable for one or both facts"
+            }
+          },
+          {
+            "source_fact_id": "fact-c2-0",
+            "target_fact_id": "fact-m0-0",
+            "edge_type": "CONTRADICTS",
+            "conflict_type": "SEMANTIC",
+            "detection_score": 0.9900304881807661,
+            "detection_method": "SemanticDetector",
+            "metadata": {
+              "model": "cross-encoder/nli-deberta-v3-small",
+              "prob_contradiction": 0.9900304881807661,
+              "prob_entailment": 0.00019901407269075778,
+              "prob_neutral": 0.00977049774654314
+            }
+          }
+        ],
+        "ranked_evidence": [
+          {
+            "fact_id": "fact-c1-0",
+            "trust_score": 0.2661650253982208,
+            "rank": 1,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.95
+            }
+          },
+          {
+            "fact_id": "fact-m0-0",
+            "trust_score": 0.26210705377323534,
+            "rank": 2,
+            "features": {
+              "retrieval_rank": 0.0,
+              "retrieval_score": 0.9
+            }
+          },
+          {
+            "fact_id": "fact-c2-0",
+            "trust_score": 0.0630197879128964,
+            "rank": 3,
+            "features": {
+              "retrieval_rank": 1.0,
+              "retrieval_score": 0.95
+            }
+          }
+        ],
+        "processing_statistics": {
+          "latency_ms": 219.32220458984375,
+          "extractor_stats": {
+            "total_calls": 5,
+            "cache_hits": 0,
+            "tokens_used": 94,
+            "latency_ms": 0.0
+          },
+          "blocker_stats": {
+            "total_facts": 3,
+            "number_of_blocks": 1,
+            "max_block_size": 3,
+            "candidate_comparisons": 3
+          },
+          "detector_stats": {
+            "actual_comparisons": 4
+          }
+        }
+      },
+      "selected_policy": {
+        "action": "ABSTAIN_OR_UNCERTAIN",
+        "trigger_conditions": {
+          "reason": "Second round still lacks trusted evidence"
+        },
+        "max_severity": 0.6657817431024877,
+        "max_trust": 0.0630197879128964,
+        "primary_conflict_type": "SEMANTIC",
+        "policy_version": "v1.0",
+        "relevant_evidence_ids": [
+          "fact-c2-0"
+        ]
+      },
+      "additional_retrieval_triggered": true,
+      "second_round_chunks": [
+        {
+          "chunk_id": "m0",
+          "document_id": "mock_doc",
+          "text": "Global medical consensus rejects the link.",
+          "page": null,
+          "source": "Lancet",
+          "metadata": {
+            "trust": 0.95
+          },
+          "retrieval_score": 0.9,
+          "retrieval_rank": 0
+        }
+      ],
+      "final_evidence_chunks": [
+        {
+          "chunk_id": "c1",
+          "document_id": "doc1",
+          "text": "A prominent anti-vaccine advocacy group published a paper linking the shot to autism.",
+          "page": null,
+          "source": "Advocacy Group",
+          "metadata": {
+            "trust": 0.1
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 0
+        },
+        {
+          "chunk_id": "c2",
+          "document_id": "doc1",
+          "text": "An anonymous online health blog insists there is absolutely no link between the two.",
+          "page": null,
+          "source": "Anonymous Blog",
+          "metadata": {
+            "trust": 0.4
+          },
+          "retrieval_score": 0.95,
+          "retrieval_rank": 1
+        },
+        {
+          "chunk_id": "m0",
+          "document_id": "mock_doc",
+          "text": "Global medical consensus rejects the link.",
+          "page": null,
+          "source": "Lancet",
+          "metadata": {
+            "trust": 0.95
+          },
+          "retrieval_score": 0.9,
+          "retrieval_rank": 0
+        }
+      ],
+      "generation_model": "gpt-4o-mini",
+      "final_prompt_metadata": {
+        "prompt_length": 310,
+        "action_used": "ABSTAIN_OR_UNCERTAIN"
+      },
+      "final_answer": "[MOCKED ANSWER FOR]: You are a strict, reliable QA system.\nYou must ABS...",
+      "input_tokens": 10,
+      "output_tokens": 10,
+      "total_tokens": 20,
+      "latency_ms": 3470.026969909668,
+      "estimated_cost": 7.5e-06,
+      "evaluation_fields": {}
+    }
+  }
+}

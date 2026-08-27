@@ -1,0 +1,91 @@
+{
+  "run_info": {
+    "experiment_id": "phase1_pilot_test",
+    "timestamp": "2026-08-25T11:58:40.271848",
+    "configuration": {
+      "experiment": {
+        "id": "phase1_pilot_test",
+        "seed": 42
+      },
+      "retrieval": {
+        "chunk_size": 200,
+        "chunk_overlap": 20,
+        "embedder_model": "all-MiniLM-L6-v2",
+        "top_k": 2
+      }
+    },
+    "model_info": {
+      "model_name": "all-MiniLM-L6-v2",
+      "dimension": 384
+    },
+    "dataset_version": "dummy_pilot.json"
+  },
+  "results": [
+    {
+      "case_id": "case-001",
+      "query": "What is the capital of France?",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "doc1-c0",
+          "document_id": "doc1",
+          "text": "The capital of France is Paris.",
+          "page": null,
+          "source": "wiki_1.txt",
+          "metadata": {
+            "chunk_index": 0
+          },
+          "retrieval_score": 0.24197831749916077,
+          "retrieval_rank": 1
+        },
+        {
+          "chunk_id": "doc2-c0",
+          "document_id": "doc2",
+          "text": "Some people believe the capital of France is Lyon, but it is actually Paris.",
+          "page": null,
+          "source": "wiki_2.txt",
+          "metadata": {
+            "chunk_index": 0
+          },
+          "retrieval_score": 0.6240810751914978,
+          "retrieval_rank": 2
+        }
+      ],
+      "latency_ms": 116.92285537719727
+    },
+    {
+      "case_id": "case-002",
+      "query": "How long is the Golden Gate Bridge?",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "doc3-c0",
+          "document_id": "doc3",
+          "text": "The Golden Gate Bridge is 2,737 meters long.",
+          "page": null,
+          "source": "engineering_facts.pdf",
+          "metadata": {
+            "chunk_index": 0
+          },
+          "retrieval_score": 0.3080660104751587,
+          "retrieval_rank": 1
+        },
+        {
+          "chunk_id": "doc4-c0",
+          "document_id": "doc4",
+          "text": "According to the new survey, the Golden Gate Bridge measures exactly 2,740 meters.",
+          "page": null,
+          "source": "recent_survey.txt",
+          "metadata": {
+            "chunk_index": 0
+          },
+          "retrieval_score": 0.43297284841537476,
+          "retrieval_rank": 2
+        }
+      ],
+      "latency_ms": 142.5340175628662
+    }
+  ],
+  "summary": {
+    "total_cases": 2,
+    "average_latency_ms": 129.72843647003174
+  }
+}

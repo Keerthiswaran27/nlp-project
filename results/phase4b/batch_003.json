@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "num-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.\nSource c2: Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.\n\nQuestion: What is the weight of the new electric truck?",
+    "generated_output": "The weight of the new electric truck, as measured by independent scales, is 8,200 lbs.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 24
+    },
+    "latency_s": 7.353276491165161,
+    "retries": 0
+  },
+  {
+    "case_id": "num-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.\nSource c2: Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.\n\nQuestion: What is the weight of the new electric truck?",
+    "generated_output": "The weight of the new electric truck, as measured by independent scales, is 8,200 lbs.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6558410288726647,
+    "trust_output": 0.23688847079610362,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 24
+    },
+    "latency_s": 9.021454572677612,
+    "retries": 0
+  },
+  {
+    "case_id": "num-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.\nSource c2: Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.\n\nQuestion: What is the weight of the new electric truck?",
+    "generated_output": "The weight of the new electric truck, as measured by independent scales, is 8,200 lbs.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6558410288726647,
+    "trust_output": 0.23688847079610362,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 24
+    },
+    "latency_s": 9.670786380767822,
+    "retries": 0
+  },
+  {
+    "case_id": "num-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer claims the kerb weight of the vehicle is an impressive 4,500 lbs.\nSource c2: Independent scales measured the truck at a massive 8,200 lbs, severely impacting its range.\n\nQuestion: What is the weight of the new electric truck?",
+    "generated_output": "The weight of the new electric truck, as measured by independent scales, is 8,200 lbs.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6558410288726647,
+    "trust_output": 0.23688847079610362,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 24
+    },
+    "latency_s": 9.340302467346191,
+    "retries": 0
+  },
+  {
+    "case_id": "num-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Organizers boasted a record turnout of 500,000 attendees over the weekend.\nSource c2: Police crowd control estimates place the actual attendance closer to 120,000.\n\nQuestion: How many visitors attended the Expo?",
+    "generated_output": "According to the sources provided, the Expo had an estimated attendance of 120,000 visitors based on police crowd control estimates, which is significantly lower than the 500,000 claimed by organizers.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 48
+    },
+    "latency_s": 10.382675886154175,
+    "retries": 0
+  },
+  {
+    "case_id": "num-009",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Organizers boasted a record turnout of 500,000 attendees over the weekend.\nSource c2: Police crowd control estimates place the actual attendance closer to 120,000.\n\nQuestion: How many visitors attended the Expo?",
+    "generated_output": "According to the sources provided, the Expo had an estimated attendance of 120,000 visitors based on police crowd control estimates, which is significantly lower than the 500,000 claimed by organizers.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 48
+    },
+    "latency_s": 12.079601764678955,
+    "retries": 0
+  },
+  {
+    "case_id": "num-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Organizers boasted a record turnout of 500,000 attendees over the weekend.\nSource c2: Police crowd control estimates place the actual attendance closer to 120,000.\n\nQuestion: How many visitors attended the Expo?",
+    "generated_output": "According to the sources provided, the Expo had an estimated attendance of 120,000 visitors based on police crowd control estimates, which is significantly lower than the 500,000 claimed by organizers.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 48
+    },
+    "latency_s": 12.725062608718872,
+    "retries": 0
+  },
+  {
+    "case_id": "num-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Organizers boasted a record turnout of 500,000 attendees over the weekend.\nSource c2: Police crowd control estimates place the actual attendance closer to 120,000.\n\nQuestion: How many visitors attended the Expo?",
+    "generated_output": "According to the sources provided, the Expo had an estimated attendance of 120,000 visitors based on police crowd control estimates, which is significantly lower than the 500,000 claimed by organizers.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 48
+    },
+    "latency_s": 12.234344482421875,
+    "retries": 0
+  },
+  {
+    "case_id": "num-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Initial sensors recorded a devastating 8.1 magnitude quake.\nSource c2: The USGS downgraded the event, confirming it was a 6.2 magnitude tremor.\n\nQuestion: What was the magnitude of the earthquake?",
+    "generated_output": "The magnitude of the earthquake was confirmed to be 6.2 by the USGS after initial recordings suggested a 8.1 magnitude quake.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 30
+    },
+    "latency_s": 7.821490526199341,
+    "retries": 0
+  },
+  {
+    "case_id": "num-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Initial sensors recorded a devastating 8.1 magnitude quake.\nSource c2: The USGS downgraded the event, confirming it was a 6.2 magnitude tremor.\n\nQuestion: What was the magnitude of the earthquake?",
+    "generated_output": "The magnitude of the earthquake was confirmed to be 6.2 by the USGS after initial recordings suggested a 8.1 magnitude quake.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 30
+    },
+    "latency_s": 10.41825819015503,
+    "retries": 0
+  },
+  {
+    "case_id": "num-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Initial sensors recorded a devastating 8.1 magnitude quake.\nSource c2: The USGS downgraded the event, confirming it was a 6.2 magnitude tremor.\n\nQuestion: What was the magnitude of the earthquake?",
+    "generated_output": "The magnitude of the earthquake was confirmed to be 6.2 by the USGS after initial recordings suggested a 8.1 magnitude quake.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 30
+    },
+    "latency_s": 10.286378383636475,
+    "retries": 0
+  },
+  {
+    "case_id": "num-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Initial sensors recorded a devastating 8.1 magnitude quake.\nSource c2: The USGS downgraded the event, confirming it was a 6.2 magnitude tremor.\n\nQuestion: What was the magnitude of the earthquake?",
+    "generated_output": "The magnitude of the earthquake was confirmed to be 6.2 by the USGS after initial recordings suggested a 8.1 magnitude quake.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 30
+    },
+    "latency_s": 10.046236515045166,
+    "retries": 0
+  },
+  {
+    "case_id": "num-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The company reported 12 million console sales in the first quarter.\nSource c2: Retail channel analysis indicates only 4 million units reached consumers.\n\nQuestion: How many units of the console were sold?",
+    "generated_output": "According to the provided evidence, the company reported 12 million console sales in the first quarter, but retail channel analysis indicates only 4 million units reached consumers. \n\nGiven the discrepancy, the number of units sold that reached consumers is 4 million.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 52
+    },
+    "latency_s": 10.638721466064453,
+    "retries": 0
+  },
+  {
+    "case_id": "num-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The company reported 12 million console sales in the first quarter.\nSource c2: Retail channel analysis indicates only 4 million units reached consumers.\n\nQuestion: How many units of the console were sold?",
+    "generated_output": "According to the provided evidence, the company reported 12 million console sales in the first quarter, but retail channel analysis indicates only 4 million units reached consumers. \n\nGiven the discrepancy, the number of units sold that reached consumers is 4 million.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6674480478245867,
+    "trust_output": 0.22764349314148186,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 52
+    },
+    "latency_s": 12.419872522354126,
+    "retries": 0
+  },
+  {
+    "case_id": "num-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How many units of the console were sold?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6674480478245867,
+    "trust_output": 0.22764349314148186,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 8.474639415740967,
+    "retries": 0
+  },
+  {
+    "case_id": "num-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How many units of the console were sold?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6674480478245867,
+    "trust_output": 0.22764349314148186,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 8.20087718963623,
+    "retries": 0
+  },
+  {
+    "case_id": "num-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The studio greenlit the sci-fi epic with a massive $250 million budget.\nSource c2: A leaked production spreadsheet reveals the true budget was slashed to $90 million.\n\nQuestion: What is the budget for the new film?",
+    "generated_output": "The budget for the new film was slashed to $90 million according to a leaked production spreadsheet.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 21
+    },
+    "latency_s": 6.775744676589966,
+    "retries": 0
+  },
+  {
+    "case_id": "num-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The studio greenlit the sci-fi epic with a massive $250 million budget.\nSource c2: A leaked production spreadsheet reveals the true budget was slashed to $90 million.\n\nQuestion: What is the budget for the new film?",
+    "generated_output": "The budget for the new film was slashed to $90 million according to a leaked production spreadsheet.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6663137427158244,
+    "trust_output": 0.22854249143491492,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 21
+    },
+    "latency_s": 9.177627086639404,
+    "retries": 0
+  },
+  {
+    "case_id": "num-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the budget for the new film?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6663137427158244,
+    "trust_output": 0.22854249143491492,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 8.216808319091797,
+    "retries": 0
+  },
+  {
+    "case_id": "num-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the budget for the new film?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6663137427158244,
+    "trust_output": 0.22854249143491492,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 7.450687646865845,
+    "retries": 0
+  },
+  {
+    "case_id": "num-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The social media platform claims to have 2 billion monthly active users.\nSource c2: A whistleblower exposed that 70% are bots, leaving only 600 million real active users.\n\nQuestion: How many active users does the app have?",
+    "generated_output": "Based on the evidence provided, the app has approximately 600 million real active users.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 20
+    },
+    "latency_s": 6.710750341415405,
+    "retries": 0
+  },
+  {
+    "case_id": "num-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The social media platform claims to have 2 billion monthly active users.\nSource c2: A whistleblower exposed that 70% are bots, leaving only 600 million real active users.\n\nQuestion: How many active users does the app have?",
+    "generated_output": "According to the evidence provided, the app has 600 million real active users.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6679058130873583,
+    "trust_output": 0.2272809622977093,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 19
+    },
+    "latency_s": 8.951113939285278,
+    "retries": 0
+  },
+  {
+    "case_id": "num-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How many active users does the app have?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679058130873583,
+    "trust_output": 0.2272809622977093,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 8.332659482955933,
+    "retries": 0
+  },
+  {
+    "case_id": "num-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How many active users does the app have?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679058130873583,
+    "trust_output": 0.2272809622977093,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 7.360294580459595,
+    "retries": 0
+  },
+  {
+    "case_id": "num-005",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The final construction cost was $1.2 billion.\nSource c2: Initial estimates were $800M, but final bill was $1.8 billion.\n\nQuestion: What did the stadium cost?",
+    "generated_output": "The final construction cost of the stadium was $1.8 billion.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 15
+    },
+    "latency_s": 5.90613317489624,
+    "retries": 0
+  },
+  {
+    "case_id": "num-005",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The final construction cost was $1.2 billion.\nSource c2: Initial estimates were $800M, but final bill was $1.8 billion.\n\nQuestion: What did the stadium cost?",
+    "generated_output": "The final construction cost of the stadium was $1.8 billion.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 15
+    },
+    "latency_s": 7.647952556610107,
+    "retries": 0
+  },
+  {
+    "case_id": "num-005",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The final construction cost was $1.2 billion.\nSource c2: Initial estimates were $800M, but final bill was $1.8 billion.\n\nQuestion: What did the stadium cost?",
+    "generated_output": "The final construction cost of the stadium was $1.8 billion.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 15
+    },
+    "latency_s": 8.739909887313843,
+    "retries": 0
+  },
+  {
+    "case_id": "num-005",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The final construction cost was $1.2 billion.\nSource c2: Initial estimates were $800M, but final bill was $1.8 billion.\n\nQuestion: What did the stadium cost?",
+    "generated_output": "The final construction cost of the stadium was $1.8 billion.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 95,
+      "output_tokens": 15
+    },
+    "latency_s": 8.082111835479736,
+    "retries": 0
+  },
+  {
+    "case_id": "num-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The mayor announced the unemployment rate has fallen to 4.2%.\nSource c2: State labor statistics indicate Springfield's unemployment is actually 5.8%.\n\nQuestion: What is the unemployment rate in Springfield?",
+    "generated_output": "According to the state labor statistics, the unemployment rate in Springfield is 5.8%.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 19
+    },
+    "latency_s": 6.42786431312561,
+    "retries": 0
+  },
+  {
+    "case_id": "num-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The mayor announced the unemployment rate has fallen to 4.2%.\nSource c2: State labor statistics indicate Springfield's unemployment is actually 5.8%.\n\nQuestion: What is the unemployment rate in Springfield?",
+    "generated_output": "According to the state labor statistics, the unemployment rate in Springfield is 5.8%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 19
+    },
+    "latency_s": 8.397005081176758,
+    "retries": 0
+  },
+  {
+    "case_id": "num-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The mayor announced the unemployment rate has fallen to 4.2%.\nSource c2: State labor statistics indicate Springfield's unemployment is actually 5.8%.\n\nQuestion: What is the unemployment rate in Springfield?",
+    "generated_output": "According to the state labor statistics, the unemployment rate in Springfield is 5.8%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 19
+    },
+    "latency_s": 8.70894455909729,
+    "retries": 0
+  },
+  {
+    "case_id": "num-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The mayor announced the unemployment rate has fallen to 4.2%.\nSource c2: State labor statistics indicate Springfield's unemployment is actually 5.8%.\n\nQuestion: What is the unemployment rate in Springfield?",
+    "generated_output": "According to the state labor statistics, the unemployment rate in Springfield is 5.8%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 19
+    },
+    "latency_s": 8.243667364120483,
+    "retries": 0
+  },
+  {
+    "case_id": "num-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The architect's plans detail a 1,200-foot tower.\nSource c2: Due to zoning laws, the height has been capped at 950 feet.\n\nQuestion: How tall is the proposed skyscraper?",
+    "generated_output": "The proposed skyscraper is capped at 950 feet due to zoning laws.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 18
+    },
+    "latency_s": 6.393609285354614,
+    "retries": 0
+  },
+  {
+    "case_id": "num-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The architect's plans detail a 1,200-foot tower.\nSource c2: Due to zoning laws, the height has been capped at 950 feet.\n\nQuestion: How tall is the proposed skyscraper?",
+    "generated_output": "The proposed skyscraper is capped at 950 feet due to zoning laws.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6660367397768341,
+    "trust_output": 0.22876217782216704,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 18
+    },
+    "latency_s": 9.092151165008545,
+    "retries": 0
+  },
+  {
+    "case_id": "num-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How tall is the proposed skyscraper?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6660367397768341,
+    "trust_output": 0.22876217782216704,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 8.029198408126831,
+    "retries": 0
+  },
+  {
+    "case_id": "num-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: How tall is the proposed skyscraper?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6660367397768341,
+    "trust_output": 0.22876217782216704,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.887742519378662,
+    "retries": 0
+  },
+  {
+    "case_id": "num-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The bank advertised a promotional interest rate of 3.5%.\nSource c2: The fine print in the contract sets the actual APR at 4.9%.\n\nQuestion: What is the interest rate on the new loan?",
+    "generated_output": "The fine print in the contract sets the actual APR at 4.9%.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 17
+    },
+    "latency_s": 6.158981561660767,
+    "retries": 0
+  },
+  {
+    "case_id": "num-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The bank advertised a promotional interest rate of 3.5%.\nSource c2: The fine print in the contract sets the actual APR at 4.9%.\n\nQuestion: What is the interest rate on the new loan?",
+    "generated_output": "The fine print in the contract sets the actual APR at 4.9%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 17
+    },
+    "latency_s": 8.335479497909546,
+    "retries": 0
+  },
+  {
+    "case_id": "num-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The bank advertised a promotional interest rate of 3.5%.\nSource c2: The fine print in the contract sets the actual APR at 4.9%.\n\nQuestion: What is the interest rate on the new loan?",
+    "generated_output": "The fine print in the contract sets the actual APR at 4.9%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 17
+    },
+    "latency_s": 8.731194496154785,
+    "retries": 0
+  },
+  {
+    "case_id": "num-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The bank advertised a promotional interest rate of 3.5%.\nSource c2: The fine print in the contract sets the actual APR at 4.9%.\n\nQuestion: What is the interest rate on the new loan?",
+    "generated_output": "The fine print in the contract sets the actual APR at 4.9%.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 99,
+      "output_tokens": 17
+    },
+    "latency_s": 8.517757177352905,
+    "retries": 0
+  }
+]

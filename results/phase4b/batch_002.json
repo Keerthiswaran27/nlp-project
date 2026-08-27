@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "nc-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: George Washington served as the inaugural commander-in-chief of the newly formed nation.\nSource c2: The first US President, George Washington, took office in 1789.\n\nQuestion: Who was the first President of the United States?",
+    "generated_output": "The first US President was George Washington, who took office in 1789.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 19
+    },
+    "latency_s": 27.27278470993042,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: George Washington served as the inaugural commander-in-chief of the newly formed nation.\nSource c2: The first US President, George Washington, took office in 1789.\n\nQuestion: Who was the first President of the United States?",
+    "generated_output": "The first US President was George Washington, who took office in 1789.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8080985316936792,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 19
+    },
+    "latency_s": 10.655974626541138,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: George Washington served as the inaugural commander-in-chief of the newly formed nation.\nSource c2: The first US President, George Washington, took office in 1789.\n\nQuestion: Who was the first President of the United States?",
+    "generated_output": "The first US President was George Washington, who took office in 1789.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8080985316936792,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 19
+    },
+    "latency_s": 8.673055410385132,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: George Washington served as the inaugural commander-in-chief of the newly formed nation.\nSource c2: The first US President, George Washington, took office in 1789.\n\nQuestion: Who was the first President of the United States?",
+    "generated_output": "The first US President was George Washington, who took office in 1789.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8080985316936792,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 19
+    },
+    "latency_s": 8.960811853408813,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-017",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Common table salt is comprised of equal parts sodium and chlorine.\nSource c2: The ionic compound sodium chloride has the chemical formula NaCl.\n\nQuestion: What is the chemical formula for table salt?",
+    "generated_output": "The chemical formula for table salt is NaCl.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 5.287195920944214,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-017",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Common table salt is comprised of equal parts sodium and chlorine.\nSource c2: The ionic compound sodium chloride has the chemical formula NaCl.\n\nQuestion: What is the chemical formula for table salt?",
+    "generated_output": "The chemical formula for table salt is NaCl.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 8.024523973464966,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-017",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Common table salt is comprised of equal parts sodium and chlorine.\nSource c2: The ionic compound sodium chloride has the chemical formula NaCl.\n\nQuestion: What is the chemical formula for table salt?",
+    "generated_output": "The chemical formula for table salt is NaCl.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 7.960999965667725,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-017",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Common table salt is comprised of equal parts sodium and chlorine.\nSource c2: The ionic compound sodium chloride has the chemical formula NaCl.\n\nQuestion: What is the chemical formula for table salt?",
+    "generated_output": "The chemical formula for table salt is NaCl.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 93,
+      "output_tokens": 11
+    },
+    "latency_s": 8.20270824432373,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-018",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to the iron oxide prevalent on its surface, Mars appears reddish.\nSource c2: Mars is frequently referred to as the 'Red Planet' in popular culture.\n\nQuestion: Which planet is known as the Red Planet?",
+    "generated_output": "Mars is known as the Red Planet.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 98,
+      "output_tokens": 10
+    },
+    "latency_s": 5.404682159423828,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-018",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to the iron oxide prevalent on its surface, Mars appears reddish.\nSource c2: Mars is frequently referred to as the 'Red Planet' in popular culture.\n\nQuestion: Which planet is known as the Red Planet?",
+    "generated_output": "Mars is known as the Red Planet.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 98,
+      "output_tokens": 10
+    },
+    "latency_s": 7.162949323654175,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-018",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to the iron oxide prevalent on its surface, Mars appears reddish.\nSource c2: Mars is frequently referred to as the 'Red Planet' in popular culture.\n\nQuestion: Which planet is known as the Red Planet?",
+    "generated_output": "Mars is known as the Red Planet.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 98,
+      "output_tokens": 10
+    },
+    "latency_s": 7.420340538024902,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-018",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to the iron oxide prevalent on its surface, Mars appears reddish.\nSource c2: Mars is frequently referred to as the 'Red Planet' in popular culture.\n\nQuestion: Which planet is known as the Red Planet?",
+    "generated_output": "Mars is known as the Red Planet.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 98,
+      "output_tokens": 10
+    },
+    "latency_s": 7.8016204833984375,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-019",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Light travels through a vacuum at exactly 299,792,458 meters per second.\nSource c2: The universal physical constant 'c', the speed of light, is nearly 300,000 km/s.\n\nQuestion: What is the speed of light in a vacuum?",
+    "generated_output": "The speed of light in a vacuum is exactly 299,792,458 meters per second. This is nearly 300,000 km/s.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 117,
+      "output_tokens": 40
+    },
+    "latency_s": 9.649125814437866,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-019",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Light travels through a vacuum at exactly 299,792,458 meters per second.\nSource c2: The universal physical constant 'c', the speed of light, is nearly 300,000 km/s.\n\nQuestion: What is the speed of light in a vacuum?",
+    "generated_output": "The speed of light in a vacuum is exactly 299,792,458 meters per second. This is nearly 300,000 km/s.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8010200268215933,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 117,
+      "output_tokens": 40
+    },
+    "latency_s": 11.808247089385986,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-019",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Light travels through a vacuum at exactly 299,792,458 meters per second.\nSource c2: The universal physical constant 'c', the speed of light, is nearly 300,000 km/s.\n\nQuestion: What is the speed of light in a vacuum?",
+    "generated_output": "The speed of light in a vacuum is exactly 299,792,458 meters per second. This is nearly 300,000 km/s.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8010200268215933,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 117,
+      "output_tokens": 40
+    },
+    "latency_s": 11.417026042938232,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-019",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Light travels through a vacuum at exactly 299,792,458 meters per second.\nSource c2: The universal physical constant 'c', the speed of light, is nearly 300,000 km/s.\n\nQuestion: What is the speed of light in a vacuum?",
+    "generated_output": "The speed of light in a vacuum is exactly 299,792,458 meters per second. This is nearly 300,000 km/s.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8010200268215933,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 117,
+      "output_tokens": 40
+    },
+    "latency_s": 11.961347103118896,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-020",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Alexander Fleming's accidental discovery in 1928 revolutionized medicine.\nSource c2: Penicillin was discovered by Scottish researcher Alexander Fleming.\n\nQuestion: Who discovered penicillin?",
+    "generated_output": "Penicillin was discovered by Scottish researcher Alexander Fleming.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 12
+    },
+    "latency_s": 5.294513940811157,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-020",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Alexander Fleming's accidental discovery in 1928 revolutionized medicine.\nSource c2: Penicillin was discovered by Scottish researcher Alexander Fleming.\n\nQuestion: Who discovered penicillin?",
+    "generated_output": "Penicillin was discovered by Scottish researcher Alexander Fleming.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.66811570883658,
+    "trust_output": 0.2271147861277638,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 12
+    },
+    "latency_s": 7.985856771469116,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-020",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who discovered penicillin?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.66811570883658,
+    "trust_output": 0.2271147861277638,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 9.283261060714722,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-020",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who discovered penicillin?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.66811570883658,
+    "trust_output": 0.2271147861277638,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 8.006004571914673,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-021",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Reaching lengths of over 100 feet, the Antarctic blue whale is the largest animal ever known.\nSource c2: The blue whale dwarfs all other living mammals in sheer size and mass.\n\nQuestion: What is the largest mammal on Earth?",
+    "generated_output": "Based on the provided evidence, the Antarctic blue whale is the largest animal ever known and dwarfs all other living mammals in size and mass. Therefore, the largest mammal on Earth is the blue whale.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 105,
+      "output_tokens": 42
+    },
+    "latency_s": 9.612714290618896,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-021",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Reaching lengths of over 100 feet, the Antarctic blue whale is the largest animal ever known.\nSource c2: The blue whale dwarfs all other living mammals in sheer size and mass.\n\nQuestion: What is the largest mammal on Earth?",
+    "generated_output": "Based on the provided evidence, the Antarctic blue whale is the largest animal ever known and dwarfs all other living mammals in size and mass. Therefore, the largest mammal on Earth is the blue whale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 105,
+      "output_tokens": 42
+    },
+    "latency_s": 11.349588632583618,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-021",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Reaching lengths of over 100 feet, the Antarctic blue whale is the largest animal ever known.\nSource c2: The blue whale dwarfs all other living mammals in sheer size and mass.\n\nQuestion: What is the largest mammal on Earth?",
+    "generated_output": "Based on the provided evidence, the Antarctic blue whale is the largest animal ever known and dwarfs all other living mammals in size and mass. Therefore, the largest mammal on Earth is the blue whale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 105,
+      "output_tokens": 42
+    },
+    "latency_s": 12.419477939605713,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-021",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Reaching lengths of over 100 feet, the Antarctic blue whale is the largest animal ever known.\nSource c2: The blue whale dwarfs all other living mammals in sheer size and mass.\n\nQuestion: What is the largest mammal on Earth?",
+    "generated_output": "Based on the provided evidence, the Antarctic blue whale is the largest animal ever known and dwarfs all other living mammals in size and mass. Therefore, the largest mammal on Earth is the blue whale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 105,
+      "output_tokens": 42
+    },
+    "latency_s": 11.433027505874634,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-022",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The French government is centralized in Paris.\nSource c2: Paris serves as the capital and most populous city of France.\n\nQuestion: What is the capital of France?",
+    "generated_output": "The capital of France is Paris.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 86,
+      "output_tokens": 8
+    },
+    "latency_s": 4.633150815963745,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-022",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The French government is centralized in Paris.\nSource c2: Paris serves as the capital and most populous city of France.\n\nQuestion: What is the capital of France?",
+    "generated_output": "The capital of France is Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 86,
+      "output_tokens": 8
+    },
+    "latency_s": 7.452293157577515,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-022",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The French government is centralized in Paris.\nSource c2: Paris serves as the capital and most populous city of France.\n\nQuestion: What is the capital of France?",
+    "generated_output": "The capital of France is Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 86,
+      "output_tokens": 8
+    },
+    "latency_s": 8.004119873046875,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-022",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The French government is centralized in Paris.\nSource c2: Paris serves as the capital and most populous city of France.\n\nQuestion: What is the capital of France?",
+    "generated_output": "The capital of France is Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 86,
+      "output_tokens": 8
+    },
+    "latency_s": 7.5982372760772705,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-023",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: An adult skeleton is typically made up of 206 individual bones.\nSource c2: While infants are born with around 300 bones, they fuse together over time to leave 206 in a typical adult.\n\nQuestion: How many bones are in the adult human body?",
+    "generated_output": "An adult human body typically has 206 bones.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 112,
+      "output_tokens": 13
+    },
+    "latency_s": 6.042304992675781,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-023",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: An adult skeleton is typically made up of 206 individual bones.\nSource c2: While infants are born with around 300 bones, they fuse together over time to leave 206 in a typical adult.\n\nQuestion: How many bones are in the adult human body?",
+    "generated_output": "An adult human body typically has 206 bones.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 112,
+      "output_tokens": 13
+    },
+    "latency_s": 7.840970039367676,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-023",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: An adult skeleton is typically made up of 206 individual bones.\nSource c2: While infants are born with around 300 bones, they fuse together over time to leave 206 in a typical adult.\n\nQuestion: How many bones are in the adult human body?",
+    "generated_output": "An adult human body typically has 206 bones.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 112,
+      "output_tokens": 13
+    },
+    "latency_s": 8.238923788070679,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-023",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: An adult skeleton is typically made up of 206 individual bones.\nSource c2: While infants are born with around 300 bones, they fuse together over time to leave 206 in a typical adult.\n\nQuestion: How many bones are in the adult human body?",
+    "generated_output": "An adult human body typically has 206 bones.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 112,
+      "output_tokens": 13
+    },
+    "latency_s": 7.638442277908325,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-024",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to its rigid lattice structure, diamond is exceptionally hard.\nSource c2: Diamond ranks at the very top of the Mohs scale of mineral hardness.\n\nQuestion: What is the hardest naturally occurring mineral?",
+    "generated_output": "Based on the provided evidence, diamond is the hardest naturally occurring mineral, as it is exceptionally hard due to its rigid lattice structure and it ranks at the very top of the Mohs scale of mineral hardness.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 42
+    },
+    "latency_s": 9.49887990951538,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-024",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to its rigid lattice structure, diamond is exceptionally hard.\nSource c2: Diamond ranks at the very top of the Mohs scale of mineral hardness.\n\nQuestion: What is the hardest naturally occurring mineral?",
+    "generated_output": "Based on the provided evidence, diamond is the hardest naturally occurring mineral, as it is exceptionally hard due to its rigid lattice structure and it ranks at the very top of the Mohs scale of mineral hardness.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 42
+    },
+    "latency_s": 11.828203439712524,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-024",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to its rigid lattice structure, diamond is exceptionally hard.\nSource c2: Diamond ranks at the very top of the Mohs scale of mineral hardness.\n\nQuestion: What is the hardest naturally occurring mineral?",
+    "generated_output": "Based on the provided evidence, diamond is the hardest naturally occurring mineral, as it is exceptionally hard due to its rigid lattice structure and it ranks at the very top of the Mohs scale of mineral hardness.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 42
+    },
+    "latency_s": 11.439165115356445,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-024",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Due to its rigid lattice structure, diamond is exceptionally hard.\nSource c2: Diamond ranks at the very top of the Mohs scale of mineral hardness.\n\nQuestion: What is the hardest naturally occurring mineral?",
+    "generated_output": "Based on the provided evidence, diamond is the hardest naturally occurring mineral, as it is exceptionally hard due to its rigid lattice structure and it ranks at the very top of the Mohs scale of mineral hardness.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 42
+    },
+    "latency_s": 12.10362434387207,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-025",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The magical world of Hogwarts was created by British author J.K. Rowling.\nSource c2: J.K. Rowling wrote the seven-book Harry Potter fantasy series.\n\nQuestion: Who is the author of the Harry Potter series?",
+    "generated_output": "J.K. Rowling is the author of the Harry Potter series.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 14
+    },
+    "latency_s": 5.70162296295166,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-025",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The magical world of Hogwarts was created by British author J.K. Rowling.\nSource c2: J.K. Rowling wrote the seven-book Harry Potter fantasy series.\n\nQuestion: Who is the author of the Harry Potter series?",
+    "generated_output": "J.K. Rowling is the author of the Harry Potter series.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 14
+    },
+    "latency_s": 8.07661747932434,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-025",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The magical world of Hogwarts was created by British author J.K. Rowling.\nSource c2: J.K. Rowling wrote the seven-book Harry Potter fantasy series.\n\nQuestion: Who is the author of the Harry Potter series?",
+    "generated_output": "J.K. Rowling is the author of the Harry Potter series.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 14
+    },
+    "latency_s": 7.978939533233643,
+    "retries": 0
+  },
+  {
+    "case_id": "nc-025",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The magical world of Hogwarts was created by British author J.K. Rowling.\nSource c2: J.K. Rowling wrote the seven-book Harry Potter fantasy series.\n\nQuestion: Who is the author of the Harry Potter series?",
+    "generated_output": "J.K. Rowling is the author of the Harry Potter series.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 14
+    },
+    "latency_s": 8.125887870788574,
+    "retries": 0
+  }
+]

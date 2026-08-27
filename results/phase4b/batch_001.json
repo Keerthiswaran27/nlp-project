@@ -1,0 +1,711 @@
+[
+  {
+    "case_id": "nc-006",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.\nSource c2: Water boils at 212 degrees Fahrenheit when at sea level.\n\nQuestion: What is the boiling point of water at sea level?",
+    "generated_output": "The boiling point of water at sea level is 212 degrees Fahrenheit.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 108,
+      "output_tokens": 17
+    },
+    "latency_s": 4.950548887252808
+  },
+  {
+    "case_id": "nc-006",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.\nSource c2: Water boils at 212 degrees Fahrenheit when at sea level.\n\nQuestion: What is the boiling point of water at sea level?",
+    "generated_output": "The boiling point of water at sea level is 212 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5450720992194772,
+    "trust_output": 0.3305321677391296,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 108,
+      "output_tokens": 17
+    },
+    "latency_s": 9.051737546920776
+  },
+  {
+    "case_id": "nc-006",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.\nSource c2: Water boils at 212 degrees Fahrenheit when at sea level.\n\nQuestion: What is the boiling point of water at sea level?",
+    "generated_output": "The boiling point of water at sea level is 212 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5450720992194772,
+    "trust_output": 0.3305321677391296,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 108,
+      "output_tokens": 17
+    },
+    "latency_s": 8.477995157241821
+  },
+  {
+    "case_id": "nc-006",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: At one atmosphere of pressure, H2O transitions to a gaseous state at 100 degrees Celsius.\nSource c2: Water boils at 212 degrees Fahrenheit when at sea level.\n\nQuestion: What is the boiling point of water at sea level?",
+    "generated_output": "The boiling point of water at sea level is 212 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5450720992194772,
+    "trust_output": 0.3305321677391296,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 108,
+      "output_tokens": 17
+    },
+    "latency_s": 8.23606252670288
+  },
+  {
+    "case_id": "nc-007",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Leonardo da Vinci's masterpiece, the Mona Lisa, was painted in the early 16th century.\nSource c2: The famous portrait of Lisa Gherardini is permanently displayed at the Louvre in Paris.\n\nQuestion: Who painted the Mona Lisa and where is it located?",
+    "generated_output": "Leonardo da Vinci painted the Mona Lisa in the early 16th century, and it is permanently displayed at the Louvre in Paris.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 110,
+      "output_tokens": 30
+    },
+    "latency_s": 6.763352632522583
+  },
+  {
+    "case_id": "nc-007",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Leonardo da Vinci's masterpiece, the Mona Lisa, was painted in the early 16th century.\nSource c2: The famous portrait of Lisa Gherardini is permanently displayed at the Louvre in Paris.\n\nQuestion: Who painted the Mona Lisa and where is it located?",
+    "generated_output": "Leonardo da Vinci painted the Mona Lisa in the early 16th century, and it is permanently displayed at the Louvre in Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5875020609579876,
+    "trust_output": 0.29345791194214954,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 110,
+      "output_tokens": 30
+    },
+    "latency_s": 10.424862623214722
+  },
+  {
+    "case_id": "nc-007",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Leonardo da Vinci's masterpiece, the Mona Lisa, was painted in the early 16th century.\nSource c2: The famous portrait of Lisa Gherardini is permanently displayed at the Louvre in Paris.\n\nQuestion: Who painted the Mona Lisa and where is it located?",
+    "generated_output": "Leonardo da Vinci painted the Mona Lisa in the early 16th century, and it is permanently displayed at the Louvre in Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5875020609579876,
+    "trust_output": 0.29345791194214954,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 110,
+      "output_tokens": 30
+    },
+    "latency_s": 10.47305679321289
+  },
+  {
+    "case_id": "nc-007",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Leonardo da Vinci's masterpiece, the Mona Lisa, was painted in the early 16th century.\nSource c2: The famous portrait of Lisa Gherardini is permanently displayed at the Louvre in Paris.\n\nQuestion: Who painted the Mona Lisa and where is it located?",
+    "generated_output": "Leonardo da Vinci painted the Mona Lisa in the early 16th century, and it is permanently displayed at the Louvre in Paris.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5875020609579876,
+    "trust_output": 0.29345791194214954,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 110,
+      "output_tokens": 30
+    },
+    "latency_s": 9.816463708877563
+  },
+  {
+    "case_id": "nc-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: In the periodic table, the element with atomic number 79 is represented by the symbol Au.\nSource c2: Gold, known chemically as Au, is a highly sought-after precious metal.\n\nQuestion: What is the chemical symbol for Gold?",
+    "generated_output": "The chemical symbol for Gold is Au.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 9
+    },
+    "latency_s": 4.234347581863403
+  },
+  {
+    "case_id": "nc-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: In the periodic table, the element with atomic number 79 is represented by the symbol Au.\nSource c2: Gold, known chemically as Au, is a highly sought-after precious metal.\n\nQuestion: What is the chemical symbol for Gold?",
+    "generated_output": "The chemical symbol for Gold is Au.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 9
+    },
+    "latency_s": 7.704119682312012
+  },
+  {
+    "case_id": "nc-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: In the periodic table, the element with atomic number 79 is represented by the symbol Au.\nSource c2: Gold, known chemically as Au, is a highly sought-after precious metal.\n\nQuestion: What is the chemical symbol for Gold?",
+    "generated_output": "The chemical symbol for Gold is Au.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 9
+    },
+    "latency_s": 7.54478120803833
+  },
+  {
+    "case_id": "nc-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: In the periodic table, the element with atomic number 79 is represented by the symbol Au.\nSource c2: Gold, known chemically as Au, is a highly sought-after precious metal.\n\nQuestion: What is the chemical symbol for Gold?",
+    "generated_output": "The chemical symbol for Gold is Au.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 9
+    },
+    "latency_s": 7.037322044372559
+  },
+  {
+    "case_id": "nc-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The global conflict concluded in 1945 following the surrender of the Axis powers.\nSource c2: World War II officially came to a close on September 2, 1945.\n\nQuestion: When did World War II end?",
+    "generated_output": "World War II officially came to a close on September 2, 1945.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 20
+    },
+    "latency_s": 5.270553350448608
+  },
+  {
+    "case_id": "nc-009",
+    "system_id": "B",
+    "status": "ERROR",
+    "error_message": "(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')), '(Request ID: 20d397f3-7dd1-4a41-98dc-1fc836b2e9b1)')",
+    "latency_s": 23.457876205444336
+  },
+  {
+    "case_id": "nc-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The global conflict concluded in 1945 following the surrender of the Axis powers.\nSource c2: World War II officially came to a close on September 2, 1945.\n\nQuestion: When did World War II end?",
+    "generated_output": "World War II officially came to a close on September 2, 1945.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8034793145969936,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 20
+    },
+    "latency_s": 9.618711233139038
+  },
+  {
+    "case_id": "nc-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The global conflict concluded in 1945 following the surrender of the Axis powers.\nSource c2: World War II officially came to a close on September 2, 1945.\n\nQuestion: When did World War II end?",
+    "generated_output": "World War II officially came to a close on September 2, 1945.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8034793145969936,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 103,
+      "output_tokens": 20
+    },
+    "latency_s": 8.426725625991821
+  },
+  {
+    "case_id": "nc-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The skin acts as the body's largest organ, protecting internal structures.\nSource c2: The integumentary system, primarily consisting of the skin, accounts for about 15% of body weight.\n\nQuestion: What is the largest organ in the human body?",
+    "generated_output": "The largest organ in the human body is the skin.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 12
+    },
+    "latency_s": 4.2388691902160645
+  },
+  {
+    "case_id": "nc-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The skin acts as the body's largest organ, protecting internal structures.\nSource c2: The integumentary system, primarily consisting of the skin, accounts for about 15% of body weight.\n\nQuestion: What is the largest organ in the human body?",
+    "generated_output": "The largest organ in the human body is the skin.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 12
+    },
+    "latency_s": 7.413162708282471
+  },
+  {
+    "case_id": "nc-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The skin acts as the body's largest organ, protecting internal structures.\nSource c2: The integumentary system, primarily consisting of the skin, accounts for about 15% of body weight.\n\nQuestion: What is the largest organ in the human body?",
+    "generated_output": "The largest organ in the human body is the skin.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 12
+    },
+    "latency_s": 8.20323657989502
+  },
+  {
+    "case_id": "nc-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The skin acts as the body's largest organ, protecting internal structures.\nSource c2: The integumentary system, primarily consisting of the skin, accounts for about 15% of body weight.\n\nQuestion: What is the largest organ in the human body?",
+    "generated_output": "The largest organ in the human body is the skin.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 12
+    },
+    "latency_s": 7.497581958770752
+  },
+  {
+    "case_id": "nc-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Tragedy of Hamlet, Prince of Denmark was penned by William Shakespeare.\nSource c2: Shakespeare's longest play, Hamlet, was written between 1599 and 1601.\n\nQuestion: Who wrote the play Hamlet?",
+    "generated_output": "The play Hamlet was written by William Shakespeare.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 11
+    },
+    "latency_s": 4.455085515975952
+  },
+  {
+    "case_id": "nc-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Tragedy of Hamlet, Prince of Denmark was penned by William Shakespeare.\nSource c2: Shakespeare's longest play, Hamlet, was written between 1599 and 1601.\n\nQuestion: Who wrote the play Hamlet?",
+    "generated_output": "The play Hamlet was written by William Shakespeare.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 11
+    },
+    "latency_s": 8.090919971466064
+  },
+  {
+    "case_id": "nc-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Tragedy of Hamlet, Prince of Denmark was penned by William Shakespeare.\nSource c2: Shakespeare's longest play, Hamlet, was written between 1599 and 1601.\n\nQuestion: Who wrote the play Hamlet?",
+    "generated_output": "The play Hamlet was written by William Shakespeare.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 11
+    },
+    "latency_s": 8.079555988311768
+  },
+  {
+    "case_id": "nc-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Tragedy of Hamlet, Prince of Denmark was penned by William Shakespeare.\nSource c2: Shakespeare's longest play, Hamlet, was written between 1599 and 1601.\n\nQuestion: Who wrote the play Hamlet?",
+    "generated_output": "The play Hamlet was written by William Shakespeare.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 106,
+      "output_tokens": 11
+    },
+    "latency_s": 8.138835668563843
+  },
+  {
+    "case_id": "nc-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Transactions in Tokyo are typically conducted using the Japanese Yen.\nSource c2: The official currency of Japan is the yen, denoted by the symbol \ufffd.\n\nQuestion: What is the currency of Japan?",
+    "generated_output": "The official currency of Japan is the yen.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 10
+    },
+    "latency_s": 4.050717115402222
+  },
+  {
+    "case_id": "nc-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Transactions in Tokyo are typically conducted using the Japanese Yen.\nSource c2: The official currency of Japan is the yen, denoted by the symbol \ufffd.\n\nQuestion: What is the currency of Japan?",
+    "generated_output": "The official currency of Japan is the yen.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 10
+    },
+    "latency_s": 7.399529933929443
+  },
+  {
+    "case_id": "nc-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Transactions in Tokyo are typically conducted using the Japanese Yen.\nSource c2: The official currency of Japan is the yen, denoted by the symbol \ufffd.\n\nQuestion: What is the currency of Japan?",
+    "generated_output": "The official currency of Japan is the yen.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 10
+    },
+    "latency_s": 7.683946847915649
+  },
+  {
+    "case_id": "nc-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Transactions in Tokyo are typically conducted using the Japanese Yen.\nSource c2: The official currency of Japan is the yen, denoted by the symbol \ufffd.\n\nQuestion: What is the currency of Japan?",
+    "generated_output": "The official currency of Japan is the yen.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 94,
+      "output_tokens": 10
+    },
+    "latency_s": 7.591693162918091
+  },
+  {
+    "case_id": "nc-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Most geographic models taught in English-speaking countries recognize seven distinct continents.\nSource c2: The seven-continent model includes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nQuestion: How many continents are there?",
+    "generated_output": "There are seven continents according to the most commonly taught geographic models in English-speaking countries. These are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 37
+    },
+    "latency_s": 7.665092706680298
+  },
+  {
+    "case_id": "nc-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Most geographic models taught in English-speaking countries recognize seven distinct continents.\nSource c2: The seven-continent model includes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nQuestion: How many continents are there?",
+    "generated_output": "There are seven continents according to the most commonly taught geographic models in English-speaking countries. These are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 37
+    },
+    "latency_s": 10.59403920173645
+  },
+  {
+    "case_id": "nc-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Most geographic models taught in English-speaking countries recognize seven distinct continents.\nSource c2: The seven-continent model includes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nQuestion: How many continents are there?",
+    "generated_output": "There are seven continents according to the most commonly taught geographic models in English-speaking countries. These are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 37
+    },
+    "latency_s": 11.257080554962158
+  },
+  {
+    "case_id": "nc-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Most geographic models taught in English-speaking countries recognize seven distinct continents.\nSource c2: The seven-continent model includes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nQuestion: How many continents are there?",
+    "generated_output": "There are seven continents according to the most commonly taught geographic models in English-speaking countries. These are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 37
+    },
+    "latency_s": 10.709786176681519
+  },
+  {
+    "case_id": "nc-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Mount Everest holds the record for the highest elevation above sea level.\nSource c2: Peaking at 8,848 meters, Everest is the Earth's highest mountain.\n\nQuestion: What is the tallest mountain in the world?",
+    "generated_output": "The tallest mountain in the world, measured from its peak above sea level, is Mount Everest, peaking at 8,848 meters.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 31
+    },
+    "latency_s": 6.751458406448364
+  },
+  {
+    "case_id": "nc-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Mount Everest holds the record for the highest elevation above sea level.\nSource c2: Peaking at 8,848 meters, Everest is the Earth's highest mountain.\n\nQuestion: What is the tallest mountain in the world?",
+    "generated_output": "The tallest mountain in the world, measured from its peak above sea level, is Mount Everest, peaking at 8,848 meters.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 31
+    },
+    "latency_s": 10.072863340377808
+  },
+  {
+    "case_id": "nc-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Mount Everest holds the record for the highest elevation above sea level.\nSource c2: Peaking at 8,848 meters, Everest is the Earth's highest mountain.\n\nQuestion: What is the tallest mountain in the world?",
+    "generated_output": "The tallest mountain in the world, measured from its peak above sea level, is Mount Everest, peaking at 8,848 meters.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 31
+    },
+    "latency_s": 10.09418535232544
+  },
+  {
+    "case_id": "nc-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Mount Everest holds the record for the highest elevation above sea level.\nSource c2: Peaking at 8,848 meters, Everest is the Earth's highest mountain.\n\nQuestion: What is the tallest mountain in the world?",
+    "generated_output": "The tallest mountain in the world, measured from its peak above sea level, is Mount Everest, peaking at 8,848 meters.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 31
+    },
+    "latency_s": 10.63265609741211
+  },
+  {
+    "case_id": "nc-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Unlike most of South America, the predominant language in Brazil is Portuguese.\nSource c2: Portuguese is the official and national language of Brazil.\n\nQuestion: What is the primary language spoken in Brazil?",
+    "generated_output": "Based on the provided evidence, the primary language spoken in Brazil is Portuguese.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 16
+    },
+    "latency_s": 4.964715003967285
+  },
+  {
+    "case_id": "nc-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Unlike most of South America, the predominant language in Brazil is Portuguese.\nSource c2: Portuguese is the official and national language of Brazil.\n\nQuestion: What is the primary language spoken in Brazil?",
+    "generated_output": "Based on the provided evidence, the primary language spoken in Brazil is Portuguese.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 16
+    },
+    "latency_s": 9.018739938735962
+  },
+  {
+    "case_id": "nc-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Unlike most of South America, the predominant language in Brazil is Portuguese.\nSource c2: Portuguese is the official and national language of Brazil.\n\nQuestion: What is the primary language spoken in Brazil?",
+    "generated_output": "Based on the provided evidence, the primary language spoken in Brazil is Portuguese.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 16
+    },
+    "latency_s": 9.352514505386353
+  },
+  {
+    "case_id": "nc-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Unlike most of South America, the predominant language in Brazil is Portuguese.\nSource c2: Portuguese is the official and national language of Brazil.\n\nQuestion: What is the primary language spoken in Brazil?",
+    "generated_output": "Based on the provided evidence, the primary language spoken in Brazil is Portuguese.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NO_CONFLICT",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 16
+    },
+    "latency_s": 8.854732990264893
+  }
+]

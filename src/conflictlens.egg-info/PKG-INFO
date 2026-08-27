@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: conflictlens
+Version: 0.1.0
+Summary: ConflictLens: Research prototype for studying knowledge conflicts in RAG.
+Author-email: Research Team <research@example.com>
+Requires-Python: >=3.9
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: chromadb>=0.4.0
+Requires-Dist: sentence-transformers>=2.2.2
+Requires-Dist: pypdf2>=3.0.0
+Requires-Dist: pyyaml>=6.0.1
+Requires-Dist: pytest>=7.0.0
+Requires-Dist: tqdm>=4.65.0
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"

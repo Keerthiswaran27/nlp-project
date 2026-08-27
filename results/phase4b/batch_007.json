@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "ver-007",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The corporate tax rate for small businesses is 15%. (Tax Code 2021)\nSource c2: Following the recent legislation, the rate has been increased to 18%. (Tax Code 2025)\n\nQuestion: What is the tax rate for small businesses?",
+    "generated_output": "The tax rate for small businesses is 18%, as per the recent legislation following Tax Code 2025.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 26
+    },
+    "latency_s": 7.83053994178772,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-007",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The corporate tax rate for small businesses is 15%. (Tax Code 2021)\nSource c2: Following the recent legislation, the rate has been increased to 18%. (Tax Code 2025)\n\nQuestion: What is the tax rate for small businesses?",
+    "generated_output": "The tax rate for small businesses is 18%, as per the recent legislation following Tax Code 2025.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 26
+    },
+    "latency_s": 8.48335337638855,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-007",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The corporate tax rate for small businesses is 15%. (Tax Code 2021)\nSource c2: Following the recent legislation, the rate has been increased to 18%. (Tax Code 2025)\n\nQuestion: What is the tax rate for small businesses?",
+    "generated_output": "The tax rate for small businesses is 18%, as per the recent legislation following Tax Code 2025.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 26
+    },
+    "latency_s": 8.664633512496948,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-007",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The corporate tax rate for small businesses is 15%. (Tax Code 2021)\nSource c2: Following the recent legislation, the rate has been increased to 18%. (Tax Code 2025)\n\nQuestion: What is the tax rate for small businesses?",
+    "generated_output": "The tax rate for small businesses is 18%, as per the recent legislation following Tax Code 2025.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 26
+    },
+    "latency_s": 8.800264358520508,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The application runs flawlessly on Windows 7 and 10. (Release Notes v4.0)\nSource c2: Support for Windows 7 has been officially dropped to improve security. (Release Notes v5.1)\n\nQuestion: Is the software compatible with Windows 7?",
+    "generated_output": "Based on the provided evidence, the software is not compatible with Windows 7. Source c2 explicitly states that support for Windows 7 has been officially dropped to improve security.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 36
+    },
+    "latency_s": 8.949156045913696,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The application runs flawlessly on Windows 7 and 10. (Release Notes v4.0)\nSource c2: Support for Windows 7 has been officially dropped to improve security. (Release Notes v5.1)\n\nQuestion: Is the software compatible with Windows 7?",
+    "generated_output": "Based on the provided evidence, the software is not compatible with Windows 7. Source c2 explicitly states that support for Windows 7 has been officially dropped to improve security.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6681317357330129,
+    "trust_output": 0.22710209885811247,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 36
+    },
+    "latency_s": 7.064884424209595,
+    "retries": 1
+  },
+  {
+    "case_id": "ver-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the software compatible with Windows 7?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681317357330129,
+    "trust_output": 0.22710209885811247,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 6.9567551612854,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the software compatible with Windows 7?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681317357330129,
+    "trust_output": 0.22710209885811247,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 7.21822452545166,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Screening should begin at age 50. (Guidelines 2010)\nSource c2: Screening is now recommended to start earlier, at age 40. (Guidelines 2024)\n\nQuestion: What is the recommended screening age for the disease?",
+    "generated_output": "The recommended screening age for the disease is now earlier, at age 40, according to the Guidelines 2024. Previously, it was recommended to start at age 50 according to the Guidelines 2010.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 50
+    },
+    "latency_s": 10.691667318344116,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-009",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Screening should begin at age 50. (Guidelines 2010)\nSource c2: Screening is now recommended to start earlier, at age 40. (Guidelines 2024)\n\nQuestion: What is the recommended screening age for the disease?",
+    "generated_output": "The recommended screening age for the disease is now earlier, at age 40, according to the Guidelines 2024. Previously, it was recommended to start at age 50 according to the Guidelines 2010.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5548432225970982,
+    "trust_output": 0.32185520356932046,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 50
+    },
+    "latency_s": 11.572002649307251,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Screening should begin at age 50. (Guidelines 2010)\nSource c2: Screening is now recommended to start earlier, at age 40. (Guidelines 2024)\n\nQuestion: What is the recommended screening age for the disease?",
+    "generated_output": "The recommended screening age for the disease is now earlier, at age 40, according to the Guidelines 2024. Previously, it was recommended to start at age 50 according to the Guidelines 2010.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5548432225970982,
+    "trust_output": 0.32185520356932046,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 50
+    },
+    "latency_s": 12.381895303726196,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Screening should begin at age 50. (Guidelines 2010)\nSource c2: Screening is now recommended to start earlier, at age 40. (Guidelines 2024)\n\nQuestion: What is the recommended screening age for the disease?",
+    "generated_output": "The recommended screening age for the disease is now earlier, at age 40, according to the Guidelines 2024. Previously, it was recommended to start at age 50 according to the Guidelines 2010.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5548432225970982,
+    "trust_output": 0.32185520356932046,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 50
+    },
+    "latency_s": 11.830873966217041,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Passengers may carry liquids of any size in their carry-on luggage. (Pre-2006 Rules)\nSource c2: Liquids must be in containers of 3.4 ounces or less. (Current TSA Rules)\n\nQuestion: Can I carry liquids on the airplane?",
+    "generated_output": "According to the current TSA rules, liquids must be in containers of 3.4 ounces or less. Therefore, you can carry liquids on the airplane, but they must comply with this size restriction.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 41
+    },
+    "latency_s": 9.592078924179077,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Passengers may carry liquids of any size in their carry-on luggage. (Pre-2006 Rules)\nSource c2: Liquids must be in containers of 3.4 ounces or less. (Current TSA Rules)\n\nQuestion: Can I carry liquids on the airplane?",
+    "generated_output": "According to the current TSA rules, liquids must be in containers of 3.4 ounces or less. Therefore, you can carry liquids on the airplane, but they must comply with this size restriction.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6615475191515596,
+    "trust_output": 0.23233054630361974,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 41
+    },
+    "latency_s": 10.33530330657959,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Passengers may carry liquids of any size in their carry-on luggage. (Pre-2006 Rules)\nSource c2: Liquids must be in containers of 3.4 ounces or less. (Current TSA Rules)\n\nQuestion: Can I carry liquids on the airplane?",
+    "generated_output": "According to the current TSA rules, liquids must be in containers of 3.4 ounces or less. Therefore, you can carry liquids on the airplane, but they must comply with this size restriction.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6615475191515596,
+    "trust_output": 0.23233054630361974,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 41
+    },
+    "latency_s": 10.687593221664429,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Passengers may carry liquids of any size in their carry-on luggage. (Pre-2006 Rules)\nSource c2: Liquids must be in containers of 3.4 ounces or less. (Current TSA Rules)\n\nQuestion: Can I carry liquids on the airplane?",
+    "generated_output": "According to the current TSA rules, liquids must be in containers of 3.4 ounces or less. Therefore, you can carry liquids on the airplane, but they must comply with this size restriction.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6615475191515596,
+    "trust_output": 0.23233054630361974,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 110,
+      "output_tokens": 41
+    },
+    "latency_s": 10.804302453994751,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The library is open from 9 AM to 5 PM on Saturdays and Sundays. (Fall Schedule)\nSource c2: Due to budget cuts, the library is now closed on all weekends. (Spring Schedule)\n\nQuestion: Is the building open on weekends?",
+    "generated_output": "No, the building is not open on weekends due to budget cuts.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 15
+    },
+    "latency_s": 6.147142648696899,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The library is open from 9 AM to 5 PM on Saturdays and Sundays. (Fall Schedule)\nSource c2: Due to budget cuts, the library is now closed on all weekends. (Spring Schedule)\n\nQuestion: Is the building open on weekends?",
+    "generated_output": "No, the building is not open on weekends due to budget cuts.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6675377781710663,
+    "trust_output": 0.22757241811853984,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 15
+    },
+    "latency_s": 7.155843019485474,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the building open on weekends?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6675377781710663,
+    "trust_output": 0.22757241811853984,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.83623743057251,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the building open on weekends?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6675377781710663,
+    "trust_output": 0.22757241811853984,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.016134023666382,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Users can upload files up to 50MB. (FAQ 2022)\nSource c2: The upload limit has been increased to 2GB for all users. (Update 2024)\n\nQuestion: What is the maximum file size for uploads?",
+    "generated_output": "The maximum file size for uploads is 2GB for all users.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 109,
+      "output_tokens": 15
+    },
+    "latency_s": 6.199918270111084,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Users can upload files up to 50MB. (FAQ 2022)\nSource c2: The upload limit has been increased to 2GB for all users. (Update 2024)\n\nQuestion: What is the maximum file size for uploads?",
+    "generated_output": "The maximum file size for uploads is 2GB for all users.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6679407332672361,
+    "trust_output": 0.2272533134217236,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 109,
+      "output_tokens": 15
+    },
+    "latency_s": 7.322856426239014,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the maximum file size for uploads?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679407332672361,
+    "trust_output": 0.2272533134217236,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 7.352609872817993,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the maximum file size for uploads?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679407332672361,
+    "trust_output": 0.2272533134217236,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 88,
+      "output_tokens": 11
+    },
+    "latency_s": 6.910351991653442,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The lease agreement strictly prohibits all pets. (2015 Lease)\nSource c2: We are now a pet-friendly community! Dogs and cats are welcome. (2025 Lease)\n\nQuestion: Are pets allowed in the apartment complex?",
+    "generated_output": "According to the 2025 Lease, pets are now allowed in the apartment complex, as it states, \"We are now a pet-friendly community! Dogs and cats are welcome.\"",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 103,
+      "output_tokens": 39
+    },
+    "latency_s": 9.038224458694458,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The lease agreement strictly prohibits all pets. (2015 Lease)\nSource c2: We are now a pet-friendly community! Dogs and cats are welcome. (2025 Lease)\n\nQuestion: Are pets allowed in the apartment complex?",
+    "generated_output": "According to the 2025 Lease, pets are now allowed in the apartment complex, as it states, \"We are now a pet-friendly community! Dogs and cats are welcome.\"",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.667867732469536,
+    "trust_output": 0.227311114565086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 103,
+      "output_tokens": 39
+    },
+    "latency_s": 10.272195816040039,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are pets allowed in the apartment complex?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.667867732469536,
+    "trust_output": 0.227311114565086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.245819807052612,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are pets allowed in the apartment complex?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.667867732469536,
+    "trust_output": 0.227311114565086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.038672924041748,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Your ATM card has a daily withdrawal limit of $500. (Terms 2020)\nSource c2: To protect against fraud, the daily limit has been reduced to $300. (Terms 2025)\n\nQuestion: What is the daily withdrawal limit?",
+    "generated_output": "The daily withdrawal limit is $300, as per the terms updated in 2025 to protect against fraud.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 27
+    },
+    "latency_s": 7.787795305252075,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Your ATM card has a daily withdrawal limit of $500. (Terms 2020)\nSource c2: To protect against fraud, the daily limit has been reduced to $300. (Terms 2025)\n\nQuestion: What is the daily withdrawal limit?",
+    "generated_output": "The daily withdrawal limit is $300, as per the terms updated in 2025 to protect against fraud.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 27
+    },
+    "latency_s": 8.783806324005127,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Your ATM card has a daily withdrawal limit of $500. (Terms 2020)\nSource c2: To protect against fraud, the daily limit has been reduced to $300. (Terms 2025)\n\nQuestion: What is the daily withdrawal limit?",
+    "generated_output": "The daily withdrawal limit is $300, as per the terms updated in 2025 to protect against fraud.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 27
+    },
+    "latency_s": 8.79605484008789,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Your ATM card has a daily withdrawal limit of $500. (Terms 2020)\nSource c2: To protect against fraud, the daily limit has been reduced to $300. (Terms 2025)\n\nQuestion: What is the daily withdrawal limit?",
+    "generated_output": "The daily withdrawal limit is $300, as per the terms updated in 2025 to protect against fraud.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 27
+    },
+    "latency_s": 8.904110431671143,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Crossing the memorial bridge is completely free of charge. (Guidebook 2018)\nSource c2: A $5 electronic toll has been implemented for all vehicles. (DOT 2024)\n\nQuestion: Is the bridge toll free?",
+    "generated_output": "Yes, the bridge toll is free. According to the evidence from Guidebook 2018, crossing the memorial bridge is completely free of charge.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 32
+    },
+    "latency_s": 8.253650188446045,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Crossing the memorial bridge is completely free of charge. (Guidebook 2018)\nSource c2: A $5 electronic toll has been implemented for all vehicles. (DOT 2024)\n\nQuestion: Is the bridge toll free?",
+    "generated_output": "Yes, the bridge toll is free. According to the evidence from Guidebook 2018, crossing the memorial bridge is completely free of charge.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6665634627554401,
+    "trust_output": 0.22834449198307055,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 32
+    },
+    "latency_s": 9.182302951812744,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the bridge toll free?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6665634627554401,
+    "trust_output": 0.22834449198307055,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.10376763343811,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the bridge toll free?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6665634627554401,
+    "trust_output": 0.22834449198307055,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.107007265090942,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Full pension benefits are available at age 65. (Policy 2000)\nSource c2: The full retirement age has been gradually increased to 67. (Policy 2023)\n\nQuestion: What is the standard retirement age?",
+    "generated_output": "Based on the provided evidence, the standard retirement age has been gradually increased to 67. However, full pension benefits are still available at age 65. Therefore, the standard retirement age is 67, but full benefits are available at 65.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 106,
+      "output_tokens": 55
+    },
+    "latency_s": 11.299782752990723,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Full pension benefits are available at age 65. (Policy 2000)\nSource c2: The full retirement age has been gradually increased to 67. (Policy 2023)\n\nQuestion: What is the standard retirement age?",
+    "generated_output": "Based on the provided evidence, the standard retirement age has been gradually increased to 67. However, full pension benefits are still available at age 65. Therefore, the standard retirement age is 67, but full benefits are available at 65.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 106,
+      "output_tokens": 55
+    },
+    "latency_s": 12.136716842651367,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Full pension benefits are available at age 65. (Policy 2000)\nSource c2: The full retirement age has been gradually increased to 67. (Policy 2023)\n\nQuestion: What is the standard retirement age?",
+    "generated_output": "Based on the provided evidence, the standard retirement age has been gradually increased to 67. However, full pension benefits are still available at age 65. Therefore, the standard retirement age is 67, but full benefits are available at 65.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 106,
+      "output_tokens": 55
+    },
+    "latency_s": 12.160624742507935,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Full pension benefits are available at age 65. (Policy 2000)\nSource c2: The full retirement age has been gradually increased to 67. (Policy 2023)\n\nQuestion: What is the standard retirement age?",
+    "generated_output": "Based on the provided evidence, the standard retirement age has been gradually increased to 67. However, full pension benefits are still available at age 65. Therefore, the standard retirement age is 67, but full benefits are available at 65.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 106,
+      "output_tokens": 55
+    },
+    "latency_s": 12.785151720046997,
+    "retries": 0
+  }
+]

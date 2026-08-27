@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conflictlens"
+version = "0.1.0"
+description = "ConflictLens: Research prototype for studying knowledge conflicts in RAG."
+authors = [
+    { name = "Research Team", email = "research@example.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0.0",
+    "chromadb>=0.4.0",
+    "sentence-transformers>=2.2.2",
+    "pypdf2>=3.0.0",
+    "pyyaml>=6.0.1",
+    "pytest>=7.0.0",
+    "tqdm>=4.65.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "flake8"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,12 @@
+pydantic>=2.0.0
+chromadb>=0.4.0
+sentence-transformers>=2.2.2
+pypdf2>=3.0.0
+pyyaml>=6.0.1
+pytest>=7.0.0
+tqdm>=4.65.0
+
+[dev]
+pytest
+black
+flake8

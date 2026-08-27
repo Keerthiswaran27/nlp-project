@@ -1,0 +1,21 @@
+{
+  "case_id": "REPLACE_ME",
+  "query": "REPLACE_ME",
+  "domain": "REPLACE_ME",
+  "case_type": "REPLACE_ME_REAL_OR_CONTROLLED",
+  "source_documents": [],
+  "retrieved_chunks": [],
+  "conflict_exists": null,
+  "conflict_type": null,
+  "severity": null,
+  "evidence_correctness": null,
+  "expected_policy_action": null,
+  "source_provenance": {
+    "source_identity": "REPLACE_ME",
+    "source_url": "REPLACE_ME",
+    "acquisition_date": "REPLACE_ME",
+    "original_context": "REPLACE_ME"
+  },
+  "original_annotations": [],
+  "annotation_notes": "Annotator should fill conflict_exists, conflict_type, severity, evidence_correctness, and expected_policy_action."
+}

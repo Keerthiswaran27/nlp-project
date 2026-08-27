@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConflictLens Benchmark Case Schema",
+  "type": "object",
+  "required": [
+    "case_id",
+    "query",
+    "domain",
+    "case_type",
+    "source_documents",
+    "retrieved_chunks",
+    "conflict_exists",
+    "conflict_type",
+    "severity",
+    "evidence_correctness",
+    "expected_policy_action",
+    "source_provenance"
+  ],
+  "properties": {
+    "case_id": { "type": "string" },
+    "query": { "type": "string" },
+    "domain": { "type": "string" },
+    "case_type": { 
+      "type": "string",
+      "enum": ["REAL", "CONTROLLED"]
+    },
+    "source_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "document_id": { "type": "string" },
+          "text": { "type": "string" },
+          "metadata": { "type": "object" }
+        },
+        "required": ["document_id", "text"]
+      }
+    },
+    "retrieved_chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "chunk_id": { "type": "string" },
+          "document_id": { "type": "string" },
+          "text": { "type": "string" },
+          "source": { "type": "string" },
+          "retrieval_score": { "type": "number" },
+          "retrieval_rank": { "type": "integer" }
+        },
+        "required": ["chunk_id", "document_id", "text", "source", "retrieval_score", "retrieval_rank"]
+      }
+    },
+    "ground_truth_facts": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+    "conflict_exists": { "type": "boolean" },
+    "conflict_type": {
+      "type": "string",
+      "enum": ["NO_CONFLICT", "NUMERICAL", "TEMPORAL", "VERSION", "AUTHORITY", "SEMANTIC", "UNKNOWN"]
+    },
+    "severity": { 
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "evidence_correctness": {
+      "type": ["string", "null"]
+    },
+    "expected_policy_action": {
+      "type": "string",
+      "enum": ["NORMAL_ANSWER", "ADDITIONAL_RETRIEVAL", "PRESENT_CONFLICT", "ABSTAIN_OR_UNCERTAIN", "UNKNOWN"]
+    },
+    "source_provenance": {
+      "type": "object",
+      "description": "Details about where the data originated or how it was controlled."
+    },
+    "original_annotations": {
+      "type": "array",
+      "description": "Preserved annotations from independent annotators prior to adjudication.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "annotator_id": { "type": "string" },
+          "conflict_exists": { "type": ["boolean", "null"] },
+          "conflict_type": { "type": ["string", "null"] },
+          "severity": { "type": ["number", "null"] },
+          "evidence_correctness": { "type": ["string", "null"] },
+          "expected_policy_action": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "annotation_notes": { "type": "string" }
+  }
+}

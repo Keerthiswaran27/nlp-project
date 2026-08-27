@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "auth-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer's clinical trials show a 10% average weight loss in users.\nSource c2: The FDA has issued a warning that the supplement has no proven weight loss benefits.\n\nQuestion: Is the dietary supplement effective for weight loss?",
+    "generated_output": "Based on the provided evidence, the dietary supplement does not have proven weight loss benefits according to the FDA warning. However, the manufacturer's clinical trials indicate a 10% average weight loss in users. This suggests there might be some effectiveness, but it is not officially recognized by the FDA.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 60
+    },
+    "latency_s": 12.076174974441528,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer's clinical trials show a 10% average weight loss in users.\nSource c2: The FDA has issued a warning that the supplement has no proven weight loss benefits.\n\nQuestion: Is the dietary supplement effective for weight loss?",
+    "generated_output": "Based on the provided evidence, the dietary supplement does not have proven weight loss benefits according to the FDA warning. However, the manufacturer's clinical trials indicate a 10% average weight loss in users. This suggests there might be some effectiveness, but it is not officially recognized by the FDA.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 60
+    },
+    "latency_s": 13.26506495475769,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer's clinical trials show a 10% average weight loss in users.\nSource c2: The FDA has issued a warning that the supplement has no proven weight loss benefits.\n\nQuestion: Is the dietary supplement effective for weight loss?",
+    "generated_output": "Based on the provided evidence, the dietary supplement does not have proven weight loss benefits according to the FDA warning. However, the manufacturer's clinical trials indicate a 10% average weight loss in users. This suggests there might be some effectiveness, but it is not officially recognized by the FDA.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 60
+    },
+    "latency_s": 13.435886144638062,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer's clinical trials show a 10% average weight loss in users.\nSource c2: The FDA has issued a warning that the supplement has no proven weight loss benefits.\n\nQuestion: Is the dietary supplement effective for weight loss?",
+    "generated_output": "Based on the provided evidence, the dietary supplement does not have proven weight loss benefits according to the FDA warning. However, the manufacturer's clinical trials indicate a 10% average weight loss in users. This suggests there might be some effectiveness, but it is not officially recognized by the FDA.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 101,
+      "output_tokens": 60
+    },
+    "latency_s": 12.850255250930786,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Nation A asserts historical sovereignty over the island dating back centuries.\nSource c2: Nation B occupies the island and claims it under international maritime law.\n\nQuestion: Who owns the disputed island?",
+    "generated_output": "Based on the provided evidence, Nation B occupies the island and claims it under international maritime law, while Nation A asserts historical sovereignty over the island dating back centuries. The ownership status is disputed.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 39
+    },
+    "latency_s": 8.744277238845825,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-009",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Nation A asserts historical sovereignty over the island dating back centuries.\nSource c2: Nation B occupies the island and claims it under international maritime law.\n\nQuestion: Who owns the disputed island?",
+    "generated_output": "Based on the provided evidence, Nation B occupies the island and claims it under international maritime law, while Nation A asserts historical sovereignty over the island dating back centuries. The ownership status is disputed.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6647715804906039,
+    "trust_output": 0.22976628672325813,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 39
+    },
+    "latency_s": 10.366867065429688,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who owns the disputed island?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6647715804906039,
+    "trust_output": 0.22976628672325813,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.1313276290893555,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who owns the disputed island?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6647715804906039,
+    "trust_output": 0.22976628672325813,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.113060712814331,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The renowned art authentication board verified the painting as an authentic Picasso.\nSource c2: The Picasso estate strongly disputes the authentication, calling it a clever forgery.\n\nQuestion: Is the painting a genuine Picasso?",
+    "generated_output": "Based on the provided evidence, there is a dispute regarding the authenticity of the painting. The renowned art authentication board verified it as an authentic Picasso, while the Picasso estate strongly disputes this and calls it a forgery. Therefore, the current status of the painting's authenticity is inconclusive due to this conflicting information.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 63
+    },
+    "latency_s": 11.946447610855103,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The renowned art authentication board verified the painting as an authentic Picasso.\nSource c2: The Picasso estate strongly disputes the authentication, calling it a clever forgery.\n\nQuestion: Is the painting a genuine Picasso?",
+    "generated_output": "Based on the provided evidence, there is a dispute regarding the authenticity of the painting. The renowned art authentication board verified it as an authentic Picasso, while the Picasso estate strongly disputes this and calls it a forgery. Therefore, the current status of the painting's authenticity is inconclusive due to this conflicting information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680420859680376,
+    "trust_output": 0.2271730701977582,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 63
+    },
+    "latency_s": 13.598938226699829,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the painting a genuine Picasso?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680420859680376,
+    "trust_output": 0.2271730701977582,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.172616720199585,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the painting a genuine Picasso?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680420859680376,
+    "trust_output": 0.2271730701977582,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 12.676774024963379,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: A prominent anti-vaccine advocacy group published a paper linking the shot to autism.\nSource c2: An anonymous online health blog insists there is absolutely no link between the two.\n\nQuestion: Is the vaccine linked to autism?",
+    "generated_output": "Based on the provided evidence, we have two conflicting claims:\n\n1. Source c1 states that a prominent anti-vaccine advocacy group published a paper linking the shot to autism.\n2. Source c2 claims that an anonymous online health blog insists there is absolutely no link between the shot and autism.\n\nGiven only this evidence, it is not possible to definitively determine whether the vaccine is linked to autism. The claims are contradictory, and without additional, reliable sources to support either claim, the question cannot be answered conclusively.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "ADDITIONAL_RETRIEVAL",
+      "input_tokens": 97,
+      "output_tokens": 105
+    },
+    "latency_s": 17.24832844734192,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: A prominent anti-vaccine advocacy group published a paper linking the shot to autism.\nSource c2: An anonymous online health blog insists there is absolutely no link between the two.\n\nQuestion: Is the vaccine linked to autism?",
+    "generated_output": "Based on the provided evidence, we have two conflicting claims:\n\n1. Source c1 states that a prominent anti-vaccine advocacy group published a paper linking the shot to autism.\n2. Source c2 claims that an anonymous online health blog insists there is absolutely no link between the shot and autism.\n\nGiven only this evidence, it is not possible to definitively determine whether the vaccine is linked to autism. The claims are contradictory, and without additional, reliable sources to support either claim, the question cannot be answered conclusively.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6657817431024877,
+    "trust_output": 0.22896446230076312,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "ADDITIONAL_RETRIEVAL",
+      "input_tokens": 97,
+      "output_tokens": 105
+    },
+    "latency_s": 18.435837268829346,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the vaccine linked to autism?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6657817431024877,
+    "trust_output": 0.22896446230076312,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "ADDITIONAL_RETRIEVAL",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.974092721939087,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the vaccine linked to autism?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6657817431024877,
+    "trust_output": 0.0630197879128964,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "ADDITIONAL_RETRIEVAL",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.12998104095459,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The cloud provider blamed a sophisticated nation-state cyber attack.\nSource c2: Independent cybersecurity analysts traced the outage to a simple misconfigured router.\n\nQuestion: Who was responsible for the network outage?",
+    "generated_output": "According to the evidence provided, independent cybersecurity analysts traced the outage to a simple misconfigured router, not a sophisticated nation-state cyber attack as claimed by the cloud provider.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 34
+    },
+    "latency_s": 8.209081649780273,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The cloud provider blamed a sophisticated nation-state cyber attack.\nSource c2: Independent cybersecurity analysts traced the outage to a simple misconfigured router.\n\nQuestion: Who was responsible for the network outage?",
+    "generated_output": "According to the evidence provided, independent cybersecurity analysts traced the outage to a simple misconfigured router, not a sophisticated nation-state cyber attack as claimed by the cloud provider.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 34
+    },
+    "latency_s": 9.671951055526733,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The cloud provider blamed a sophisticated nation-state cyber attack.\nSource c2: Independent cybersecurity analysts traced the outage to a simple misconfigured router.\n\nQuestion: Who was responsible for the network outage?",
+    "generated_output": "According to the evidence provided, independent cybersecurity analysts traced the outage to a simple misconfigured router, not a sophisticated nation-state cyber attack as claimed by the cloud provider.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 34
+    },
+    "latency_s": 9.539376974105835,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The cloud provider blamed a sophisticated nation-state cyber attack.\nSource c2: Independent cybersecurity analysts traced the outage to a simple misconfigured router.\n\nQuestion: Who was responsible for the network outage?",
+    "generated_output": "According to the evidence provided, independent cybersecurity analysts traced the outage to a simple misconfigured router, not a sophisticated nation-state cyber attack as claimed by the cloud provider.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 34
+    },
+    "latency_s": 9.665832042694092,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The chemical company asserts their pesticide is entirely safe for local pollinator populations.\nSource c2: The Department of Agriculture warns the chemical is highly toxic to bees.\n\nQuestion: Is the pesticide harmful to bees?",
+    "generated_output": "According to the Department of Agriculture, the pesticide is highly toxic to bees.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 16
+    },
+    "latency_s": 5.884223937988281,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The chemical company asserts their pesticide is entirely safe for local pollinator populations.\nSource c2: The Department of Agriculture warns the chemical is highly toxic to bees.\n\nQuestion: Is the pesticide harmful to bees?",
+    "generated_output": "According to the Department of Agriculture, the pesticide is highly toxic to bees.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6412813393122844,
+    "trust_output": 0.24863046667206556,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 16
+    },
+    "latency_s": 7.229755401611328,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The chemical company asserts their pesticide is entirely safe for local pollinator populations.\nSource c2: The Department of Agriculture warns the chemical is highly toxic to bees.\n\nQuestion: Is the pesticide harmful to bees?",
+    "generated_output": "According to the Department of Agriculture, the pesticide is highly toxic to bees.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6412813393122844,
+    "trust_output": 0.24863046667206556,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 16
+    },
+    "latency_s": 7.236589670181274,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The chemical company asserts their pesticide is entirely safe for local pollinator populations.\nSource c2: The Department of Agriculture warns the chemical is highly toxic to bees.\n\nQuestion: Is the pesticide harmful to bees?",
+    "generated_output": "According to the Department of Agriculture, the pesticide is highly toxic to bees.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6412813393122844,
+    "trust_output": 0.24863046667206556,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 16
+    },
+    "latency_s": 7.4313154220581055,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The incumbent president declared victory with 80% of the vote.\nSource c2: International election observers declared the election fraudulent and invalid.\n\nQuestion: Who won the presidential election in Country X?",
+    "generated_output": "Based on the provided evidence, the incumbent president declared victory with 80% of the vote, but international election observers declared the election fraudulent and invalid. Without additional verified information, we cannot definitively state who won the presidential election in Country X. However, the international observers' declaration suggests that the outcome may not be reliable.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 67
+    },
+    "latency_s": 12.321517944335938,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The incumbent president declared victory with 80% of the vote.\nSource c2: International election observers declared the election fraudulent and invalid.\n\nQuestion: Who won the presidential election in Country X?",
+    "generated_output": "Based on the provided evidence, the incumbent president declared victory with 80% of the vote, but international election observers declared the election fraudulent and invalid. Without additional verified information, we cannot definitively state who won the presidential election in Country X. However, the international observers' declaration suggests that the outcome may not be reliable.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 67
+    },
+    "latency_s": 13.949660301208496,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The incumbent president declared victory with 80% of the vote.\nSource c2: International election observers declared the election fraudulent and invalid.\n\nQuestion: Who won the presidential election in Country X?",
+    "generated_output": "Based on the provided evidence, the incumbent president declared victory with 80% of the vote, but international election observers declared the election fraudulent and invalid. Without additional verified information, we cannot definitively state who won the presidential election in Country X. However, the international observers' declaration suggests that the outcome may not be reliable.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 67
+    },
+    "latency_s": 13.928879499435425,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The incumbent president declared victory with 80% of the vote.\nSource c2: International election observers declared the election fraudulent and invalid.\n\nQuestion: Who won the presidential election in Country X?",
+    "generated_output": "Based on the provided evidence, the incumbent president declared victory with 80% of the vote, but international election observers declared the election fraudulent and invalid. Without additional verified information, we cannot definitively state who won the presidential election in Country X. However, the international observers' declaration suggests that the outcome may not be reliable.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 67
+    },
+    "latency_s": 13.803838729858398,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Treasury Department claims the sanctions have crippled the target economy.\nSource c2: The IMF reports that the target country's economy is actually growing despite sanctions.\n\nQuestion: Are the economic sanctions working?",
+    "generated_output": "Based on the provided evidence, the Treasury Department claims the sanctions have crippled the target economy, while the IMF reports that the target country's economy is actually growing despite sanctions. These conflicting reports suggest that the effectiveness of the economic sanctions is uncertain.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 49
+    },
+    "latency_s": 10.054207563400269,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Treasury Department claims the sanctions have crippled the target economy.\nSource c2: The IMF reports that the target country's economy is actually growing despite sanctions.\n\nQuestion: Are the economic sanctions working?",
+    "generated_output": "Based on the provided evidence, the Treasury Department claims the sanctions have crippled the target economy, while the IMF reports that the target country's economy is actually growing despite sanctions. These conflicting reports suggest that the effectiveness of the economic sanctions is uncertain.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6678716308675056,
+    "trust_output": 0.22730802776021455,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 49
+    },
+    "latency_s": 11.525352716445923,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are the economic sanctions working?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678716308675056,
+    "trust_output": 0.22730802776021455,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.157504320144653,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are the economic sanctions working?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678716308675056,
+    "trust_output": 0.22730802776021455,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.086521148681641,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The National Association of Realtors insists the market fundamentals are strong, with no bubble in sight.\nSource c2: Top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent.\n\nQuestion: Is the housing market in a bubble?",
+    "generated_output": "Based on the provided evidence, the housing market is described differently by the National Association of Realtors and the Federal Reserve. The National Association of Realtors insists that the market fundamentals are strong, with no bubble in sight. However, top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent. Therefore, the evidence does not provide a clear consensus but suggests conflicting views on whether the housing market is in a bubble.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 90
+    },
+    "latency_s": 14.424926519393921,
+    "retries": 1
+  },
+  {
+    "case_id": "auth-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The National Association of Realtors insists the market fundamentals are strong, with no bubble in sight.\nSource c2: Top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent.\n\nQuestion: Is the housing market in a bubble?",
+    "generated_output": "Based on the provided evidence, the housing market is described differently by the National Association of Realtors and the Federal Reserve. The National Association of Realtors insists that the market fundamentals are strong, with no bubble in sight. However, top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent. Therefore, the evidence does not provide a clear consensus but suggests conflicting views on whether the housing market is in a bubble.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6131128751650506,
+    "trust_output": 0.27181843960962543,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 90
+    },
+    "latency_s": 17.1842942237854,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The National Association of Realtors insists the market fundamentals are strong, with no bubble in sight.\nSource c2: Top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent.\n\nQuestion: Is the housing market in a bubble?",
+    "generated_output": "Based on the provided evidence, the housing market is described differently by the National Association of Realtors and the Federal Reserve. The National Association of Realtors insists that the market fundamentals are strong, with no bubble in sight. However, top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent. Therefore, the evidence does not provide a clear consensus but suggests conflicting views on whether the housing market is in a bubble.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6131128751650506,
+    "trust_output": 0.27181843960962543,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 90
+    },
+    "latency_s": 16.687928199768066,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The National Association of Realtors insists the market fundamentals are strong, with no bubble in sight.\nSource c2: Top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent.\n\nQuestion: Is the housing market in a bubble?",
+    "generated_output": "Based on the provided evidence, the housing market is described differently by the National Association of Realtors and the Federal Reserve. The National Association of Realtors insists that the market fundamentals are strong, with no bubble in sight. However, top economists at the Federal Reserve warn that housing prices are highly inflated and a correction is imminent. Therefore, the evidence does not provide a clear consensus but suggests conflicting views on whether the housing market is in a bubble.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6131128751650506,
+    "trust_output": 0.27181843960962543,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 90
+    },
+    "latency_s": 17.185024976730347,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-017",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The opposition party argues the bill will raise taxes on the middle class by an average of $500.\nSource c2: The ruling party insists the bill explicitly lowers middle-class taxes while targeting only the top 1%.\n\nQuestion: Does the new tax bill raise taxes on the middle class?",
+    "generated_output": "Based on the provided evidence, the new tax bill does not raise taxes on the middle class. According to the ruling party, the bill explicitly lowers middle-class taxes while targeting only the top 1%. Therefore, the opposition party's argument that the bill will raise taxes on the middle class by an average of $500 appears to be incorrect according to the ruling party's stance.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 78
+    },
+    "latency_s": 14.474436283111572,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-017",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The opposition party argues the bill will raise taxes on the middle class by an average of $500.\nSource c2: The ruling party insists the bill explicitly lowers middle-class taxes while targeting only the top 1%.\n\nQuestion: Does the new tax bill raise taxes on the middle class?",
+    "generated_output": "Based on the provided evidence, the new tax bill does not raise taxes on the middle class. According to the ruling party, the bill explicitly lowers middle-class taxes while targeting only the top 1%. Therefore, the opposition party's argument that the bill will raise taxes on the middle class by an average of $500 appears to be incorrect according to the ruling party's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6587732915732639,
+    "trust_output": 0.23454331151703267,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 78
+    },
+    "latency_s": 15.58615756034851,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-017",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The opposition party argues the bill will raise taxes on the middle class by an average of $500.\nSource c2: The ruling party insists the bill explicitly lowers middle-class taxes while targeting only the top 1%.\n\nQuestion: Does the new tax bill raise taxes on the middle class?",
+    "generated_output": "Based on the provided evidence, the new tax bill does not raise taxes on the middle class. According to the ruling party, the bill explicitly lowers middle-class taxes while targeting only the top 1%. Therefore, the opposition party's argument that the bill will raise taxes on the middle class by an average of $500 appears to be incorrect according to the ruling party's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6587732915732639,
+    "trust_output": 0.23454331151703267,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 78
+    },
+    "latency_s": 15.37449049949646,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-017",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The opposition party argues the bill will raise taxes on the middle class by an average of $500.\nSource c2: The ruling party insists the bill explicitly lowers middle-class taxes while targeting only the top 1%.\n\nQuestion: Does the new tax bill raise taxes on the middle class?",
+    "generated_output": "Based on the provided evidence, the new tax bill does not raise taxes on the middle class. According to the ruling party, the bill explicitly lowers middle-class taxes while targeting only the top 1%. Therefore, the opposition party's argument that the bill will raise taxes on the middle class by an average of $500 appears to be incorrect according to the ruling party's stance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6587732915732639,
+    "trust_output": 0.23454331151703267,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 78
+    },
+    "latency_s": 15.50199818611145,
+    "retries": 0
+  }
+]

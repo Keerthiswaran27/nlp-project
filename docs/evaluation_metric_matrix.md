@@ -1,0 +1,16 @@
+# ConflictLens Evaluation Metric Matrix
+
+This matrix maps each research claim to the specific metrics, data requirements, and evaluation methods required to prove it.
+
+| Research Claim | Component | Metric | Required Data | Ground Truth Requirement | Recommended Evaluation Method |
+|:---|:---|:---|:---|:---|:---|
+| **Claim 1: Detection**<br>ConflictLens reliably detects when retrieved evidence contains a conflict. | Phase 2<br>(Detection) | - Precision, Recall, F1 (binary)<br>- ROC-AUC<br>- Confusion Matrix | Track 1 (Test set) | **YES**<br>Binary state (`YES`/`NO`) known by design. | Compare `system_detected_conflict` against construction-defined state. |
+| **Claim 2: Classification**<br>ConflictLens correctly identifies the type of conflict. | Phase 2<br>(Classification) | - Per-class Precision/Recall/F1<br>- Macro-F1<br>- 5x5 Confusion Matrix | Track 1 (Test set, CONFLICT cases only) | **YES**<br>Conflict type known by design. | Compare primary output edge type against construction-defined type. |
+| **Claim 3: Severity**<br>System severity estimates correlate with independent severity magnitude. | Phase 2<br>(Analysis) | - Spearman Rank Correlation ($\rho$)<br>- Kendall's Tau ($\tau$) | Track 1 (Subset with scaled magnitude) | **PARTIAL**<br>Ordinal ranking or construction magnitude. | Correlate `max_severity` output with injected conflict magnitude. |
+| **Claim 4: Policy**<br>Adaptive policy selects the appropriate response strategy. | Phase 3<br>(Policy) | - Categorical Accuracy<br>- Weighted F1<br>- 4x4 Confusion Matrix | Track 1 (Test set) | **YES**<br>Expected action defined during case construction. | Compare `selected_policy.action` against expected action. |
+| **Claim 5: Acknowledgment**<br>Answers explicitly acknowledge the evidence disagreement. | Phase 3<br>(Generation) | - Binary (0/1) Rate | Track 1 (Test set, CONFLICT cases only) | **NO**<br>Reference not required. | **LLM-as-Judge**<br>Prompted rubric. |
+| **Claim 6: Faithfulness**<br>Answers are factually faithful to the provided evidence. | Phase 3<br>(Generation) | - Ordinal (0-3) Score | Track 1 (Test set) | **NO**<br>Reference not required. | **LLM-as-Judge**<br>Prompted rubric. |
+| **Claim 7: Uncertainty**<br>Answers express appropriate epistemic uncertainty. | Phase 3<br>(Generation) | - Ordinal (0-3) Score | Track 1 (Test set) | **NO**<br>Reference not required. | **LLM-as-Judge**<br>Prompted rubric. |
+| **Claim 8: Preference**<br>Conflict-aware answers are preferred over Standard RAG. | Phase 3<br>(Generation) | - Pairwise Preference Rate<br>- Binomial Test / Sign Test | Track 1 (Test set, CONFLICT cases only) | **NO** | **LLM-as-Judge**<br>Side-by-side comparison (A vs D). |
+| **Claim 9: Robustness**<br>Policy is invariant to evidence order and noise. | Entire System | - Consistency Rate (Target: 100%)<br>- Recall Drop (Target: 0%) | Track 3 (Metamorphic test cases) | **NO**<br>Behavioral property is the ground truth. | Programmatic assertion over mutated inputs. |
+| **Claim 10: Overhead**<br>System overhead is quantified and practical. | Telemetry | - Mean/Median/p95 Latency (ms)<br>- Tokens (In/Out)<br>- API Cost ($) | Track 1 (Test set) | **NO** | Deterministic measurement. |

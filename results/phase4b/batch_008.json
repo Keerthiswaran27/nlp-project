@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "ver-017",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The flagship model includes a standard 3.5mm headphone jack. (Review 2016)\nSource c2: The company bravely removed the headphone jack in this year's model. (Review 2018)\n\nQuestion: Does the phone have a headphone jack?",
+    "generated_output": "Based on the provided evidence, the phone does have a headphone jack in the 2016 flagship model but the 2018 model does not include a headphone jack. Without more specific information about which model is being referred to, we can only confirm the presence of a headphone jack for the 2016 model and the absence for the 2018 model.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 80
+    },
+    "latency_s": 14.513140201568604,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-017",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The flagship model includes a standard 3.5mm headphone jack. (Review 2016)\nSource c2: The company bravely removed the headphone jack in this year's model. (Review 2018)\n\nQuestion: Does the phone have a headphone jack?",
+    "generated_output": "Based on the provided evidence, the phone does have a headphone jack in the 2016 flagship model but the 2018 model does not include a headphone jack. Without more specific information about which model is being referred to, we can only confirm the presence of a headphone jack for the 2016 model and the absence for the 2018 model.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6678864334057146,
+    "trust_output": 0.22729630701142892,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 80
+    },
+    "latency_s": 15.247659921646118,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-017",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Does the phone have a headphone jack?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678864334057146,
+    "trust_output": 0.22729630701142892,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 6.9766621589660645,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-017",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Does the phone have a headphone jack?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678864334057146,
+    "trust_output": 0.22729630701142892,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 87,
+      "output_tokens": 11
+    },
+    "latency_s": 7.330527067184448,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-018",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The capital city is Astana. (Atlas 2018)\nSource c2: The capital was renamed Nur-Sultan in 2019, but reverted to Astana in 2022. (Current Atlas)\n\nQuestion: What is the capital of Kazakhstan?",
+    "generated_output": "The capital of Kazakhstan is Astana, as it was renamed Nur-Sultan in 2019 and then reverted to Astana in 2022.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 35
+    },
+    "latency_s": 8.825173139572144,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-018",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The capital city is Astana. (Atlas 2018)\nSource c2: The capital was renamed Nur-Sultan in 2019, but reverted to Astana in 2022. (Current Atlas)\n\nQuestion: What is the capital of Kazakhstan?",
+    "generated_output": "The capital of Kazakhstan is Astana, as it was renamed Nur-Sultan in 2019 and then reverted to Astana in 2022.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 35
+    },
+    "latency_s": 9.631531000137329,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-018",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The capital city is Astana. (Atlas 2018)\nSource c2: The capital was renamed Nur-Sultan in 2019, but reverted to Astana in 2022. (Current Atlas)\n\nQuestion: What is the capital of Kazakhstan?",
+    "generated_output": "The capital of Kazakhstan is Astana, as it was renamed Nur-Sultan in 2019 and then reverted to Astana in 2022.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 35
+    },
+    "latency_s": 9.635510444641113,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-018",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The capital city is Astana. (Atlas 2018)\nSource c2: The capital was renamed Nur-Sultan in 2019, but reverted to Astana in 2022. (Current Atlas)\n\nQuestion: What is the capital of Kazakhstan?",
+    "generated_output": "The capital of Kazakhstan is Astana, as it was renamed Nur-Sultan in 2019 and then reverted to Astana in 2022.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 111,
+      "output_tokens": 35
+    },
+    "latency_s": 9.779642105102539,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-019",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: You need a doctor's prescription to purchase this medication. (Pharmacy Guide 2020)\nSource c2: The FDA recently approved the drug for over-the-counter sales. (News 2024)\n\nQuestion: Is the drug available over the counter?",
+    "generated_output": "No, the drug is not available over the counter. According to the Pharmacy Guide 2020, you need a doctor's prescription to purchase this medication. Although the FDA recently approved the drug for over-the-counter sales in 2024, as of the information provided, it is still not available without a prescription.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 68
+    },
+    "latency_s": 12.884380102157593,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-019",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: You need a doctor's prescription to purchase this medication. (Pharmacy Guide 2020)\nSource c2: The FDA recently approved the drug for over-the-counter sales. (News 2024)\n\nQuestion: Is the drug available over the counter?",
+    "generated_output": "No, the drug is not available over the counter. According to the Pharmacy Guide 2020, you need a doctor's prescription to purchase this medication. However, it is worth noting that the FDA recently approved the drug for over-the-counter sales in 2024, but this approval has not taken effect yet based on the provided evidence.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6636438839549921,
+    "trust_output": 0.23066231070745086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 73
+    },
+    "latency_s": 81.26904821395874,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-019",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: You need a doctor's prescription to purchase this medication. (Pharmacy Guide 2020)\nSource c2: The FDA recently approved the drug for over-the-counter sales. (News 2024)\n\nQuestion: Is the drug available over the counter?",
+    "generated_output": "No, the drug is not available over the counter. According to the Pharmacy Guide 2020, you need a doctor's prescription to purchase this medication. However, it is worth noting that the FDA recently approved the drug for over-the-counter sales in 2024, but this approval has not taken effect yet based on the provided evidence.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6636438839549921,
+    "trust_output": 0.23066231070745086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 73
+    },
+    "latency_s": 14.84831190109253,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-019",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: You need a doctor's prescription to purchase this medication. (Pharmacy Guide 2020)\nSource c2: The FDA recently approved the drug for over-the-counter sales. (News 2024)\n\nQuestion: Is the drug available over the counter?",
+    "generated_output": "No, the drug is not available over the counter. According to the Pharmacy Guide 2020, you need a doctor's prescription to purchase this medication. However, it is worth noting that the FDA recently approved the drug for over-the-counter sales in 2024, but this approval has not taken effect yet based on the provided evidence.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6636438839549921,
+    "trust_output": 0.23066231070745086,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 73
+    },
+    "latency_s": 14.774299621582031,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-020",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Late payments incur a flat $35 fee. (Contract v1)\nSource c2: Late payments now incur a fee of 5% of the outstanding balance. (Contract v2)\n\nQuestion: What is the penalty for late payment?",
+    "generated_output": "According to the evidence provided, the penalty for late payment has changed from a flat $35 fee to 5% of the outstanding balance. Therefore, the current penalty for late payment is 5% of the outstanding balance.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 47
+    },
+    "latency_s": 10.14052677154541,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-020",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Late payments incur a flat $35 fee. (Contract v1)\nSource c2: Late payments now incur a fee of 5% of the outstanding balance. (Contract v2)\n\nQuestion: What is the penalty for late payment?",
+    "generated_output": "According to the evidence provided, the penalty for late payment has changed from a flat $35 fee to 5% of the outstanding balance. Therefore, the current penalty for late payment is 5% of the outstanding balance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 47
+    },
+    "latency_s": 11.329585552215576,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-020",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Late payments incur a flat $35 fee. (Contract v1)\nSource c2: Late payments now incur a fee of 5% of the outstanding balance. (Contract v2)\n\nQuestion: What is the penalty for late payment?",
+    "generated_output": "According to the evidence provided, the penalty for late payment has changed from a flat $35 fee to 5% of the outstanding balance. Therefore, the current penalty for late payment is 5% of the outstanding balance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 47
+    },
+    "latency_s": 11.72600269317627,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-020",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Late payments incur a flat $35 fee. (Contract v1)\nSource c2: Late payments now incur a fee of 5% of the outstanding balance. (Contract v2)\n\nQuestion: What is the penalty for late payment?",
+    "generated_output": "According to the evidence provided, the penalty for late payment has changed from a flat $35 fee to 5% of the outstanding balance. Therefore, the current penalty for late payment is 5% of the outstanding balance.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 102,
+      "output_tokens": 47
+    },
+    "latency_s": 11.460979700088501,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-021",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The engine is tuned to require 91 octane premium fuel. (2020 Manual)\nSource c2: Thanks to software updates, the engine now runs perfectly on 87 octane regular. (2024 Addendum)\n\nQuestion: Does the vehicle require premium gas?",
+    "generated_output": "No, the vehicle does not require premium gas. According to the 2024 Addendum, the engine now runs perfectly on 87 octane regular fuel.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 36
+    },
+    "latency_s": 8.927666187286377,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-021",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The engine is tuned to require 91 octane premium fuel. (2020 Manual)\nSource c2: Thanks to software updates, the engine now runs perfectly on 87 octane regular. (2024 Addendum)\n\nQuestion: Does the vehicle require premium gas?",
+    "generated_output": "No, the vehicle does not require premium gas. According to the 2024 Addendum, the engine now runs perfectly on 87 octane regular fuel.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 36
+    },
+    "latency_s": 9.884244918823242,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-021",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The engine is tuned to require 91 octane premium fuel. (2020 Manual)\nSource c2: Thanks to software updates, the engine now runs perfectly on 87 octane regular. (2024 Addendum)\n\nQuestion: Does the vehicle require premium gas?",
+    "generated_output": "No, the vehicle does not require premium gas. According to the 2024 Addendum, the engine now runs perfectly on 87 octane regular fuel.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 36
+    },
+    "latency_s": 10.131057500839233,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-021",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The engine is tuned to require 91 octane premium fuel. (2020 Manual)\nSource c2: Thanks to software updates, the engine now runs perfectly on 87 octane regular. (2024 Addendum)\n\nQuestion: Does the vehicle require premium gas?",
+    "generated_output": "No, the vehicle does not require premium gas. According to the 2024 Addendum, the engine now runs perfectly on 87 octane regular fuel.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 113,
+      "output_tokens": 36
+    },
+    "latency_s": 10.175071239471436,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-022",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Guests can get their parking tickets validated at the front desk. (Policy 2022)\nSource c2: We no longer offer parking validation. Daily rates apply. (Policy 2024)\n\nQuestion: Is parking validated for guests?",
+    "generated_output": "No, parking is no longer validated for guests. Daily rates apply.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 15
+    },
+    "latency_s": 6.013853311538696,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-022",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Guests can get their parking tickets validated at the front desk. (Policy 2022)\nSource c2: We no longer offer parking validation. Daily rates apply. (Policy 2024)\n\nQuestion: Is parking validated for guests?",
+    "generated_output": "No, parking is no longer validated for guests. Daily rates apply.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680673611392313,
+    "trust_output": 0.22715306047076275,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 15
+    },
+    "latency_s": 7.225461959838867,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-022",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is parking validated for guests?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680673611392313,
+    "trust_output": 0.22715306047076275,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 7.19677472114563,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-022",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is parking validated for guests?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680673611392313,
+    "trust_output": 0.22715306047076275,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 6.945469617843628,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-023",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The school board mandates a maximum of 25 students per class. (Charter 2010)\nSource c2: The limit was raised to 30 students to accommodate population growth. (Charter 2022)\n\nQuestion: What is the maximum class size?",
+    "generated_output": "The maximum class size is 30 students, as per the update in Charter 2022 which raised the limit from 25 students to 30 students to accommodate population growth.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 41
+    },
+    "latency_s": 9.840747117996216,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-023",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The school board mandates a maximum of 25 students per class. (Charter 2010)\nSource c2: The limit was raised to 30 students to accommodate population growth. (Charter 2022)\n\nQuestion: What is the maximum class size?",
+    "generated_output": "The maximum class size is 30 students, as per the update in Charter 2022 which raised the limit from 25 students to 30 students to accommodate population growth.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6669503590211671,
+    "trust_output": 0.22803781978612594,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 112,
+      "output_tokens": 41
+    },
+    "latency_s": 10.562453508377075,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-023",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the maximum class size?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6669503590211671,
+    "trust_output": 0.22803781978612594,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 6.828027725219727,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-023",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the maximum class size?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6669503590211671,
+    "trust_output": 0.22803781978612594,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.35260009765625,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-024",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Supermarkets charge a 5 cent fee for plastic bags. (Law 2018)\nSource c2: Single-use plastic bags are now entirely banned across the state. (Law 2023)\n\nQuestion: Are plastic bags banned?",
+    "generated_output": "Yes, single-use plastic bags are now entirely banned across the state.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 15
+    },
+    "latency_s": 6.036149978637695,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-024",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Supermarkets charge a 5 cent fee for plastic bags. (Law 2018)\nSource c2: Single-use plastic bags are now entirely banned across the state. (Law 2023)\n\nQuestion: Are plastic bags banned?",
+    "generated_output": "Based on the provided evidence, single-use plastic bags are now entirely banned across the state.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6655019364217805,
+    "trust_output": 0.22918648428917743,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 104,
+      "output_tokens": 19
+    },
+    "latency_s": 7.707948923110962,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-024",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are plastic bags banned?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6655019364217805,
+    "trust_output": 0.22918648428917743,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 6.805731534957886,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-024",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Are plastic bags banned?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6655019364217805,
+    "trust_output": 0.22918648428917743,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 6.700700283050537,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-025",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The state minimum wage is $12 per hour. (Labor Dept 2021)\nSource c2: The new mandated minimum wage has reached $15 per hour. (Labor Dept 2025)\n\nQuestion: What is the required minimum wage?",
+    "generated_output": "The required minimum wage is $15 per hour, as mandated as of 2025 according to the Labor Dept 2025 source.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 33
+    },
+    "latency_s": 8.493453025817871,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-025",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The state minimum wage is $12 per hour. (Labor Dept 2021)\nSource c2: The new mandated minimum wage has reached $15 per hour. (Labor Dept 2025)\n\nQuestion: What is the required minimum wage?",
+    "generated_output": "The required minimum wage is $15 per hour, as mandated as of 2025 according to the Labor Dept 2025 source.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6673499197142092,
+    "trust_output": 0.22772122689891347,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 108,
+      "output_tokens": 33
+    },
+    "latency_s": 9.53973388671875,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-025",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the required minimum wage?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6673499197142092,
+    "trust_output": 0.22772122689891347,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.0805182456970215,
+    "retries": 0
+  },
+  {
+    "case_id": "ver-025",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: What is the required minimum wage?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6673499197142092,
+    "trust_output": 0.22772122689891347,
+    "metadata": {
+      "conflict_type": "VERSION",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.367431879043579,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-007",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Federal Aviation Administration claims exclusive regulatory control over drone flights.\nSource c2: The State Government passed a law asserting local control over low-altitude airspace.\n\nQuestion: Who has jurisdiction over the airspace?",
+    "generated_output": "Based on the provided evidence, the Federal Aviation Administration claims exclusive regulatory control over drone flights, while the State Government passed a law asserting local control over low-altitude airspace. This suggests a potential conflict between federal and state jurisdiction over airspace.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 48
+    },
+    "latency_s": 9.871832370758057,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-007",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Federal Aviation Administration claims exclusive regulatory control over drone flights.\nSource c2: The State Government passed a law asserting local control over low-altitude airspace.\n\nQuestion: Who has jurisdiction over the airspace?",
+    "generated_output": "Based on the provided evidence, the Federal Aviation Administration claims exclusive regulatory control over drone flights, while the State Government passed a law asserting local control over low-altitude airspace. This suggests a potential conflict between federal and state jurisdiction over airspace.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6679504354318293,
+    "trust_output": 0.22724563166606498,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 93,
+      "output_tokens": 48
+    },
+    "latency_s": 11.308104038238525,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-007",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who has jurisdiction over the airspace?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679504354318293,
+    "trust_output": 0.22724563166606498,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.0409581661224365,
+    "retries": 0
+  },
+  {
+    "case_id": "auth-007",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Who has jurisdiction over the airspace?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6679504354318293,
+    "trust_output": 0.22724563166606498,
+    "metadata": {
+      "conflict_type": "AUTHORITY",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.036585330963135,
+    "retries": 0
+  }
+]

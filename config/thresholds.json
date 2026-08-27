@@ -1,0 +1,21 @@
+{
+  "thresholds": {
+    "tau_severity": 0.0,
+    "tau_trust": 0.23
+  },
+  "metadata": {
+    "calibration_dataset_version": "track1_dev_30_pristine",
+    "calibration_method": "external_grid_search_f1_objective",
+    "timestamp": 1787782972.5207434,
+    "configuration_version": "v1.1-calibrated",
+    "grid_search_bounds": "0.00-1.00 step 0.01",
+    "selected_metrics": {
+      "detection_f1": 0.9090909090909091,
+      "detection_tp": 25,
+      "detection_fp": 5,
+      "detection_fn": 0,
+      "policy_acc": 0.23333333333333334,
+      "correct_policy_count": 7
+    }
+  }
+}

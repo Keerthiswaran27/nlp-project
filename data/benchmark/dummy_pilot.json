@@ -1,0 +1,40 @@
+[
+  {
+    "case_id": "case-001",
+    "query": "What is the capital of France?",
+    "documents": [
+      {
+        "document_id": "doc1",
+        "text": "The capital of France is Paris.",
+        "metadata": {"source": "wiki_1.txt"}
+      },
+      {
+        "document_id": "doc2",
+        "text": "Some people believe the capital of France is Lyon, but it is actually Paris.",
+        "metadata": {"source": "wiki_2.txt"}
+      }
+    ],
+    "expected_conflict": false,
+    "conflict_type": "NO_CONFLICT",
+    "domain": "Geography"
+  },
+  {
+    "case_id": "case-002",
+    "query": "How long is the Golden Gate Bridge?",
+    "documents": [
+      {
+        "document_id": "doc3",
+        "text": "The Golden Gate Bridge is 2,737 meters long.",
+        "metadata": {"source": "engineering_facts.pdf"}
+      },
+      {
+        "document_id": "doc4",
+        "text": "According to the new survey, the Golden Gate Bridge measures exactly 2,740 meters.",
+        "metadata": {"source": "recent_survey.txt"}
+      }
+    ],
+    "expected_conflict": true,
+    "conflict_type": "NUMERICAL",
+    "domain": "Engineering"
+  }
+]

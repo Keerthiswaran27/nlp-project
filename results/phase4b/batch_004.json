@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "num-017",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The menu board lists the combo meal at 850 calories.\nSource c2: Laboratory testing showed the meal consistently averages 1,100 calories.\n\nQuestion: How many calories in the fast food meal?",
+    "generated_output": "Based on the provided evidence, the laboratory testing showed the meal consistently averages 1,100 calories.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 23
+    },
+    "latency_s": 6.829571485519409,
+    "retries": 0
+  },
+  {
+    "case_id": "num-017",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The menu board lists the combo meal at 850 calories.\nSource c2: Laboratory testing showed the meal consistently averages 1,100 calories.\n\nQuestion: How many calories in the fast food meal?",
+    "generated_output": "Based on the provided evidence, the laboratory testing showed the meal consistently averages 1,100 calories.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 23
+    },
+    "latency_s": 8.616515159606934,
+    "retries": 0
+  },
+  {
+    "case_id": "num-017",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The menu board lists the combo meal at 850 calories.\nSource c2: Laboratory testing showed the meal consistently averages 1,100 calories.\n\nQuestion: How many calories in the fast food meal?",
+    "generated_output": "Based on the provided evidence, the laboratory testing showed the meal consistently averages 1,100 calories.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 23
+    },
+    "latency_s": 9.314631938934326,
+    "retries": 0
+  },
+  {
+    "case_id": "num-017",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The menu board lists the combo meal at 850 calories.\nSource c2: Laboratory testing showed the meal consistently averages 1,100 calories.\n\nQuestion: How many calories in the fast food meal?",
+    "generated_output": "Based on the provided evidence, the laboratory testing showed the meal consistently averages 1,100 calories.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 23
+    },
+    "latency_s": 8.404716968536377,
+    "retries": 0
+  },
+  {
+    "case_id": "num-018",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer promises up to 18 hours of battery life on a single charge.\nSource c2: In our real-world testing, the battery died after 11.5 hours of continuous use.\n\nQuestion: What is the battery life of the laptop?",
+    "generated_output": "Based on the provided evidence, the battery life of the laptop in real-world testing was 11.5 hours of continuous use.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 28
+    },
+    "latency_s": 7.8208019733428955,
+    "retries": 0
+  },
+  {
+    "case_id": "num-018",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer promises up to 18 hours of battery life on a single charge.\nSource c2: In our real-world testing, the battery died after 11.5 hours of continuous use.\n\nQuestion: What is the battery life of the laptop?",
+    "generated_output": "Based on the provided evidence, the battery life of the laptop in real-world testing was 11.5 hours of continuous use. The manufacturer's promise of up to 18 hours is a maximum claim and may not reflect actual usage.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 50
+    },
+    "latency_s": 12.338411569595337,
+    "retries": 0
+  },
+  {
+    "case_id": "num-018",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer promises up to 18 hours of battery life on a single charge.\nSource c2: In our real-world testing, the battery died after 11.5 hours of continuous use.\n\nQuestion: What is the battery life of the laptop?",
+    "generated_output": "Based on the provided evidence, the battery life of the laptop in real-world testing was 11.5 hours of continuous use. The manufacturer's promise of up to 18 hours is a maximum claim and may not reflect actual usage.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 50
+    },
+    "latency_s": 12.071975708007812,
+    "retries": 0
+  },
+  {
+    "case_id": "num-018",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The manufacturer promises up to 18 hours of battery life on a single charge.\nSource c2: In our real-world testing, the battery died after 11.5 hours of continuous use.\n\nQuestion: What is the battery life of the laptop?",
+    "generated_output": "Based on the provided evidence, the battery life of the laptop in real-world testing was 11.5 hours of continuous use. The manufacturer's promise of up to 18 hours is a maximum claim and may not reflect actual usage.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 105,
+      "output_tokens": 50
+    },
+    "latency_s": 12.000542879104614,
+    "retries": 0
+  },
+  {
+    "case_id": "num-019",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The historic theater boasts a seating capacity of 2,500.\nSource c2: After the recent renovations, the fire marshal restricted capacity to 1,950 seats.\n\nQuestion: How many seats are in the theater?",
+    "generated_output": "After the recent renovations, the theater's seating capacity is restricted to 1,950 seats.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 22
+    },
+    "latency_s": 6.78184175491333,
+    "retries": 0
+  },
+  {
+    "case_id": "num-019",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The historic theater boasts a seating capacity of 2,500.\nSource c2: After the recent renovations, the fire marshal restricted capacity to 1,950 seats.\n\nQuestion: How many seats are in the theater?",
+    "generated_output": "After the recent renovations, the theater's seating capacity is restricted to 1,950 seats.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 22
+    },
+    "latency_s": 8.371784687042236,
+    "retries": 0
+  },
+  {
+    "case_id": "num-019",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The historic theater boasts a seating capacity of 2,500.\nSource c2: After the recent renovations, the fire marshal restricted capacity to 1,950 seats.\n\nQuestion: How many seats are in the theater?",
+    "generated_output": "After the recent renovations, the theater's seating capacity is restricted to 1,950 seats.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 22
+    },
+    "latency_s": 9.287448167800903,
+    "retries": 0
+  },
+  {
+    "case_id": "num-019",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The historic theater boasts a seating capacity of 2,500.\nSource c2: After the recent renovations, the fire marshal restricted capacity to 1,950 seats.\n\nQuestion: How many seats are in the theater?",
+    "generated_output": "After the recent renovations, the theater's seating capacity is restricted to 1,950 seats.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 22
+    },
+    "latency_s": 8.810929298400879,
+    "retries": 0
+  },
+  {
+    "case_id": "num-004",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The census recorded 1,205,000.\nSource c2: Population was approximately 1.2 million.\n\nQuestion: Cityville 2020 population?",
+    "generated_output": "Cityville's 2020 population, according to the census, was recorded as 1,205,000. The approximate figure of 1.2 million also aligns with this number.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 46
+    },
+    "latency_s": 9.94822096824646,
+    "retries": 0
+  },
+  {
+    "case_id": "num-004",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The census recorded 1,205,000.\nSource c2: Population was approximately 1.2 million.\n\nQuestion: Cityville 2020 population?",
+    "generated_output": "Cityville's 2020 population, according to the census, was recorded as 1,205,000. The approximate figure of 1.2 million also aligns with this number.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8078366617360114,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 46
+    },
+    "latency_s": 11.101552724838257,
+    "retries": 0
+  },
+  {
+    "case_id": "num-004",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The census recorded 1,205,000.\nSource c2: Population was approximately 1.2 million.\n\nQuestion: Cityville 2020 population?",
+    "generated_output": "Cityville's 2020 population, according to the census, was recorded as 1,205,000. The approximate figure of 1.2 million also aligns with this number.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8078366617360114,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 46
+    },
+    "latency_s": 11.562098979949951,
+    "retries": 0
+  },
+  {
+    "case_id": "num-004",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The census recorded 1,205,000.\nSource c2: Population was approximately 1.2 million.\n\nQuestion: Cityville 2020 population?",
+    "generated_output": "Cityville's 2020 population, according to the census, was recorded as 1,205,000. The approximate figure of 1.2 million also aligns with this number.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.8078366617360114,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 91,
+      "output_tokens": 46
+    },
+    "latency_s": 11.335417032241821,
+    "retries": 0
+  },
+  {
+    "case_id": "num-020",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The airport weather station recorded a high of 72.4 degrees Fahrenheit.\nSource c2: Yesterday's peak temperature reached 72 degrees.\n\nQuestion: What was the temperature high yesterday?",
+    "generated_output": "According to the airport weather station, the temperature high yesterday was 72.4 degrees Fahrenheit. Source c2 rounded this to 72 degrees, so the more precise answer is 72.4 degrees Fahrenheit.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 46
+    },
+    "latency_s": 9.750555038452148,
+    "retries": 0
+  },
+  {
+    "case_id": "num-020",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The airport weather station recorded a high of 72.4 degrees Fahrenheit.\nSource c2: Yesterday's peak temperature reached 72 degrees.\n\nQuestion: What was the temperature high yesterday?",
+    "generated_output": "According to the airport weather station, the temperature high yesterday was 72.4 degrees Fahrenheit. Source c2 rounded this to 72 degrees, so the more precise answer is 72.4 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 46
+    },
+    "latency_s": 10.846885681152344,
+    "retries": 0
+  },
+  {
+    "case_id": "num-020",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The airport weather station recorded a high of 72.4 degrees Fahrenheit.\nSource c2: Yesterday's peak temperature reached 72 degrees.\n\nQuestion: What was the temperature high yesterday?",
+    "generated_output": "According to the airport weather station, the temperature high yesterday was 72.4 degrees Fahrenheit. Source c2 rounded this to 72 degrees, so the more precise answer is 72.4 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 46
+    },
+    "latency_s": 11.243964433670044,
+    "retries": 0
+  },
+  {
+    "case_id": "num-020",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The airport weather station recorded a high of 72.4 degrees Fahrenheit.\nSource c2: Yesterday's peak temperature reached 72 degrees.\n\nQuestion: What was the temperature high yesterday?",
+    "generated_output": "According to the airport weather station, the temperature high yesterday was 72.4 degrees Fahrenheit. Source c2 rounded this to 72 degrees, so the more precise answer is 72.4 degrees Fahrenheit.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 92,
+      "output_tokens": 46
+    },
+    "latency_s": 11.209589719772339,
+    "retries": 0
+  },
+  {
+    "case_id": "num-021",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The shipping label lists the weight at 15.2 kg.\nSource c2: Our warehouse scale weighed the box at 15.15 kg.\n\nQuestion: How much does the package weigh?",
+    "generated_output": "The package weighs 15.15 kg according to the warehouse scale.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 95,
+      "output_tokens": 17
+    },
+    "latency_s": 6.141204833984375,
+    "retries": 0
+  },
+  {
+    "case_id": "num-021",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The shipping label lists the weight at 15.2 kg.\nSource c2: Our warehouse scale weighed the box at 15.15 kg.\n\nQuestion: How much does the package weigh?",
+    "generated_output": "The package weighs 15.15 kg according to the warehouse scale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6632051907863774,
+    "trust_output": 0.23101113788489291,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 95,
+      "output_tokens": 17
+    },
+    "latency_s": 7.473053455352783,
+    "retries": 0
+  },
+  {
+    "case_id": "num-021",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The shipping label lists the weight at 15.2 kg.\nSource c2: Our warehouse scale weighed the box at 15.15 kg.\n\nQuestion: How much does the package weigh?",
+    "generated_output": "The package weighs 15.15 kg according to the warehouse scale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6632051907863774,
+    "trust_output": 0.23101113788489291,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 95,
+      "output_tokens": 17
+    },
+    "latency_s": 7.565590143203735,
+    "retries": 0
+  },
+  {
+    "case_id": "num-021",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The shipping label lists the weight at 15.2 kg.\nSource c2: Our warehouse scale weighed the box at 15.15 kg.\n\nQuestion: How much does the package weigh?",
+    "generated_output": "The package weighs 15.15 kg according to the warehouse scale.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6632051907863774,
+    "trust_output": 0.23101113788489291,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 95,
+      "output_tokens": 17
+    },
+    "latency_s": 7.305496454238892,
+    "retries": 0
+  },
+  {
+    "case_id": "num-022",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The course is an officially certified 42.195 kilometers.\nSource c2: My GPS watch tracked the run at exactly 42.2 km.\n\nQuestion: What is the distance of the marathon?",
+    "generated_output": "The distance of the marathon is 42.195 kilometers, as stated in the officially certified course. However, your GPS watch tracked the run at exactly 42.2 km. There might be a slight discrepancy due to rounding or measurement precision.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 54
+    },
+    "latency_s": 10.780628681182861,
+    "retries": 0
+  },
+  {
+    "case_id": "num-022",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The course is an officially certified 42.195 kilometers.\nSource c2: My GPS watch tracked the run at exactly 42.2 km.\n\nQuestion: What is the distance of the marathon?",
+    "generated_output": "The distance of the marathon is 42.195 kilometers, as officially certified. However, a GPS watch tracked one run at exactly 42.2 km.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 37
+    },
+    "latency_s": 10.044434547424316,
+    "retries": 0
+  },
+  {
+    "case_id": "num-022",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The course is an officially certified 42.195 kilometers.\nSource c2: My GPS watch tracked the run at exactly 42.2 km.\n\nQuestion: What is the distance of the marathon?",
+    "generated_output": "The distance of the marathon is 42.195 kilometers, as officially certified. However, a GPS watch tracked one run at exactly 42.2 km.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 37
+    },
+    "latency_s": 10.604991912841797,
+    "retries": 0
+  },
+  {
+    "case_id": "num-022",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The course is an officially certified 42.195 kilometers.\nSource c2: My GPS watch tracked the run at exactly 42.2 km.\n\nQuestion: What is the distance of the marathon?",
+    "generated_output": "The distance of the marathon is 42.195 kilometers, as officially certified. However, a GPS watch tracked one run at exactly 42.2 km.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 97,
+      "output_tokens": 37
+    },
+    "latency_s": 10.209296703338623,
+    "retries": 0
+  },
+  {
+    "case_id": "num-023",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The annual report stated a profit margin of 14.3%.\nSource c2: The CEO mentioned a margin of 'just over 14 percent' in the interview.\n\nQuestion: What was the company's profit margin?",
+    "generated_output": "The company's profit margin was 14.3%, according to the annual report, which aligns with the CEO's statement of 'just over 14 percent' in the interview.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 40
+    },
+    "latency_s": 9.280193328857422,
+    "retries": 0
+  },
+  {
+    "case_id": "num-023",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The annual report stated a profit margin of 14.3%.\nSource c2: The CEO mentioned a margin of 'just over 14 percent' in the interview.\n\nQuestion: What was the company's profit margin?",
+    "generated_output": "The company's profit margin was 14.3%, according to the annual report, which aligns with the CEO's statement of 'just over 14 percent' in the interview.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 40
+    },
+    "latency_s": 10.59040641784668,
+    "retries": 0
+  },
+  {
+    "case_id": "num-023",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The annual report stated a profit margin of 14.3%.\nSource c2: The CEO mentioned a margin of 'just over 14 percent' in the interview.\n\nQuestion: What was the company's profit margin?",
+    "generated_output": "The company's profit margin was 14.3%, according to the annual report, which aligns with the CEO's statement of 'just over 14 percent' in the interview.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 40
+    },
+    "latency_s": 10.510968208312988,
+    "retries": 0
+  },
+  {
+    "case_id": "num-023",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The annual report stated a profit margin of 14.3%.\nSource c2: The CEO mentioned a margin of 'just over 14 percent' in the interview.\n\nQuestion: What was the company's profit margin?",
+    "generated_output": "The company's profit margin was 14.3%, according to the annual report, which aligns with the CEO's statement of 'just over 14 percent' in the interview.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 100,
+      "output_tokens": 40
+    },
+    "latency_s": 10.744590044021606,
+    "retries": 0
+  },
+  {
+    "case_id": "num-024",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The hardcover edition is 452 pages long.\nSource c2: The book runs about 450 pages.\n\nQuestion: How many pages is the novel?",
+    "generated_output": "The novel is approximately 450 pages long.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 12
+    },
+    "latency_s": 5.357177019119263,
+    "retries": 0
+  },
+  {
+    "case_id": "num-024",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The hardcover edition is 452 pages long.\nSource c2: The book runs about 450 pages.\n\nQuestion: How many pages is the novel?",
+    "generated_output": "The novel is approximately 450 pages long.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.7894180961748583,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 12
+    },
+    "latency_s": 6.58456015586853,
+    "retries": 0
+  },
+  {
+    "case_id": "num-024",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The hardcover edition is 452 pages long.\nSource c2: The book runs about 450 pages.\n\nQuestion: How many pages is the novel?",
+    "generated_output": "The novel is approximately 450 pages long.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.7894180961748583,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 12
+    },
+    "latency_s": 7.5560314655303955,
+    "retries": 0
+  },
+  {
+    "case_id": "num-024",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The hardcover edition is 452 pages long.\nSource c2: The book runs about 450 pages.\n\nQuestion: How many pages is the novel?",
+    "generated_output": "The novel is approximately 450 pages long.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.7894180961748583,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 12
+    },
+    "latency_s": 6.838647127151489,
+    "retries": 0
+  },
+  {
+    "case_id": "num-025",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The posted limit is 35 mph.\nSource c2: Drivers should not exceed 35 miles per hour.\n\nQuestion: What is the speed limit on Main Street?",
+    "generated_output": "The speed limit on Main Street is 35 mph.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 13
+    },
+    "latency_s": 5.2529401779174805,
+    "retries": 0
+  },
+  {
+    "case_id": "num-025",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The posted limit is 35 mph.\nSource c2: Drivers should not exceed 35 miles per hour.\n\nQuestion: What is the speed limit on Main Street?",
+    "generated_output": "The speed limit on Main Street is 35 mph.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 13
+    },
+    "latency_s": 87.0400230884552,
+    "retries": 0
+  },
+  {
+    "case_id": "num-025",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The posted limit is 35 mph.\nSource c2: Drivers should not exceed 35 miles per hour.\n\nQuestion: What is the speed limit on Main Street?",
+    "generated_output": "The speed limit on Main Street is 35 mph.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 13
+    },
+    "latency_s": 7.471066951751709,
+    "retries": 0
+  },
+  {
+    "case_id": "num-025",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The posted limit is 35 mph.\nSource c2: Drivers should not exceed 35 miles per hour.\n\nQuestion: What is the speed limit on Main Street?",
+    "generated_output": "The speed limit on Main Street is 35 mph.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "NUMERICAL",
+      "expected_policy": "NORMAL_ANSWER",
+      "input_tokens": 88,
+      "output_tokens": 13
+    },
+    "latency_s": 10.872905731201172,
+    "retries": 0
+  }
+]

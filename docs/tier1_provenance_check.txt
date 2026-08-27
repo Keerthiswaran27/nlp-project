@@ -1,0 +1,396 @@
+======================================================================
+ID:     AV_local_58
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Russia sent medical aid to the US, in the form of medical equipment to help coronavirus patients.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.022
+Ev_A (35w): On April 1, a Russian military plane arrived at New York’s JFK Airport loaded with 60 tons of medical equipment, including 45 Russian-produced Aventa-M ventilators meant to help coronavirus patients in intensive care keep breathing.
+Ev_B (43w): Initially, there was confusion over whether the planeload of equipment was aid, as Russia portrayed it, or if the American side had paid for it. The U.S. State Department clarified this in a press release that referred to the shipment as a “purchase.”
+URLs: ['https://web.archive.org/web/20210718091632/https://www.nytimes.com/2020/04/02/world/europe/coronavirus-us-russia-aid.html', 'https://web.archive.org/web/20210718091632/https://www.state.gov/u-s-purchase-of-needed-supplies-from-russia/', 'https://web.archive.org/web/20210718091632/https://www.buzzfeednews.com/article/christopherm51/fema-russia-ventilators-coronavirus?fbclid=IwAR0NDhdqILPthpTHGNnmK_-8yH7CjmyDtbo81pzlHEVVKI9loXMnfI9uVas']
+
+======================================================================
+ID:     AV_local_60
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  UK Employees unable to work in tier 3 areas will get a combination of Job Support Scheme and Universal Credit, which will mean the
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: pct_diff: 80.0% vs 67.0% (diff=16%); distinct_numbers: A=[80.0, 2500.0], B=[67.0]
+Tmp sig: 
+Ev overlap: 0.0
+Ev_A (28w): Furlough applies across the UK and covers up to 80% of an employee's salary for the hours they can't work, up to a maximum of £2,500 per month.
+Ev_B (22w): staff at UK companies told to close would get 67% of their wages from the government under the expanded Job Support Scheme.
+URLs: ['https://www.bbc.com/news/explainers-52135342', 'https://www.bbc.co.uk/news/uk-politics-54492574', 'https://www.englandandcompany.co.uk/briefing-15-15th-october/', 'Metadata']
+
+======================================================================
+ID:     AV_local_100
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  US president Joe Biden (candidate at the time of claim) supports the new green deal (The Green New Deal is a nonbinding resolution
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.583
+Ev_A (42w): If you set aside the most left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarantee, Biden’s plans broadly align with an approach advocated by the green new deal.
+Ev_B (82w): Part of Biden’s “Build Back Better” agenda, these plans are a Green New Deal in all but name. If you set aside the most attention-grabbing left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarant
+URLs: ['https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name', 'https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name', 'https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name', 'https://www.investopedia.com/joe-biden-s-economic-plan-save-the-middle-class-4769869']
+
+======================================================================
+ID:     AV_local_306
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Brucellosis is caused by a new virus from China.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.058
+Ev_A (48w): According to the World Health Organisation (WHO), Brucellosis is a zoonotic disease caused by bacteria of the Brucella group. It is a disease of animals, mostly domesticated livestock, which spreads to humans when they are in direct contact with the infected animals or consumes untreated meat or dai
+Ev_B (57w): A study conducted by the Department of Microbiology, Belgaum tells us that the disease in itself is over 100 years old and has been a significant and increasing veterinary and public health problem in India. The reason for this widespread problem in India is the living conditions in rural India and 
+URLs: ['https://web.archive.org/web/20210506185014mp_/http://www.who.int/csr/resources/publications/Brucellosis.pdf', 'https://web.archive.org/web/20210518023545mp_/https://www.ias.ac.in/public/Volumes/jbsc/033/04/0539-0547.pdf', 'https://web.archive.org/web/20210518023545mp_/https://www.ias.ac.in/public/Volumes/jbsc/033/04/0539-0547.pdf']
+
+======================================================================
+ID:     AV_local_350
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  The rate of abortions under Democratic presidential administrations has actually fallen more precipitously.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[14.0, 47.0, 48.0, 1969.0], B=[13.5, 1973.0, 2017.0]
+Tmp sig: years_A=['1969', '2016'], years_B=['1973', '2017']
+Ev overlap: 0.109
+Ev_A (91w): Since 1969, the CDC has attempted to collected nationwide data to document the number of legal abortions, the abortion ratio (abortions versus live births), and the abortion rate (number of abortions per 1,000 women ages 15-44). 
+
+But the CDC data isn’t complete because not all abortions are counted
+Ev_B (35w): In 2017, the organization reported that the U.S. abortion rate had decreased to record low levels, dropping to 13.5 abortions per 1,000 women aged 15–44, the lowest rate recorded since abortion was legalized in 1973.
+URLs: ['https://web.archive.org/web/20210706031007/https://www.cdc.gov/mmwr/volumes/65/ss/ss6512a1.htm', 'https://web.archive.org/web/20210706111714/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf', 'https://web.archive.org/web/20210706111714/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf', 'https://web.archive.org/web/20210703153319/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf']
+
+======================================================================
+ID:     AV_local_352
+STATUS: NO_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Iran has stockpiled 10 times as much enriched uranium as it had in 2016.
+Src lbl: Supported
+Num sig: distinct_numbers: A=[3.67, 15.0, 300.0], B=[25.0, 1200.0]
+Tmp sig: 
+Ev overlap: 0.179
+Ev_A (31w): Iran will maintain a total enriched uranium stockpile of no more than 300 kg of
+up to 3.67% enriched uranium hexafluoride (or the equivalent in different
+chemical forms) for 15 years.
+Ev_B (38w): Iran has accumulated 1,200 kilograms of enriched uranium — more than doubling the stockpile it had just three months ago, according to a statement from a senior official at the Atomic Energy Organization of Iran on 25 January.
+URLs: ['https://2009-2017.state.gov/documents/organization/245318.pdf', 'https://www.nature.com/articles/d41586-020-00254-7', 'https://web.archive.org/web/20201229102810/https://2009-2017.state.gov/documents/organization/245318.pdf', 'https://web.archive.org/web/20201221144203/https://www.iaea.org/sites/default/files/16/11/gov2016-55.pdf']
+
+======================================================================
+ID:     AV_local_482
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Donald trump said: "Joe Biden recently raised his hand on the debate stage and promised he was going to give it away, your health 
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.073
+Ev_A (63w): When asked by Guthrie if he would provide federally supported health coverage to undocumented immigrants, Biden quickly corrected her. "You cannot let people who are sick, no matter where they come from, no matter what their status, go uncovered. You can’t do that. It’s just going to be taken care o
+Ev_B (134w): Equitable coverage for undocumented immigrants makes financial sense. The federal government already covers urgent care, which is very expensive. The Emergency Medical Treatment and Active Labor Act (EMTALA) requires hospitals to stabilize all low-income individuals with life-threatening conditions,
+URLs: ['https://khn.org/morning-breakout/all-democratic-candidates-support-health-care-for-undocumented-immigrants-we-do-ourselves-no-favors-when-millions-cant-access-care/', 'https://jamanetwork.com/channels/health-forum/fullarticle/2759639']
+
+======================================================================
+ID:     AV_local_496
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Joe Biden is for open borders, sanctuary cities, free lawyers and health care for illegal immigrants.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.05
+Ev_A (20w): This is a mix of misleading and accurate characterizations of Biden's positions. As a single sentence, it is not correct.
+Ev_B (24w): Biden said that if elected, "there will not be another foot of wall constructed." But that’s not the same as advocating for "open borders."
+URLs: ['https://joebiden.com/immigration/', 'https://www.rev.com/blog/transcripts/joe-biden-interview-transcript-august-6-talks-mental-fitness-healthcare', 'https://joebiden.com/immigration/', 'https://www.rev.com/blog/transcripts/march-democratic-debate-transcript-joe-biden-bernie-sanders']
+
+======================================================================
+ID:     AV_local_47
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Joe Biden said he wants to ban fracking in the US.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[2019.0], B=[2020.0]
+Tmp sig: years_A=['2019'], years_B=['2020']
+Ev overlap: 0.053
+Ev_A (57w): July 2019
+BASH: Thank you, Mr. Vice President. Just to clarify, would there be any place for fossil fuels, including coal and fracking, in a Biden administration?
+
+BIDEN: No, we would -- we would work it out. We would make sure it's eliminated and no more subsidies for either one of those, either --
+Ev_B (29w): October 2020
+“I have never said I oppose fracking.”
+
+Asked by the moderator whether he would rule out banning the practice, he said: “I do rule out banning fracking,”
+URLs: ['http://transcripts.cnn.com/TRANSCRIPTS/1907/31/se.02.html', 'https://web.archive.org/web/20210419040526/https://www.c-span.org/debates/', 'https://pittsburgh.cbslocal.com/2020/04/20/joe-biden-talks-fracking-coronavirus-and-president-donald-trump/']
+
+======================================================================
+ID:     AV_local_389
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  The cardinal and unforgivable sin of a French magazine Charlie Hebdo in insulting the holy face of the Prophet once again revealed
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.03
+Ev_A (119w): Well, we are aware that a French magazine published cartoons featuring a figure resembling the Prophet Muhammad, and obviously, we have questions about the judgment of publishing something like this.  We know that these images will be deeply offensive to many and have the potential to be inflammator
+Ev_B (27w): “Anything that can hurt the convictions of someone else, in particular religious convictions, should be avoided. Freedom of expression should be exercised in a spirit of responsibility.”
+URLs: ['https://obamawhitehouse.archives.gov/the-press-office/2012/09/19/press-briefing-press-secretary-jay-carney-91912', 'https://time.com/3657256/charlie-hebdo-paris-attack/', 'https://time.com/3657256/charlie-hebdo-paris-attack/']
+
+======================================================================
+ID:     AV_local_50
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  Twitter now putting warnings on tweets that are just unedited clips of Biden saying he would end fracking
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.213
+Ev_A (119w): Twitter automatically warns when the user has not opened and read the item to be re-tweeted. "Headlines don't tell the whole story," the Twitter message says. "You can read the article on Twitter before Retweeting."
+
+Twitter announced a set of changes to try to stem the spread of misinformation ahea
+Ev_B (18w): Among the most significant reasons is a request that users add their own content before retweeting someone else's:
+URLs: ['https://web.archive.org/web/20201101032342/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html', 'https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html', 'https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html', 'https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html']
+
+======================================================================
+ID:     AV_local_269
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  Sunil Gavaskar said that "Virat Kohli has only trained against Anushka [Sharma]'s balls during the lockdown"
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.519
+Ev_A (43w): He [Kohli] didn’t get a chance to undertake the necessary practice. He knows that the more he practices, he’ll improve. When the lockdown happened, he only practised against Anuskha’s bowling, we have seen the video, but nothing is going to come of that
+Ev_B (22w): (Virat Kohli) didn’t get a chance to undertake the necessary practice. When the lockdown happened, he only practised against Anushka [Sharma]'s bowling,
+URLs: ['https://web.archive.org/web/20210501172710/https://www.indiatoday.in/sports/ipl-2020/story/sunil-gavaskar-clarifies-comments-on-virat-kohli-anushka-sharma-during-ipl-2020-match-6-1725431-2020-09-25', 'https://web.archive.org/web/20210501172710/https://www.indiatoday.in/sports/ipl-2020/story/sunil-gavaskar-clarifies-comments-on-virat-kohli-anushka-sharma-during-ipl-2020-match-6-1725431-2020-09-25', 'https://web.archive.org/web/20210621225218/https://indianexpress.com/article/sports/ipl/sunil-gavaskar-creates-controversy-with-comment-on-virat-kohli-and-anushka-sharma-6610086/', 'https://web.archive.org/web/20201117063920/https://www.espncricinfo.com/story/_/id/29967286/virat-kohli-wife-slams-sunil-gavaskar-distasteful-commentary']
+
+======================================================================
+ID:     AV_local_480
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Donald Trump said: "Biden also vowed to oppose school choice and close down charter schools, ripping away the ladder of opportunit
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.146
+Ev_A (38w): School choice allows public education funds to follow students to the schools or services that best fit their needs —whether that’s to a public school, private school, charter school, home school or any other learning environment families choose
+Ev_B (40w): Charter schools in the United States are primary or secondary education institutions that are funded through taxation and operated by private organizations, rather than local school districts. They do not charge tuition, as they are funded with public tax dollars
+URLs: ['https://www.edchoice.org/school-choice/what-is-school-choice/#:~:text=In%20a%20nutshell%3A%20School%20choice,other%20learning%20environment%20families%20choose.', 'https://en.wikipedia.org/wiki/Charter_schools_in_the_United_States#:~:text=Charter%20schools%20in%20the%20United%20States%20are%20primary%20or%20secondary,funded%20with%20public%20tax%20dollars.', 'https://web.archive.org/web/20210118102704/https://www.edchoice.org/school-choice/types-of-school-choice/', 'https://www.edweek.org/policy-politics/federal-funding-and-charter-school-closures-what-the-latest-government-data-show/2022/10']
+
+======================================================================
+ID:     AV_local_324
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  US Miami-Dade County Mayor Carlos Giminez kept his taxpayer-funded Mercedes-Benz after slashing $400 million in government jobs an
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[20.0, 2011.0], B=[400.0]
+Tmp sig: 
+Ev overlap: 0.059
+Ev_A (91w): J.C. Planas, an attorney for the Gimenez campaign and a former state legislator, told PolitiFact in a previous fact-check on June 20, 2011 that Gimenez was entitled to the same car allowances as all the commissioners. For the last year and a half, Gimenez drove a Mercedes-Benz ML and prior to that a
+Ev_B (23w): WHen he was a county commissioner, he has car allowance. He approved the cut of 400$ as county comssision official, not as mayor
+URLs: ['https://www.politifact.com/factchecks/2011/jun/20/accountability-project/miami-mayors-race-third-party-group-tries-tie-carl/', 'https://web.archive.org/web/20210310031315/https://www.politifact.com/', 'https://web.archive.org/web/20210310031315/https://www.politifact.com/']
+
+======================================================================
+ID:     AV_local_259
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Govt of India is providing money to bereaved families of COVID-19 - Insurance benefits for Covid-19 deaths can be claimed under th
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[50.0], B=[1.0, 2.0, 70.0]
+Tmp sig: 
+Ev overlap: 0.441
+Ev_A (28w): The PMJJBY is available to people in the age group of 18 to 50 years having a bank account who give their consent to join / enable auto-debit.
+Ev_B (67w): The Scheme is available to people in the age group 18 to 70 years with a bank account who give their consent to join / enable auto-debit on or before 31st May for the coverage period 1st June to 31st May on an annual renewal basis. The risk coverage under the scheme isRs.2 lakh for accidental death 
+URLs: ['https://www.google.com/url?sa=t&source=web&rct=j&url=https://financialservices.gov.in/insurance-divisions/Government-Sponsored-Socially-Oriented-Insurance-Schemes/Pradhan-Mantri-Jeevan-Jyoti-Bima-Yojana(PMJJBY)&ved=2ahUKEwir-eOGyYbsAhWz63MBHVTeAt4QFjAAegQIAhAB&usg=AOvVaw21_NYaXzL4O0tSbvpUb670', 'https://www.google.com/url?sa=t&source=web&rct=j&url=https://financialservices.gov.in/insurance-divisions/Government-Sponsored-Socially-Oriented-Insurance-Schemes/Pradhan-Mantri-Suraksha-Bima-Yojana(PMSBY)&ved=2ahUKEwi1wreYyYbsAhUg73MBHTSvCgYQFjAAegQIARAB&usg=AOvVaw2xKqIrMbjV_t1LioSWi1GZ', 'https://factly.in/covid-19-related-deaths-are-covered-under-pmjjby-but-not-under-pmsby/']
+
+======================================================================
+ID:     AV_local_353
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  The UK public won’t be able to claim compensation if unlicensed vaccines damage our health.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.039
+Ev_A (50w): Key actors in the medicines supply chain cannot generally be sued in the civil courts for the consequences resulting from the use of an unlicensed product, or a new use of a licensed product, that a national licensing authority is recommending in order to deal with certain specific health threats.
+Ev_B (59w): If a product does not meet the standards set by the Part 1 of the CPA, manufacturers and marketing authorisation holders are not protected from legal action. A product is defective, for the purposes of the CPA, “…if the safety of the product is not such as persons generally are entitled to expect…”,
+URLs: ['https://web.archive.org/web/20210607133928/https://www.gov.uk/government/consultations/distributing-vaccines-and-treatments-for-covid-19-and-flu/consultation-document-changes-to-human-medicine-regulations-to-support-the-rollout-of-covid-19-vaccines#civil-liability-and-immunity', 'https://web.archive.org/web/20210607133928/https://www.gov.uk/government/consultations/distributing-vaccines-and-treatments-for-covid-19-and-flu/consultation-document-changes-to-human-medicine-regulations-to-support-the-rollout-of-covid-19-vaccines#civil-liability-and-immunity']
+
+======================================================================
+ID:     AV_local_366
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Biden called law enforcement the enemy.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.019
+Ev_A (23w): Biden said that local law enforcement using “an up-armored Humvee” in a neighborhood looks “like the military invading,” adding, “They become the enemy.”
+Ev_B (61w): Biden campaign spokesperson Rosemary Boeglin told us in a statement: “For years, Biden has opposed providing police with equipment that only belongs in war zones — and was remarking that doing so can create and deepen divides between communities and the officers who serve them. That’s why Biden has 
+URLs: ['https://web.archive.org/web/20210426170819/https://www.youtube.com/watch?v=V4CLoiA3vfQ&feature=youtu.be&t=1366', 'Metadata', 'https://web.archive.org/web/20200916083838/https://www.youtube.com/watch?v=V4CLoiA3vfQ&feature=youtu.be&t=1366']
+
+======================================================================
+ID:     AV_local_310
+STATUS: NO_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Wray Thorn is managing director of Sightway Capital.
+Src lbl: Supported
+Num sig: distinct_numbers: A=[9.0, 22.0, 2020.0], B=[2012.0, 2021.0]
+Tmp sig: years_A=['2020'], years_B=['2012', '2021']
+Ev overlap: 0.261
+Ev_A (25w): Wray Thorn was chief investment officer of Sightway Capital owned by Two Sigma, as listed on the the official Sightway Capital website archived on 22/09/2020.
+Ev_B (24w): According to Wray Thorns Linked in page he was 
+Managing Director and Chief Investment Officer (Private Investments) for Two Sigma between 2012 and 2021.
+URLs: ['https://web.archive.org/web/20200922212625/https://sightwaycapital.com/our-team/', 'https://www.linkedin.com/in/wray-thorn-643a5b25', 'https://www.twosigma.com/businesses/', 'https://milkeninstitute.org/sites/default/files/2019-09/GC2019_Agenda_FINAL.pdf']
+
+======================================================================
+ID:     AV_local_370
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Government of India has imposed taxes on all school books
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[119.0, 4901.0], B=[6.0, 123.0, 4820.0]
+Tmp sig: 
+Ev overlap: 0.0
+Ev_A (9w): 119. 4901 Printed books, including Braille books Nil tax
+Ev_B (13w): 123. 4820 Exercise book, graph book, & laboratory note book
+and notebooks
+6%
+URLs: ['https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf', 'https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf', 'https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf']
+
+======================================================================
+ID:     AV_local_33
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  America went from 75,000 flu deaths last year in 2019 to almost 0 in 2020
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[2019.0, 2020.0, 21909.0], B=[1.0, 26.0, 44.0]
+Tmp sig: 
+Ev overlap: 0.062
+Ev_A (18w): The U.S. Centers for Disease Control and Prevention (CDC) estimated 21,909 flu deaths during the 2019-2020 flu season,
+Ev_B (14w): tweet was published during week 44 of the year (26 October to 1 November).
+URLs: ['https://archive.ph/iA8lL', 'Metadata', 'https://web.archive.org/web/20210308170503/https://www.cdc.gov/flu/weekly/overview.htm//', 'https://web.archive.org/web/20210310020652im_/https://healthfeedback.org/wp-content/uploads/2020/10/recorded-number-flu-deaths.png']
+
+======================================================================
+ID:     AV_local_148
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  U.S. President Donald Trump has suspended all travel from China.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.308
+Ev_A (33w): Mr Trump issued an order on 31 January which stopped foreign nationals who had been in China in the previous two weeks from entering the US, which came into effect on 2 February.
+Ev_B (25w): President Donald Trump signed an order for the U.S. to deny entry to foreign nationals who have traveled to China within the past two weeks.
+URLs: ['Metadata', 'https://www.cnbc.com/2020/01/31/white-house-to-hold-briefing-on-coronavirus-friday-afternoon.html', 'Metadata', 'Metadata']
+
+======================================================================
+ID:     AV_local_404
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  Indian Railways has been completely privatized, and as a result, scores of people working in the Railways would lose their jobs.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.0
+Ev_A (24w): There are certain areas where public-private partnership is being worked upon but the control will still vest with @RailMinIndia. 
+No jobs are being lost.
+Ev_B (10w): No job cuts, but profiles may change says Indian Railways.
+URLs: ['https://web.archive.org/web/20200909075240im_/https://pbs.twimg.com/profile_banners/1207634475254865921/1598874762/1500x500', 'https://web.archive.org/web/20211206134459/https://www.livemint.com/news/india/no-job-cuts-but-profiles-may-change-says-indian-railways-11593790324156.html', 'https://web.archive.org/web/20211206134459/https://www.livemint.com/news/india/no-job-cuts-but-profiles-may-change-says-indian-railways-11593790324156.html']
+
+======================================================================
+ID:     AV_local_255
+STATUS: NO_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Amy Coney Barrett has a written track record, disagreeing adamantly with the U.S. Supreme Court’s decision to uphold the Affordabl
+Src lbl: Supported
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.237
+Ev_A (32w): Amy Coney Barrett fought to undermine health care for millions in her attack on the Affordable Care Act, and publicly criticized Chief Justice John Roberts for his decision to uphold the law.
+Ev_B (35w): Barrett criticized Chief Justice Roberts for his opinion in NFIB v. Sebelius, which upheld
+the ACA against a constitutional challenge, saying he “pushed the Affordable Care Act
+beyond its plausible meaning to save the statute.
+URLs: ['https://www.afj.org/nominee/amy-coney-barrett/', 'http://demandjustice.org/wp-content/uploads/2020/09/Demand-Justice-Fact-Sheet-on-Amy-Coney-Barrett.pdf']
+
+======================================================================
+ID:     AV_local_290
+STATUS: NO_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Basketball superstar Michael Jordan is joining NASCAR as a team owner.
+Src lbl: Supported
+Num sig: distinct_numbers: A=[25.0], B=[21.0, 2021.0]
+Tmp sig: 
+Ev overlap: 0.188
+Ev_A (37w): (25/09/2020)This week, Jordan announced that he is joining Denny Hamlin, one of the most lauded drivers in the sport, to form a NASCAR team with Darrell “Bubba” Wallace Jr., the lone Black driver on NASCAR’s top level.
+Ev_B (27w): (21/09/2020 NASCAR on Twitter:
+We proudly welcome Michael Jordan into the NASCAR family, and look forward to watching Michael, Denny Hamlin and Bubba Wallace compete in 2021.
+URLs: ['https://www.nytimes.com/2020/09/25/sports/autoracing/nascar-jordan-bubba-wallace.html', 'https://twitter.com/NASCAR/status/1308213140983820288']
+
+======================================================================
+ID:     AV_local_423
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Sen. Martha McSally “supported a plan to turn Medicare into a voucher program and ‘shift costs’ onto seniors” and “even supported 
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[2015.0, 2017.0], B=[2012.0]
+Tmp sig: years_A=['2015', '2017'], years_B=['2012']
+Ev overlap: 0.031
+Ev_A (37w): Although McSally endorsed a move to a premium-support or voucher system in 2017, she voted against her party in 2015, when she supported a motion that instructed House conferees to prevent Medicare from becoming a voucher program.
+Ev_B (18w): Yes. In 2012 McSally said Social Security was unsustainable and needed measures to strengthen it for future generations.
+URLs: ['https://clerk.house.gov/Votes/2017557', 'https://www.gvnews.com/elections/question/article_02354b6a-7e89-11e1-801f-001a4bcf887a.html?_ga=2.154024123.2058216465.1599409801-1261549759.1594155977', 'https://www.gvnews.com/elections/question/article_02354b6a-7e89-11e1-801f-001a4bcf887a.html?_ga=2.154024123.2058216465.1599409801-1261549759.1594155977']
+
+======================================================================
+ID:     AV_local_81
+STATUS: SEMANTIC_CONFLICT_CANDIDATE
+TIER:   1
+Query:  NBC News Kristen Welker gave thousands of dollars to Obama, Clinton and Biden, is registered as a Democrat & her family spent Chri
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.114
+Ev_A (36w): A post shared on Facebook claims NBC News’ Kristen Welker “gave thousands of dollars to Obama, Clinton and Biden, is registered as a Democrat & her family spent Christmas with the Obamas at the White House.”
+Ev_B (26w): She went for the annual White House press Christmas party which was hosted by Obama at the time and also an event which other journalist attend
+URLs: ['https://web.archive.org/web/20201203133943/https://www.facebook.com/xraymart/posts/10213780377302144', 'https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Kristen+Welker', 'https://web.archive.org/web/20201125024031/https://obamawhitehouse.archives.gov/21stcenturygov/tools/visitor-records']
+
+======================================================================
+ID:     AV_local_10
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  Donald Trump, when he thinks of climate change, he says hoax. Well, guess what? Speaking of hoaxes, remember what he said about th
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.0
+Ev_A (10w): Trump suggested nuking hurricanes to stop them from hitting U.S
+Ev_B (26w): He did speak of the congressional army taking all of the airports over, however there were no airports at the time. However he blamed his teleprompter.
+URLs: ['https://web.archive.org/web/20210212183744/https://www.axios.com/trump-nuclear-bombs-hurricanes-97231f38-2394-4120-a3fa-8c9cf0e3f51c.html', 'https://www.nbcnews.com/politics/donald-trump/trump-blames-teleprompter-revolutionary-war-airports-flub-n1026931']
+
+======================================================================
+ID:     AV_local_303
+STATUS: NEEDS_HUMAN_REVIEW
+TIER:   1
+Query:  There is a double standard in how Senate Republicans handled the confirmations for Obama's and Trump's high court picks.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: 
+Tmp sig: 
+Ev overlap: 0.1
+Ev_A (14w): Trump had over 100 days left in office when he nominated Amy Coney Barrett
+Ev_B (18w): Obama had 10 months left in his term when he announced Merrick Garland as his Supreme Court nominee
+URLs: ['https://web.archive.org/web/20211021070000/https://www.usatoday.com/story/news/politics/2020/10/15/amy-coney-barrett-senators-hear-experts-character-witnesses/3654473001/', 'https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/politics/2020/10/15/amy-coney-barrett-senators-hear-experts-character-witnesses/3654473001/', 'https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/2016/03/16/gop-senators-vow-not-consider-garland-fill-supreme-court-vacancy/81856428/', 'https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/2016/03/16/gop-senators-vow-not-consider-garland-fill-supreme-court-vacancy/81856428/']
+
+======================================================================
+ID:     AV_local_18
+STATUS: NUMERICAL_CONFLICT_CANDIDATE
+TIER:   1
+Query:  Even if your mail-in ballot is postmarked prior to the Election day but arrives after the Election day it will be thrown out.
+Src lbl: Conflicting Evidence/Cherrypicking
+Num sig: distinct_numbers: A=[22.0], B=[30.0]
+Tmp sig: 
+Ev overlap: 0.067
+Ev_A (9w): There are 22 states plus the District of Columbia
+Ev_B (19w): Wisconsin is one of about 30 states that require absentee ballots be received by Election Day to be counted.
+URLs: ['https://www.buzzfeednews.com/article/addybaird/vote-by-mail-state-deadlines', 'https://www.cbsnews.com/news/wisconsin-election-supreme-court-rules-againt-absentee-ballots-after-election-day/', 'https://www.facebook.com/GilbertLiz/photos/a.356148997800555/3549940058421417']
+

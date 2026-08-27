@@ -1,0 +1,31 @@
+{
+  "collection_timestamp": "2026-08-25T08:07:20.083337Z",
+  "dataset_names": [
+    "AVeriTeC",
+    "FEVEROUS"
+  ],
+  "dataset_versions": [
+    "Unknown",
+    "Unknown"
+  ],
+  "official_source_references": [
+    "https://huggingface.co/datasets/averitec/averitec",
+    "https://huggingface.co/datasets/fever/feverous"
+  ],
+  "number_of_source_records_processed": 1000,
+  "number_of_candidates_generated": 1000,
+  "number_per_proposed_category": {
+    "NO_CONFLICT": 0,
+    "NUMERICAL": 0,
+    "TEMPORAL": 0,
+    "VERSION": 0,
+    "AUTHORITY": 0,
+    "SEMANTIC": 0,
+    "UNDETERMINED": 1000
+  },
+  "provenance_availability": "AVAILABLE",
+  "mining_configuration": {
+    "max_candidates": 500
+  },
+  "status": "CANDIDATE / HUMAN VERIFICATION PENDING"
+}

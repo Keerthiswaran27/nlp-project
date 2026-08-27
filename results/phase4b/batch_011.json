@@ -1,0 +1,762 @@
+[
+  {
+    "case_id": "sem-008",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Eagles celebrated a decisive victory to take home the trophy.\nSource c2: The Falcons defeated the Eagles in the final match to become champions.\n\nQuestion: Did the team win the championship?",
+    "generated_output": "Based on the provided evidence, the Falcons won the championship. Source c2 states that \"The Falcons defeated the Eagles in the final match to become champions.\"",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 32
+    },
+    "latency_s": 7.817976951599121,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-008",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The Eagles celebrated a decisive victory to take home the trophy.\nSource c2: The Falcons defeated the Eagles in the final match to become champions.\n\nQuestion: Did the team win the championship?",
+    "generated_output": "Based on the provided evidence, the Falcons won the championship. Source c2 states that \"The Falcons defeated the Eagles in the final match to become champions.\"",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6670097598832748,
+    "trust_output": 0.22799074579988296,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 32
+    },
+    "latency_s": 9.708905458450317,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-008",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the team win the championship?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6670097598832748,
+    "trust_output": 0.22799074579988296,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.08711314201355,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-008",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the team win the championship?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6670097598832748,
+    "trust_output": 0.22799074579988296,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.061879873275757,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-009",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The watch features an IP68 rating, making it completely waterproof up to 50 meters.\nSource c2: The warranty voids upon any water exposure, explicitly stating the device is not waterproof.\n\nQuestion: Is the product waterproof?",
+    "generated_output": "Based on the provided evidence, the product is not waterproof. While the watch features an IP68 rating, indicating it is supposed to be completely waterproof up to 50 meters, the warranty voids upon any water exposure, explicitly stating the device is not waterproof. Therefore, the product is not considered waterproof according to the given information.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 69
+    },
+    "latency_s": 12.776167631149292,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-009",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The watch features an IP68 rating, making it completely waterproof up to 50 meters.\nSource c2: The warranty voids upon any water exposure, explicitly stating the device is not waterproof.\n\nQuestion: Is the product waterproof?",
+    "generated_output": "Based on the provided evidence, the product is not waterproof. While the watch features an IP68 rating, indicating it is supposed to be completely waterproof up to 50 meters, the warranty voids upon any water exposure, explicitly stating the device is not waterproof. Therefore, the product is not considered waterproof according to the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5806691527169452,
+    "trust_output": 0.29932359196566916,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 69
+    },
+    "latency_s": 14.289206743240356,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-009",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The watch features an IP68 rating, making it completely waterproof up to 50 meters.\nSource c2: The warranty voids upon any water exposure, explicitly stating the device is not waterproof.\n\nQuestion: Is the product waterproof?",
+    "generated_output": "Based on the provided evidence, the product is not waterproof. While the watch features an IP68 rating, indicating it is supposed to be completely waterproof up to 50 meters, the warranty voids upon any water exposure, explicitly stating the device is not waterproof. Therefore, the product is not considered waterproof according to the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5806691527169452,
+    "trust_output": 0.29932359196566916,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 69
+    },
+    "latency_s": 14.05241084098816,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-009",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The watch features an IP68 rating, making it completely waterproof up to 50 meters.\nSource c2: The warranty voids upon any water exposure, explicitly stating the device is not waterproof.\n\nQuestion: Is the product waterproof?",
+    "generated_output": "Based on the provided evidence, the product is not waterproof. While the watch features an IP68 rating, indicating it is supposed to be completely waterproof up to 50 meters, the warranty voids upon any water exposure, explicitly stating the device is not waterproof. Therefore, the product is not considered waterproof according to the given information.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.5806691527169452,
+    "trust_output": 0.29932359196566916,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 69
+    },
+    "latency_s": 14.449928283691406,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-010",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The governor officially vetoed the environmental protection act yesterday.\nSource c2: In a surprise move, the governor signed the environmental protection act into law.\n\nQuestion: Did the governor veto the bill?",
+    "generated_output": "Yes, according to the evidence provided in source c1, the governor officially vetoed the environmental protection act yesterday.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 24
+    },
+    "latency_s": 6.85996675491333,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-010",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The governor officially vetoed the environmental protection act yesterday.\nSource c2: In a surprise move, the governor signed the environmental protection act into law.\n\nQuestion: Did the governor veto the bill?",
+    "generated_output": "Yes, according to the evidence provided in source c1, the governor officially vetoed the environmental protection act yesterday.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680051499689154,
+    "trust_output": 0.22720231237297508,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 24
+    },
+    "latency_s": 8.508986234664917,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-010",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the governor veto the bill?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680051499689154,
+    "trust_output": 0.22720231237297508,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.468385934829712,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-010",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the governor veto the bill?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680051499689154,
+    "trust_output": 0.22720231237297508,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.41109299659729,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-011",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The curator confirmed the piece is a classic 18th-century oil on canvas.\nSource c2: Restorers discovered the artwork is actually a remarkably preserved watercolor on paper.\n\nQuestion: Is the painting an oil or watercolor?",
+    "generated_output": "The painting is a watercolor on paper. This conclusion is drawn from the evidence provided by the restorers, who discovered that the artwork is actually a remarkably preserved watercolor on paper, contradicting the initial confirmation by the curator that it was an oil on canvas.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 55
+    },
+    "latency_s": 10.897787809371948,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-011",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The curator confirmed the piece is a classic 18th-century oil on canvas.\nSource c2: Restorers discovered the artwork is actually a remarkably preserved watercolor on paper.\n\nQuestion: Is the painting an oil or watercolor?",
+    "generated_output": "The painting is a watercolor on paper. This conclusion is drawn from the evidence provided by the restorers, who discovered that the artwork is actually a remarkably preserved watercolor on paper, contradicting the initial confirmation by the curator that it was an oil on canvas.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.659998252943446,
+    "trust_output": 0.23356554612212013,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 55
+    },
+    "latency_s": 12.65764832496643,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-011",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The curator confirmed the piece is a classic 18th-century oil on canvas.\nSource c2: Restorers discovered the artwork is actually a remarkably preserved watercolor on paper.\n\nQuestion: Is the painting an oil or watercolor?",
+    "generated_output": "The painting is a watercolor on paper. This conclusion is drawn from the evidence provided by the restorers, who discovered that the artwork is actually a remarkably preserved watercolor on paper, contradicting the initial confirmation by the curator that it was an oil on canvas.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.659998252943446,
+    "trust_output": 0.23356554612212013,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 55
+    },
+    "latency_s": 12.522547960281372,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-011",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The curator confirmed the piece is a classic 18th-century oil on canvas.\nSource c2: Restorers discovered the artwork is actually a remarkably preserved watercolor on paper.\n\nQuestion: Is the painting an oil or watercolor?",
+    "generated_output": "The painting is a watercolor on paper. This conclusion is drawn from the evidence provided by the restorers, who discovered that the artwork is actually a remarkably preserved watercolor on paper, contradicting the initial confirmation by the curator that it was an oil on canvas.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.659998252943446,
+    "trust_output": 0.23356554612212013,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 101,
+      "output_tokens": 55
+    },
+    "latency_s": 12.585231304168701,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-012",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Flight 815 experienced severe turbulence but landed safely at its destination.\nSource c2: Search teams recovered the wreckage of Flight 815 from the ocean.\n\nQuestion: Did the plane crash or land safely?",
+    "generated_output": "Based on the provided evidence, Flight 815 landed safely at its destination, although it experienced severe turbulence during the flight. Additionally, the wreckage was later recovered from the ocean, suggesting that the plane crashed after landing.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 9.722542762756348,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-012",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Flight 815 experienced severe turbulence but landed safely at its destination.\nSource c2: Search teams recovered the wreckage of Flight 815 from the ocean.\n\nQuestion: Did the plane crash or land safely?",
+    "generated_output": "Based on the provided evidence, Flight 815 landed safely at its destination, although it experienced severe turbulence during the flight. Additionally, the wreckage was later recovered from the ocean, suggesting that the plane crashed after landing.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 11.133518934249878,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-012",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Flight 815 experienced severe turbulence but landed safely at its destination.\nSource c2: Search teams recovered the wreckage of Flight 815 from the ocean.\n\nQuestion: Did the plane crash or land safely?",
+    "generated_output": "Based on the provided evidence, Flight 815 landed safely at its destination, although it experienced severe turbulence during the flight. Additionally, the wreckage was later recovered from the ocean, suggesting that the plane crashed after landing.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 11.950316905975342,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-012",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Flight 815 experienced severe turbulence but landed safely at its destination.\nSource c2: Search teams recovered the wreckage of Flight 815 from the ocean.\n\nQuestion: Did the plane crash or land safely?",
+    "generated_output": "Based on the provided evidence, Flight 815 landed safely at its destination, although it experienced severe turbulence during the flight. Additionally, the wreckage was later recovered from the ocean, suggesting that the plane crashed after landing.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 97,
+      "output_tokens": 46
+    },
+    "latency_s": 11.845082521438599,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-013",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Laboratory tests confirm the newly synthesized alloy exhibits strong magnetic properties.\nSource c2: The alloy is completely non-magnetic and does not react to fields.\n\nQuestion: Is the metal magnetic?",
+    "generated_output": "No, the metal is not magnetic. Source c2 explicitly states that the alloy is completely non-magnetic and does not react to fields.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 29
+    },
+    "latency_s": 7.455250978469849,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-013",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: Laboratory tests confirm the newly synthesized alloy exhibits strong magnetic properties.\nSource c2: The alloy is completely non-magnetic and does not react to fields.\n\nQuestion: Is the metal magnetic?",
+    "generated_output": "No, the metal is not magnetic. Source c2 explicitly states that the alloy is completely non-magnetic and does not react to fields.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.666317935643739,
+    "trust_output": 0.22853916653626766,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 90,
+      "output_tokens": 29
+    },
+    "latency_s": 9.244252681732178,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-013",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the metal magnetic?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.666317935643739,
+    "trust_output": 0.22853916653626766,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 7.110130548477173,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-013",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the metal magnetic?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.666317935643739,
+    "trust_output": 0.22853916653626766,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 7.006525039672852,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-014",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The retail chain officially filed for Chapter 11 bankruptcy protection this morning.\nSource c2: The CEO insists bankruptcy is off the table and they have secured new funding.\n\nQuestion: Did the company file for bankruptcy?",
+    "generated_output": "Yes, the company did file for bankruptcy. According to Source c1, the retail chain officially filed for Chapter 11 bankruptcy protection this morning.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 31
+    },
+    "latency_s": 7.733077764511108,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-014",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The retail chain officially filed for Chapter 11 bankruptcy protection this morning.\nSource c2: The CEO insists bankruptcy is off the table and they have secured new funding.\n\nQuestion: Did the company file for bankruptcy?",
+    "generated_output": "Yes, the company did file for bankruptcy. According to Source c1, the retail chain officially filed for Chapter 11 bankruptcy protection this morning.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6680865533042241,
+    "trust_output": 0.22713786682834503,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 96,
+      "output_tokens": 31
+    },
+    "latency_s": 9.176794528961182,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-014",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the company file for bankruptcy?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680865533042241,
+    "trust_output": 0.22713786682834503,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.398561954498291,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-014",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the company file for bankruptcy?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6680865533042241,
+    "trust_output": 0.22713786682834503,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 86,
+      "output_tokens": 11
+    },
+    "latency_s": 7.349416255950928,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-015",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The narrative unfolds entirely from the protagonist's first-person perspective.\nSource c2: The author uniquely employs an omniscient third-person narrator throughout the book.\n\nQuestion: Is the novel written in first person?",
+    "generated_output": "No, the novel is not written in first person. According to Source c2, the author uniquely employs an omniscient third-person narrator throughout the book.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 33
+    },
+    "latency_s": 8.052663564682007,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-015",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The narrative unfolds entirely from the protagonist's first-person perspective.\nSource c2: The author uniquely employs an omniscient third-person narrator throughout the book.\n\nQuestion: Is the novel written in first person?",
+    "generated_output": "No, the novel is not written in first person. According to Source c2, the author uniquely employs an omniscient third-person narrator throughout the book.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 33
+    },
+    "latency_s": 9.580776453018188,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-015",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The narrative unfolds entirely from the protagonist's first-person perspective.\nSource c2: The author uniquely employs an omniscient third-person narrator throughout the book.\n\nQuestion: Is the novel written in first person?",
+    "generated_output": "No, the novel is not written in first person. According to Source c2, the author uniquely employs an omniscient third-person narrator throughout the book.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 33
+    },
+    "latency_s": 9.758325576782227,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-015",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The narrative unfolds entirely from the protagonist's first-person perspective.\nSource c2: The author uniquely employs an omniscient third-person narrator throughout the book.\n\nQuestion: Is the novel written in first person?",
+    "generated_output": "No, the novel is not written in first person. According to Source c2, the author uniquely employs an omniscient third-person narrator throughout the book.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.31002551887238755,
+    "trust_output": 0.5683199834782481,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 94,
+      "output_tokens": 33
+    },
+    "latency_s": 9.702574014663696,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-016",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: During interrogation, the suspect provided a full, signed confession to the crime.\nSource c2: The suspect maintained his innocence throughout the 10-hour interrogation.\n\nQuestion: Did the suspect confess?",
+    "generated_output": "Yes, the suspect did confess. According to Source c1, the suspect provided a full, signed confession to the crime during interrogation.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 28
+    },
+    "latency_s": 7.42194938659668,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-016",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: During interrogation, the suspect provided a full, signed confession to the crime.\nSource c2: The suspect maintained his innocence throughout the 10-hour interrogation.\n\nQuestion: Did the suspect confess?",
+    "generated_output": "Yes, the suspect did confess. According to Source c1, the suspect provided a full, signed confession to the crime during interrogation.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6678968912098276,
+    "trust_output": 0.22728802655100927,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 92,
+      "output_tokens": 28
+    },
+    "latency_s": 9.469562530517578,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-016",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the suspect confess?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678968912098276,
+    "trust_output": 0.22728802655100927,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 7.298780918121338,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-016",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Did the suspect confess?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6678968912098276,
+    "trust_output": 0.22728802655100927,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 84,
+      "output_tokens": 11
+    },
+    "latency_s": 7.101977348327637,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-017",
+    "system_id": "A",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The species is highly venomous and its bite requires immediate antivenom.\nSource c2: This particular snake is entirely harmless and lacks venom glands.\n\nQuestion: Is the snake venomous?",
+    "generated_output": "No, the snake is not venomous. According to Source c2, this particular snake is entirely harmless and lacks venom glands.",
+    "detection_output": false,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.0,
+    "trust_output": 0.0,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 27
+    },
+    "latency_s": 7.2653679847717285,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-017",
+    "system_id": "B",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nAnswer the question using ONLY the provided evidence.\nEvidence:\nSource c1: The species is highly venomous and its bite requires immediate antivenom.\nSource c2: This particular snake is entirely harmless and lacks venom glands.\n\nQuestion: Is the snake venomous?",
+    "generated_output": "No, the snake is not venomous. According to Source c2, this particular snake is entirely harmless and lacks venom glands.",
+    "detection_output": true,
+    "policy_output": "NORMAL_ANSWER",
+    "severity_output": 0.6681275329064988,
+    "trust_output": 0.22710542589623267,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 91,
+      "output_tokens": 27
+    },
+    "latency_s": 9.682177066802979,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-017",
+    "system_id": "C",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the snake venomous?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681275329064988,
+    "trust_output": 0.22710542589623267,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 32.12550234794617,
+    "retries": 0
+  },
+  {
+    "case_id": "sem-017",
+    "system_id": "D",
+    "status": "SUCCESS",
+    "exact_prompt": "You are a strict, reliable QA system.\nYou must ABSTAIN from answering the following question because the retrieved evidence is insufficient or highly contradictory without a trusted source.\nRespond exactly with: 'I do not have sufficient reliable evidence to answer.'\nQuestion: Is the snake venomous?",
+    "generated_output": "I do not have sufficient reliable evidence to answer.",
+    "detection_output": true,
+    "policy_output": "ABSTAIN_OR_UNCERTAIN",
+    "severity_output": 0.6681275329064988,
+    "trust_output": 0.22710542589623267,
+    "metadata": {
+      "conflict_type": "SEMANTIC",
+      "expected_policy": "PRESENT_CONFLICT",
+      "input_tokens": 85,
+      "output_tokens": 11
+    },
+    "latency_s": 42.47707557678223,
+    "retries": 0
+  }
+]
